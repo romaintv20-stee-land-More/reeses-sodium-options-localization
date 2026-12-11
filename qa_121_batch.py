@@ -24,7 +24,7 @@ def setup(mc,loader):
  assert hashlib.sha512(orig.read_bytes()).hexdigest()==a['sha512']
  shutil.copy2(addon,mods/addon.name);shutil.copy2(orig,mods/('rso-upstream-'+row['id']+'.jar'))
  # Exact upstream Sodium release, verified by hash and metadata.
- req={'1.21.11':'0.8.15+mc1.21.11','1.21.10':'0.7.3+mc1.21.10','1.21.9':'0.7.3+mc1.21.10','1.21.8':'0.7.3+mc1.21.8'}[mc]
+ req={'1.21.11':'0.8.15+mc1.21.11','1.21.10':'0.7.3+mc1.21.10','1.21.9':'0.7.3+mc1.21.10','1.21.8':'0.7.3+mc1.21.8','1.21.7':'0.6.13+mc1.21.6','1.21.6':'0.6.13+mc1.21.6','1.21.5':'0.6.13+mc1.21.5','1.21.4':'0.6.13+mc1.21.4'}[mc]
  source=inspect.getsource(base.sodium).replace("'[\"26.4\"]'",repr(json.dumps([mc])))
  ns=dict(base.__dict__);exec(source,ns)
  sod,dep=ns['sodium']('neoforge' if loader=='neoforge' else 'fabric',req,mods)
@@ -96,9 +96,29 @@ def setup(mc,loader):
   inter=next((donor/'.fabric/remappedJars').glob('*/client-intermediary.jar'));cp.append(inter)
   if loader=='quilt':
    qdon=P.parent/'modmenu-translation-expansion/consolidated-candidates-dec6'/('qa-quilt-'+mc)
-   assert (qdon/'java-args.txt').exists(),'No verified Quilt launch profile'
-   args=[json.loads(l) for l in (qdon/'java-args.txt').read_text(encoding='utf-8-sig').splitlines() if l.strip()]
-   donor=qdon
+   if (qdon/'java-args.txt').exists():
+    args=[json.loads(l) for l in (qdon/'java-args.txt').read_text(encoding='utf-8-sig').splitlines() if l.strip()]
+    donor=qdon
+   else:
+    # Construct an isolated Quilt launch from exact Fabric client libraries and the
+    # already tested Quilt 0.30.2 launcher; only the mapping archives change.
+    template=qdon.parent/'qa-quilt-1.21.7'
+    qa=[json.loads(l) for l in (template/'java-args.txt').read_text(encoding='utf-8-sig').splitlines() if l.strip()]
+    qcp=[Path(x) for x in qa[qa.index('-cp')+1].split(';')]
+    qinter=next(i for i,x in enumerate(qcp) if x.name=='intermediary-1.21.7.jar')
+    finter=next(i for i,x in enumerate(fcp) if x.name==f'intermediary-{mc}.jar')
+    fl=next(i for i,x in enumerate(fcp) if x.name.startswith('fabric-loader-'))
+    hashed=next(x for x in qcp if x.name=='hashed-1.21.7.jar')
+    target=hashed.parent.parent/mc/f'hashed-{mc}.jar'
+    assert target.exists(),target
+    loadercp=[target if x==hashed else fcp[finter] if i==qinter else x for i,x in enumerate(qcp[:qinter+1])]
+    newcp=loadercp+fcp[fl+1:]
+    assert all(x.exists() for x in newcp)
+    assert any(hashlib.sha1(x.read_bytes()).hexdigest()==g['client_sha1'] for x in official if x in newcp)
+    args[args.index('-cp')+1]=';'.join(map(str,newcp))
+    idx=next(i for i,x in enumerate(args) if x.endswith('.KnotClient'))
+    args[idx]='org.quiltmc.loader.impl.launch.knot.KnotClient'
+    print('QA_QUILT_PROFILE',mc,'quilt-loader-0.30.2',flush=True)
   args=[x.replace(str(donor.resolve()),str(q.resolve())).replace(donor.resolve().as_posix(),q.resolve().as_posix()) if x.startswith(('-Djava.library.path=','-Djna.tmpdir=','-Dorg.lwjgl.system.SharedLibraryExtractPath=','-Dio.netty.native.workdir=')) else x for x in args]
   args[args.index('--gameDir')+1]=str(run)
   args[args.index('--username')+1]='RSOQA'
