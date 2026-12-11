@@ -36,3 +36,14 @@ Reference resources consulted:
 - https://viossa.net/resources
 
 Priority: resolve missing long descriptions and obtain dialect-appropriate review. The Ngigua candidates are especially limited; they must not be used as evidence of full translation coverage.
+
+## Review pass 46
+Complete candidate coverage (91/91 keys each, including invariants) for Viossa and Neo-Quenya. These are experimental AI-authored proposals, not verified translations. No runtime assets have been added. Revisions use the verified 26.4 vanilla locale vocabulary for UI terminology. Viossa uses descriptive compounds and requires community review; Neo-Quenya uses reconstructed modern interface expressions and neologisms. Some technical descriptions may still be semantically or grammatically wrong. In particular, focus, scrollbars, overlays and UI grouping must be reviewed before integration.
+References:
+- https://vikoli.org/Viossa
+- https://viossa.net/en/resources
+- https://eldamo.org/content/words/word-939421317.html
+- https://eldamo.org/content/words/word-1865969637.html
+- https://eldamo.org/content/vocabulary-indexes/vocabulary-words-nq.html
+- https://www.eldamo.org/content/neologism-indexes/neologisms-nq.html
+Only individual lexical meanings were consulted; neither source establishes correctness of the full sentences.

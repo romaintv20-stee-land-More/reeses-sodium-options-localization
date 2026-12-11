@@ -20,7 +20,7 @@
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "Cilmë sina lá ná yuhtaina",
+    "candidate": "Sina cilmë alaférima",
     "status": "unreviewed_draft"
   },
   {
@@ -152,8 +152,8 @@
   {
     "key": "rso.options.enabled.tooltip",
     "english": "Replaces Sodium's options screen with Reese's Sodium Options. When disabled, Sodium's default screen is shown instead. Applying this option reopens the screen.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Reese's Sodium Options ná i vinya fanwa i cilmion Sodium. Qui sina cilmë lacaraitë, i nótulca fanwa Sodiumo apantaina nauva. Yá yuhtal sina cilmë, i fanwa entë latyaina nauva.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.appearance",
@@ -182,37 +182,37 @@
   {
     "key": "rso.options.tab_header_icons.tooltip",
     "english": "Controls whether mod icons are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista ma i emmar modion nauvar apantinë i lassion essissen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "Nótë i lassion essissen",
+    "candidate": "Lerië-tengwar i lassion essissen",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
     "english": "Controls whether mod version labels are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista ma i lerië-tengwar modion nauvar apantinë i lassion essissen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.name",
     "english": "Tab Header Collapse Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Holtalë lassion essiva",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.tooltip",
     "english": "Controls how mod tab headers expand and collapse in the sidebar.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista manen i lassion essi modion nauvar latyainë ar holtainë i fanwo rénessë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "Cilina comë",
+    "candidate": "Cilina combë",
     "status": "unreviewed_draft"
   },
   {
@@ -236,32 +236,32 @@
   {
     "key": "rso.options.tab_headers.tooltip",
     "english": "Shows mod tab header rows when Tab Header Collapse Mode is set to All Expanded.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apanta i modion essi yá holtalë lassion essiva ná Ilyë latyainë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.name",
     "english": "Collapse Single-Page Groups",
-    "candidate": "Á holta comir er lassëo",
+    "candidate": "Holta combi er lassëo",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.tooltip",
     "english": "Shows single-page mods as only their tab header instead of also showing a page tab.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apanta rië i lassëo essë modin er lassëo, ú exë lassë tolma.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.name",
     "english": "Collapsible Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Combi holtaimë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.tooltip",
     "english": "Makes option group headers within a page clickable to collapse or expand the options beneath them.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lavis nirë i cilmion combion essi lassessë meter holta hya latya i cilmi nu i essi.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.name",
@@ -272,32 +272,32 @@
   {
     "key": "rso.options.tooltip_delay.tooltip",
     "english": "Controls how long an option must be hovered before its tooltip is shown.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista mana anda lúmë i tanar mauya marë or i cilmë nó sanwërya apantaina nauva.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.name",
     "english": "Tooltip Option Identifiers",
-    "candidate": "Cilmion essi mi sanwi",
+    "candidate": "Cilmion tanwar mi sanwi",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "Apantas i cilmion essi or i sanwi.",
+    "candidate": "Apantas i cilmion tanwar i sanwion ortessë.",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "Quiler",
+    "candidate": "Quilion nostali",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
     "english": "Controls whether tab buttons, option controls, and tooltip borders use each mod's color theme.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista ma i lassion tolmar, i cilmion turmar ar i sanwion pelasi yuhtar i modion imya quilë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.name",
@@ -308,20 +308,20 @@
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
     "english": "Applies each mod's color theme to tab headers, mod icons, and option group labels.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Yuhta ilya modo quilë i lassion essin, i modion emmain ar i cilmion combion essin.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.name",
     "english": "Themed Tooltip Borders",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sanwion pelasi i quilissen",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.tooltip",
     "english": "Applies each mod's color theme to option tooltip borders.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Yuhta ilya modo quilë i sanwion pelasin.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.name",
@@ -332,8 +332,8 @@
   {
     "key": "rso.options.reduced_motion.tooltip",
     "english": "Disables animated tab header text scrolling and cursor fading.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nuhta i lassion essi tecëo levë ar i tanaro vanwië.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.name",
@@ -344,8 +344,8 @@
   {
     "key": "rso.options.reverse_cycling_controls.tooltip",
     "english": "Allows right-clicking cycling controls to move backward through values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lavis nirë i forya tolma i lantulca turmassë meter nanwenë ana i nöa mirma.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
@@ -362,14 +362,14 @@
   {
     "key": "rso.options.search_result_limit.name",
     "english": "Search Result Limit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cestalo nótë pel",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.tooltip",
     "english": "Controls the maximum number of matching options returned by search.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lanyas i analta nótë cilmion tuvina i cestalenen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.name",
@@ -392,20 +392,20 @@
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
     "english": "Hides tabs that do not contain options matching the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nurta i lassi yar lá haryar cilmi tuvina i cestalenen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.name",
     "english": "Disabled Option Visibility",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cenimalë lacaraitë cilmion",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.tooltip",
     "english": "Controls whether disabled options stay visible or are hidden from option lists.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista ma lacaraitë cilmi marir cénimë hya nauvar nurtainë i cilmion combissen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
@@ -422,14 +422,14 @@
   {
     "key": "rso.options.focus_border_mode.name",
     "english": "Focus Border Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Endentalëo pelas",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.tooltip",
     "english": "Controls when keyboard focus borders are drawn around focused controls.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista yá i otolmiëo endentalë pelas ná tecina os i endentaina turmar.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
@@ -452,38 +452,38 @@
   {
     "key": "rso.options.controller_guides.name",
     "english": "Controller Guides",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tultalë tyalmatarmo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.tooltip",
     "english": "Shows contextual button hints when using a controller.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apanta tolmaron sanwi i lúmessë yá yuhtal tyalmatarmë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.name",
     "english": "Reset Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Entulca tolma or i cilmë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.tooltip",
     "english": "Shows the reset-to-default button on options whose current value differs from the default.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apanta i entulca tolma cilmessen yassen síya mirma lá ná i nótulca mirma.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.name",
     "english": "Undo Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nanquerë tolma or i cilmë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.tooltip",
     "english": "Shows an undo button on changed options to restore their applied value.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apanta nanquerë tolma i vistaina cilmessen meter entulca i yuhtaina mirma.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.name",
@@ -494,8 +494,8 @@
   {
     "key": "rso.options.always_show_action_buttons.tooltip",
     "english": "Keeps reset and undo buttons visible when their overlay is enabled, drawing unavailable actions as disabled.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Hepa i entulca ar nanquerë tolmar cénimë yá orapantalë ná caraitë. Apanta i alaférimë carmar ve lacaraitë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.name",
@@ -506,8 +506,8 @@
   {
     "key": "rso.options.support_project.tooltip",
     "english": "Opens FlashyReese's Ko-fi page in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Latya i Ko-fi lassë FlashyReeseo i natsemen centarmalyassë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.name",
@@ -518,8 +518,8 @@
   {
     "key": "rso.options.other_projects.tooltip",
     "english": "Opens https://flashyreese.me/projects in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Latya https://flashyreese.me/projects i natsemen centarmalyassë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.value.milliseconds",
@@ -530,19 +530,19 @@
   {
     "key": "rso.options.value.results",
     "english": "%s results",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s tuvainë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista i fanwa i cilmion Sodium",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.descriptionTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen with intention of improving UX",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista i fanwa i cilmion Sodium meter carë i fanwa asamahtë.",
+    "status": "unreviewed_draft"
   }
 ]

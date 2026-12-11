@@ -8,14 +8,14 @@
   {
     "key": "rso.narration.collapsed",
     "english": "collapsed",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kiinena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.expanded",
     "english": "expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Aukijena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.option_unavailable",
@@ -32,31 +32,31 @@
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "Kawari %s suruk made dan lasku",
+    "candidate": "Kawari %s suruk made dan brukena lasku",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
     "english": "Vertical scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Oba-una ataisen per lehtikiva",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.horizontal",
     "english": "Horizontal scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ljeva-migi ataisen per lehtikiva",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "Tasta oba au una per kiva na lehti",
+    "candidate": "Tasta oba au una per lehtikiva",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "Tasta ljeva au migi per kiva na lehti",
+    "candidate": "Tasta ljeva au migi per lehtikiva",
     "status": "unreviewed_draft"
   },
   {
@@ -98,14 +98,14 @@
   {
     "key": "rso.controller.guide.expand",
     "english": "Expand",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Auki",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.collapse",
     "english": "Collapse",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kiin",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.reset",
@@ -152,13 +152,13 @@
   {
     "key": "rso.options.enabled.tooltip",
     "english": "Replaces Sodium's options screen with Reese's Sodium Options. When disabled, Sodium's default screen is shown instead. Applying this option reopens the screen.",
-    "candidate": "Reese's Sodium Options kawari tsatainshkoiriso fu Sodium. Li ko tsatain nai brukena, sejena hadjifal shkoiriso fu Sodium. Li du bruk ko tsatain, shkoiriso tulee suruk.",
+    "candidate": "Reese's Sodium Options kawari tsatain-ekran fu Sodium. Li ko tsatain brukena nai, hadjifal ekran fu Sodium sejena. Li du bruk ko tsatain, ekran auki gjen.",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "Sekawarina",
+    "candidate": "Utsjen fu ekran",
     "status": "unreviewed_draft"
   },
   {
@@ -182,50 +182,50 @@
   {
     "key": "rso.options.tab_header_icons.tooltip",
     "english": "Controls whether mod icons are shown in tab headers.",
-    "candidate": "Tsatain li riso fu mod sejena na lehtinamae.",
+    "candidate": "Sentaku li riso fu mod sejena na lehtinamae.",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "Versionamae na lehtinamae",
+    "candidate": "Versio-namae na lehtinamae",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
     "english": "Controls whether mod version labels are shown in tab headers.",
-    "candidate": "Tsatain li versionamae fu mod sejena na lehtinamae.",
+    "candidate": "Sentaku li versio-namae fu mod sejena na lehtinamae.",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.name",
     "english": "Tab Header Collapse Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kiin-auki tropos fu lehtinamae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.tooltip",
     "english": "Controls how mod tab headers expand and collapse in the sidebar.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sentaku hur lehtinamae fu mod auki au kiin na flanka fu ekran.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "Sentakena klani",
+    "candidate": "Sentakena klaani",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
     "english": "All Expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Al aukijena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
     "english": "Manual",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mit hant",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.name",
@@ -236,43 +236,43 @@
   {
     "key": "rso.options.tab_headers.tooltip",
     "english": "Shows mod tab header rows when Tab Header Collapse Mode is set to All Expanded.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mahse lehtinamae fu mod li kiin-auki tropos seti na Al aukijena.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.name",
     "english": "Collapse Single-Page Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kiin klaani mit ein lehti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.tooltip",
     "english": "Shows single-page mods as only their tab header instead of also showing a page tab.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Per mod ka har ein lehti, mahse mono lehtinamae, uten extra lehti-presmi.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.name",
     "english": "Collapsible Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Klaani ka deki kiin",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.tooltip",
     "english": "Makes option group headers within a page clickable to collapse or expand the options beneath them.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kliq na namae fu tsatainklaani na lehti per kiin au auki tsatain ka jam una fu sore.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.name",
     "english": "Tooltip Delay",
-    "candidate": "Tidd per se apukotoba",
+    "candidate": "Ventetid fu apukotoba",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.tooltip",
     "english": "Controls how long an option must be hovered before its tooltip is shown.",
-    "candidate": "Tsatain per hur lange tidd du har zemysh na tsatain for apukotoba sejena.",
+    "candidate": "Sentaku hur lange myshpil musti jam oba tsatain for apukotoba sejena.",
     "status": "unreviewed_draft"
   },
   {
@@ -284,44 +284,44 @@
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "Se namae fu tsatain oba na apukotoba.",
+    "candidate": "Mahse namae fu tsatain oba na apukotoba.",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "Varje",
+    "candidate": "Varje-tropos",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
     "english": "Controls whether tab buttons, option controls, and tooltip borders use each mod's color theme.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sentaku li lehtipresmi, tsatain-tastatropos au flanka fu apukotoba bruk varje-tropos fu war mod.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.name",
     "english": "Themed Headers and Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lehtinamae au klaaninamae mit mod-varje",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
     "english": "Applies each mod's color theme to tab headers, mod icons, and option group labels.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bruk varje-tropos fu war mod na lehtinamae, mod-riso au namae fu tsatainklaani.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.name",
     "english": "Themed Tooltip Borders",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apukotoba-flanka mit mod-varje",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.tooltip",
     "english": "Applies each mod's color theme to option tooltip borders.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bruk varje-tropos fu war mod per flanka fu apukotoba fu sore tsatain.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.name",
@@ -332,8 +332,8 @@
   {
     "key": "rso.options.reduced_motion.tooltip",
     "english": "Disables animated tab header text scrolling and cursor fading.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mah nai lehtinamae-teksto kiva sebja au myshpil bli unsejena langsam.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.name",
@@ -422,14 +422,14 @@
   {
     "key": "rso.options.focus_border_mode.name",
     "english": "Focus Border Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Shuchu-flanka tropos",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.tooltip",
     "english": "Controls when keyboard focus borders are drawn around focused controls.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sentaku koske tastakikai shuchu-flanka risoena rundt tastatropos ka shuchu jam.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
@@ -440,7 +440,7 @@
   {
     "key": "rso.options.focus_border_mode.value.always",
     "english": "Always",
-    "candidate": "Al tidd",
+    "candidate": "Altid",
     "status": "unreviewed_draft"
   },
   {
@@ -464,38 +464,38 @@
   {
     "key": "rso.options.reset_button_overlay.name",
     "english": "Reset Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pogjen-presmi oba tsatain",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.tooltip",
     "english": "Shows the reset-to-default button on options whose current value differs from the default.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mahse pogjen-presmi na tsatain ka nu lasku chigau kara hadjifal lasku.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.name",
     "english": "Undo Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Suruk-kawari-presmi oba tsatain",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.tooltip",
     "english": "Shows an undo button on changed options to restore their applied value.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mahse suruk-kawari-presmi na kawarijena tsatain per pogjen dan brukena lasku.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.name",
     "english": "Always Show Action Buttons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Altid mahse presmi fu akti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.tooltip",
     "english": "Keeps reset and undo buttons visible when their overlay is enabled, drawing unavailable actions as disabled.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Li oba-presmi sentaku brukena, pogjen-presmi au suruk-kawari-presmi sejena altid. Presmi ka dekinai bruk mahse os nai brukena.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.name",
@@ -506,8 +506,8 @@
   {
     "key": "rso.options.support_project.tooltip",
     "english": "Opens FlashyReese's Ko-fi page in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Auki Ko-fi-lehti fu FlashyReese na du zeryet.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.name",
@@ -518,8 +518,8 @@
   {
     "key": "rso.options.other_projects.tooltip",
     "english": "Opens https://flashyreese.me/projects in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Auki https://flashyreese.me/projects na du zeryet.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.value.milliseconds",
@@ -536,13 +536,13 @@
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen",
-    "candidate": "Kawari tsatainshkoiriso fu Sodium",
+    "candidate": "Kawari tsatain-ekran fu Sodium",
     "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.descriptionTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen with intention of improving UX",
-    "candidate": "Kawari tsatainshkoiriso fu Sodium per du deki bruk plus kantan.",
+    "candidate": "Kawari tsatain-ekran fu Sodium per du deki bruk plus simpel.",
     "status": "unreviewed_draft"
   }
 ]

@@ -19,9 +19,9 @@
   },
   "qya_aa": {
     "total": 91,
-    "unreviewed_draft": 54,
+    "unreviewed_draft": 89,
     "invariant": 2,
-    "needs_translation": 35
+    "needs_translation": 0
   },
   "tzo_mx": {
     "total": 91,
@@ -31,8 +31,8 @@
   },
   "vp_vl": {
     "total": 91,
-    "unreviewed_draft": 58,
+    "unreviewed_draft": 89,
     "invariant": 2,
-    "needs_translation": 31
+    "needs_translation": 0
   }
 }
