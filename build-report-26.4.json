@@ -1,0 +1,30 @@
+{
+  "minecraft": "26.4",
+  "upstream": "2.2.9",
+  "excluded_review_locales": [
+    "got_de",
+    "nah",
+    "pls",
+    "qya_aa",
+    "tzo_mx",
+    "vp_vl"
+  ],
+  "files": [
+    {
+      "file": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-fabric.jar",
+      "sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
+      "size": 337125,
+      "language_files": 138,
+      "entries": 12246,
+      "status": "archive_validated_runtime_not_tested"
+    },
+    {
+      "file": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-neoforge.jar",
+      "sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
+      "size": 337704,
+      "language_files": 138,
+      "entries": 12246,
+      "status": "archive_validated_runtime_not_tested"
+    }
+  ]
+}

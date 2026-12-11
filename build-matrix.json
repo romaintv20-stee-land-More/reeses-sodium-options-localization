@@ -1,0 +1,624 @@
+{
+  "stable_combinations": 68,
+  "snapshot_combinations": 8,
+  "archive_validated": 2,
+  "runtime_validated": 0,
+  "pending_stable": 66,
+  "stable": [
+    {
+      "mc": "26.4",
+      "loader": "fabric",
+      "version": "mc26.4-2.2.9+fabric",
+      "id": "Yswi3f0r",
+      "type": "release",
+      "status": "archive_validated_runtime_not_tested",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-fabric.jar",
+      "sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9"
+    },
+    {
+      "mc": "26.4",
+      "loader": "neoforge",
+      "version": "mc26.4-2.2.9+neoforge",
+      "id": "jLDjAA5K",
+      "type": "release",
+      "status": "archive_validated_runtime_not_tested",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-neoforge.jar",
+      "sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f"
+    },
+    {
+      "mc": "26.3",
+      "loader": "fabric",
+      "version": "mc26.3-2.2.9+fabric",
+      "id": "4J9doNaF",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.3",
+      "loader": "neoforge",
+      "version": "mc26.3-2.2.9+neoforge",
+      "id": "CUDcWaUa",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.2",
+      "loader": "fabric",
+      "version": "mc26.2-2.2.9+fabric",
+      "id": "fZ8fhgCc",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.2",
+      "loader": "neoforge",
+      "version": "mc26.2-2.2.9+neoforge",
+      "id": "QzCiwkrg",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "fabric",
+      "version": "mc26.1.2-2.2.9+fabric",
+      "id": "5cMwdl7G",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "neoforge",
+      "version": "mc26.1.2-2.2.9+neoforge",
+      "id": "B0MsoArY",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "fabric",
+      "version": "mc1.21.11-2.2.9+fabric",
+      "id": "plO4qIIS",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "neoforge",
+      "version": "mc1.21.11-2.2.9+neoforge",
+      "id": "pUozf1GB",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "version": "mc1.21.1-2.2.9+fabric",
+      "id": "LY0HYKHO",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "neoforge",
+      "version": "mc1.21.1-2.2.9+neoforge",
+      "id": "j25gmOs5",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1",
+      "loader": "fabric",
+      "version": "mc26.1.2-2.2.3+fabric",
+      "id": "laVM31w1",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "fabric",
+      "version": "mc26.1.2-2.2.3+fabric",
+      "id": "laVM31w1",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "neoforge",
+      "version": "mc26.1.2-2.2.0+neoforge",
+      "id": "VGmoYGDc",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "26.1",
+      "loader": "neoforge",
+      "version": "mc26.1.2-2.1.0+neoforge",
+      "id": "6uDeIhtx",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "quilt",
+      "version": "mc1.21.11-2.0.3+fabric",
+      "id": "yIgAFMna",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "fabric",
+      "version": "mc1.21.10-1.8.6+fabric",
+      "id": "nUGhyPwZ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "quilt",
+      "version": "mc1.21.10-1.8.6+fabric",
+      "id": "nUGhyPwZ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "fabric",
+      "version": "mc1.21.10-1.8.6+fabric",
+      "id": "nUGhyPwZ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "quilt",
+      "version": "mc1.21.10-1.8.6+fabric",
+      "id": "nUGhyPwZ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "neoforge",
+      "version": "mc1.21.10-1.8.6+neoforge",
+      "id": "rulHktXe",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "neoforge",
+      "version": "mc1.21.10-1.8.6+neoforge",
+      "id": "rulHktXe",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "neoforge",
+      "version": "mc1.21.6-1.8.4+neoforge",
+      "id": "ABFHNC13",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "neoforge",
+      "version": "mc1.21.6-1.8.4+neoforge",
+      "id": "ABFHNC13",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "neoforge",
+      "version": "mc1.21.6-1.8.4+neoforge",
+      "id": "ABFHNC13",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "fabric",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "quilt",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "fabric",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "quilt",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "fabric",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "quilt",
+      "version": "mc1.21.6-1.8.4+fabric",
+      "id": "AgGRyydH",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21",
+      "loader": "neoforge",
+      "version": "mc1.21.4-1.8.3+neoforge",
+      "id": "xAiCe6w8",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "neoforge",
+      "version": "mc1.21.4-1.8.3+neoforge",
+      "id": "xAiCe6w8",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "neoforge",
+      "version": "mc1.21.4-1.8.3+neoforge",
+      "id": "xAiCe6w8",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "neoforge",
+      "version": "mc1.21.4-1.8.3+neoforge",
+      "id": "xAiCe6w8",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "neoforge",
+      "version": "mc1.21.4-1.8.3+neoforge",
+      "id": "xAiCe6w8",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21",
+      "loader": "fabric",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "fabric",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "fabric",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "fabric",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "fabric",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "quilt",
+      "version": "mc1.21.4-1.8.3+fabric",
+      "id": "KoUrx3jJ",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "fabric",
+      "version": "mc1.20.6-1.7.3",
+      "id": "eVQOh2ku",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "fabric",
+      "version": "mc1.20.6-1.7.3",
+      "id": "eVQOh2ku",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "quilt",
+      "version": "mc1.20.5-1.7.2",
+      "id": "JKZokbpT",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "quilt",
+      "version": "mc1.20.5-1.7.2",
+      "id": "JKZokbpT",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.3",
+      "loader": "fabric",
+      "version": "mc1.20.4-1.7.2",
+      "id": "fkLiGoHs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.4",
+      "loader": "fabric",
+      "version": "mc1.20.4-1.7.2",
+      "id": "fkLiGoHs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.1",
+      "loader": "fabric",
+      "version": "mc1.20.1-1.7.2",
+      "id": "Rc9pkPug",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20.2",
+      "loader": "fabric",
+      "version": "mc1.20.2-1.7.0",
+      "id": "YxKBGhki",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.6.4",
+      "id": "uCsFu5xs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.1",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.6.4",
+      "id": "uCsFu5xs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.2",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.6.4",
+      "id": "uCsFu5xs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.3",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.6.4",
+      "id": "uCsFu5xs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.20",
+      "loader": "fabric",
+      "version": "mc1.20.1-1.6.3",
+      "id": "PCctWHcc",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.4",
+      "loader": "fabric",
+      "version": "mc1.19.4-1.6.3",
+      "id": "vjKE54Zq",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.18.2",
+      "loader": "fabric",
+      "version": "mc1.18.2-1.6.3",
+      "id": "BZU4WdR5",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.17.1",
+      "loader": "fabric",
+      "version": "mc1.17.1-1.6.3",
+      "id": "g7GMB1UL",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.16.5",
+      "loader": "fabric",
+      "version": "mc1.16.5-1.6.3",
+      "id": "Em4mC86n",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.18",
+      "loader": "fabric",
+      "version": "mc1.18.2-1.4.9",
+      "id": "hl16W0ql",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.18.1",
+      "loader": "fabric",
+      "version": "mc1.18.2-1.4.9",
+      "id": "hl16W0ql",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.17",
+      "loader": "fabric",
+      "version": "mc1.17.1-1.2.3",
+      "id": "2ZjwMMUs",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    }
+  ],
+  "snapshots": [
+    {
+      "mc": "26.4-rc-2",
+      "loader": "fabric",
+      "version": "mc26.4r2-2.2.7-beta.1+fabric",
+      "id": "eo1dIPVD",
+      "type": "beta",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.3-pre1",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "1.19.3-pre2",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "22w42a",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "22w43a",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "22w44a",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "22w45a",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    },
+    {
+      "mc": "22w46a",
+      "loader": "fabric",
+      "version": "mc1.19.2-1.4.7",
+      "id": "Iusxhlyd",
+      "type": "release",
+      "status": "upstream_archive_and_license_audit_pending"
+    }
+  ],
+  "note": "Historical upstream language keys and exact English source strings must be verified before reusing translations. Six complete experimental review dictionaries remain excluded. No mod distribution publication authorized."
+}
