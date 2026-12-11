@@ -1,0 +1,91 @@
+0|Eistellunga suchn…|Einstellungsn suchn…|Instellinge zoeke…
+1|eiglappt|eingeglabbd|ingeklapt
+2|aufglappt|ufgeglabbd|uitgeklapt
+3|Die Eistellung is ned verfügbar|Die Einstellung is nich verfüchbar|Dees instelling is nie beschikbaar
+4|%s aufn Standardwert zerüggsetzn|%s offn Standardwerd zurücksetzn|Zet %s terug op de standaardwaorde
+5|Änderunga an %s rückgängig machn|Änderungsn an %s rückgängig machn|Maok de veraanderinge aon %s ongedaon
+6|Senkrechter Scrollbalgn|Senkrechter Scrollbalgn|Verticaole schuifbalk
+7|Waagrechter Scrollbalgn|Waagrechter Scrollbalgn|Horizontaole schuifbalk
+8|Drügg Pfeil nauf oder nunner zum Scrolln|Drigg Pfeil nauf oder nunder zum Scrolln|Druk op de pijl naor boven of beneden om te scrollen
+9|Drügg Pfeil links oder rechts zum Scrolln|Drigg Pfeil links oder räächts zum Scrolln|Druk op de pijl naor links of rechts om te scrollen
+10|Umschaltn|Umschaltn|Omschaokelen
+11|Nächster Wert|Nächster Werd|Volgende waorde
+12|Wert anpassn|Werd anpassn|Waorde aonpasse
+13|Ferdich|Fertsch|Klaor
+14|Wert vom Schieberegler ännern|Werd vom Schieberechler ändern|Waorde van de schuifregelaor bewèrke
+15|Ännern|Ändern|Bewèrke
+16|Aufklappn|Ufglabbn|Uitklappe
+17|Eiklappn|Einglabbn|Inklappe
+18|Zerüggsetzn|Zurücksetzn|Terugzette
+19|Rückgängig|Rückgängig|Ongedaon maoke
+20|Voricher Reiter|Voricher Reider|Vurrige tab
+21|Nächster Reiter|Nächster Reider|Volgende tab
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Allgemein|Allgemeen|Algemeen
+24|Reese's Sodium Options eischaltn|Reese's Sodium Options einschaltn|Reese's Sodium Options inschaokelen
+25|Ersetzt die Eistellungsseidn vo Sodium durch Reese's Sodium Options. Wenns ausgschaltn is, werd die Standardseidn vo Sodium ogzeicht. Beim Übernehm von der Eistellung geht die Seidn widder auf.|Ersetzt de Einstellungsseide von Sodium durch Reese's Sodium Options. Wenns ausgeschaltn is, wird de Standardseide von Sodium angezeicht. Beim Übernehm von der Einstellung geht de Seide wieder uff.|Vervangt 't instellingsscherm van Sodium deur Reese's Sodium Options. As 't uitgeschakeld is, zie je 't standaardscherm van Sodium. As ge dees instelling toepast, gaot 't scherm opnieuw open.
+26|Aussehn|Ausseehn|Uiterlijk
+27|Verhaltn|Verhaldn|Gedrag
+28|Unterstützung|Unterstützung|Ondersteuning
+29|Symbole in de Reiterüberschriftn|Symbole in de Reiderüberschriftn|Icoontjes in de tabkoppe
+30|Stellt ei, ob Mod-Symbole in de Reiterüberschriftn ogzeicht wern.|Stelld ein, ob Mod-Symbole in de Reiderüberschriftn angezeicht wern.|Bepaolt of icoontjes van mods in de tabkoppe te zien zijn.
+31|Versionsangabn in de Reiterüberschriftn|Versionsangabn in de Reiderüberschriftn|Versielabels in de tabkoppe
+32|Stellt ei, ob Mod-Versionen in de Reiterüberschriftn ogzeicht wern.|Stelld ein, ob Mod-Versionen in de Reiderüberschriftn angezeicht wern.|Bepaolt of versielabels van mods in de tabkoppe te zien zijn.
+33|Klappmodus vo de Reiterüberschriftn|Glabbmodus von de Reiderüberschriftn|Inklapstand van de tabkoppe
+34|Stellt ei, wie die Reiterüberschriftn vo de Mods in der Seidnleistn auf- und eiglappt wern.|Stelld ein, wie de Reiderüberschriftn von de Mods in der Seidenleisde uf- und eingeglabbd wern.|Bepaolt hoe de tabkoppe van mods in de zijbalk in- en uitklappen.
+35|Ausgsuchde Gruppn|Ausgewählte Gruppn|Gekozen groep
+36|Alles aufglappt|Alles ufgeglabbd|Alles uitgeklapt
+37|Vo Hand|Von Hand|Met de hand
+38|Reiterüberschriftn|Reiderüberschriftn|Tabkoppe
+39|Zeicht die Mod-Überschriftn, wenn der Klappmodus auf Alles aufglappt steht.|Zeicht de Mod-Überschriftn, wenn der Glabbmodus off Alles ufgeglabbd steht.|Laat de modkoppe zien as de inklapstand op Alles uitgeklapt staot.
+40|Eiseidige Gruppn eiklappn|Einseidige Gruppn einglabbn|Groepen met één pagina inklappe
+41|Zeicht bei Mods mit aner Seidn bloß die Reiterüberschrift, ohne an extra Seidnreiter.|Zeicht bei Mods mit eener Seide bloß de Reiderüberschrift, ohne extra Seidenreider.|Laat bij mods met één pagina alleen de tabkop zien, zonder extra paginatab.
+42|Eiklappbare Gruppn|Einglabbbare Gruppn|Inklapbare groepen
+43|Macht die Gruppenüberschriftn anklickbar, damit mer die Eistellunga drunner auf- und eiklappn koo.|Machde de Gruppenüberschriftn angliggbar, damit mer de Einstellungsn drunder uf- und einglabbn gann.|Maokt de koppe van groepen aanklikbaar, zodat ge de instellingen d'ronder in of uit kunt klappen.
+44|Wardezeit für Tooltips|Wardezeid für Tooltips|Wachttijd veur tooltips
+45|Stellt ei, wie lang der Zeicher über aner Eistellung bleibn muss, bis der Tooltip kommt.|Stelld ein, wie lange der Zeicher über eener Einstellung bleim muss, bis der Tooltip erscheint.|Bepaolt hoe lang de aanwijzer boven een instelling moet blijven veurdat de tooltip verschijnt.
+46|Eistellungs-IDs in Tooltips|Einstellungs-IDs in Tooltips|Instellings-ID's in tooltips
+47|Zeicht die Eistellungs-IDs om in de Tooltips.|Zeicht de Einstellungs-IDs obm in de Tooltips.|Laat de instellings-ID's bovenaan de tooltips zien.
+48|Farbthemen|Farbthemen|Kleurthema's
+49|Stellt ei, ob Reiterknöpf, Eistellungsregler und Tooltiprahmen des Farbthema vom jeweilichen Mod nehma.|Stelld ein, ob Reidergnöbbe, Einstellungsrechler und Tooltiprahmen s'Farbthema vom jeweilichen Mod nehm.|Bepaolt of tabknoppe, instellingsregelaors en tooltipranden 't kleurthema van elke mod gebruiken.
+50|Überschriftn und Beschriftunga in Themafarbn|Überschriftn und Beschriftungsn in Themafarbn|Koppe en labels in themakleuren
+51|Wendt des Farbthema vo jedem Mod auf Reiterüberschriftn, Mod-Symbole und Gruppnbeschriftunga a.|Wended s'Farbthema von jedem Mod off Reiderüberschriftn, Mod-Symbole und Gruppenbeschriftungsn an.|Past 't kleurthema van elke mod toe op tabkoppe, modicoontjes en labels van instellingsgroepen.
+52|Tooltiprahmen in Themafarbn|Tooltiprahmen in Themafarbn|Tooltipranden in themakleuren
+53|Wendt des Farbthema vo jedem Mod auf die Rahmen vo seine Eistellungs-Tooltips a.|Wended s'Farbthema von jedem Mod off de Rahmen seiner Einstellungs-Tooltips an.|Past 't kleurthema van elke mod toe op de randen van z'n instellings-tooltips.
+54|Wenicher Bewegung|Wenicher Bewegung|Minder beweging
+55|Schald des animierde Scrolln vo Reiterüberschriftn und des Ausblendn vom Zeicher aus.|Schaldd s'animierde Scrolln von Reiderüberschriftn und s'Ausblendn vom Zeicher aus.|Schakelt 't geanimeerd scrollen van tabkoptekst en 't verbleken van de aanwijzer uit.
+56|Werte rückwärts durchschaltn|Werde rückwärts durchschaltn|Waorden in umgekeerde volgorde
+57|Mit am Rechtsklick auf an Wechselschalter gehts zum vorichen Wert zerügg.|Midm Räächtsgligg offn Wechselschaldor gehd's zum vorichen Werd zurück.|Met de rechtermuisknop op een cyclische regelaor kunde naor de vurrige waorde.
+58|Schieberegler mit Shift und Mausradl anpassn|Schieberechler mid Shift und Mausrad anpassn|Schuifregelaors aonpasse met Shift en scrollen
+59|Bei gedrüggder Shift-Tastn koo mer mitm Mausradl überm Schieberegler den Wert ännern.|Bei gedrigger Shift-Tasde gann mer midm Mausrad überm Schieberechler den Werd ändern.|As ge Shift ingedrukt houdt, kunde boven schuifregelaors scrollen om de waorden aon te passen.
+60|Grenz für Suchergebnisse|Grenze für Suchergebnise|Limiet veur zoekresultaoten
+61|Stellt die Höchstzahl vo passende Eistellunga ei, die bei der Such zerüggkumma.|Stelld de Höchstzahl von passnde Einstellungsn ein, die de Suche zurückgibbd.|Bepaolt hoeveel passende instellingen de zoekopdracht maximaal teruggeeft.
+62|Unpassende Eistellunga ausblendn|Unpassnde Einstellungsn ausblendn|Verberg nie-passende instellingen
+63|Blendet Eistellunga aus, die ned zur jetzichen Such passn.|Blended Einstellungsn aus, die nich zur jetzichen Suche passn.|Verbergt instellingen die nie bij de huidige zoekopdracht passen.
+64|Unpassende Reiter ausblendn|Unpassnde Reider ausblendn|Verberg nie-passende tabs
+65|Blendet Reiter aus, in dene ka Eistellung zur jetzichen Such passt.|Blended Reider aus, in dene geene Einstellung zur jetzichen Suche passd.|Verbergt tabs zonder instellingen die bij de huidige zoekopdracht passen.
+66|Sichtbarkeit vo deaktivierde Eistellunga|Sichtbarkeit von deaktivierdn Einstellungsn|Zichtbaorheid van uitgeschakelde instellingen
+67|Stellt ei, ob deaktivierde Eistellunga sichtbar bleibn oder aus de Listn ausblendt wern.|Stelld ein, ob deaktivierde Einstellungsn sichdbar bleim oder aus de Listn ausgeblendd wern.|Bepaolt of uitgeschakelde instellingen zichtbaor blijven of uit de lijsten verborgen worden.
+68|Sichtbar|Sichdbar|Zichtbaor
+69|Ausblendt|Ausgeblendd|Verborgen
+70|Fokusrahmen-Modus|Fokusrahmen-Modus|Focusrandstand
+71|Stellt ei, wann Tastatur-Fokusrahmen um die fokussierdn Regler gezeichnet wern.|Stelld ein, wann Tastatur-Fokusrahmen um de fokussierdn Rechler gezeichned wern.|Bepaolt wanneer toetsenbordfocusranden rond de regelaors met focus getekend worden.
+72|Bloß Tastatur|Bloß Tastadur|Alleen toetsenbord
+73|Immer|Immer|Altijd
+74|Nie|Nie|Nooit
+75|Gamepad-Hinweise|Gamepad-Hinweise|Controllerwenken
+76|Zeicht passende Knopfhinweise, wenn mer a Gamepad hernimmt.|Zeicht passnde Gnobbhinweise, wenn mer n Gamepad nimmt.|Laat passende knopwenken zien as ge een controller gebruikt.
+77|Überlacherter Zerüggsetzknopf|Überlagerder Zurücksetzgnobb|Terugzetknop bovenop
+78|Zeicht an Zerüggsetzknopf bei Eistellunga, deren aktueller Wert vom Standardwert abweicht.|Zeicht n Zurücksetzgnobb bei Einstellungsn, deren agdueller Werd vom Standardwerd abweichd.|Laat de terugzetknop zien bij instellingen waorvan de waorde afwijkt van de standaardwaorde.
+79|Überlacherter Rückgängig-Knopf|Überlagerder Rückgängig-Gnobb|Ongedaon-knop bovenop
+80|Zeicht an Rückgängig-Knopf bei gännerte Eistellunga, damit mer den übernommenen Wert zerüggholt.|Zeicht n Rückgängig-Gnobb bei geänderdn Einstellungsn, damit mer den übernommenen Werd zurückhold.|Laat een ongedaon-knop zien bij veraanderde instellingen om de toegepaste waorde terug te krijgen.
+81|Aktionsknöpf immer zeign|Agdionsgnöbbe immer zeign|Actieknoppe altijd laten zien
+82|Lässt die Zerüggsetz- und Rückgängig-Knöpf sichtbar, wenn die Überlacherung eigschaltn is, und zeicht ned verfügbare Aktionen als deaktiviert.|Lässd de Zurücksetz- und Rückgängig-Gnöbbe sichdbar, wenn de Überlagerung eingeschaltn is, und zeicht nich verfüchbare Agdionen als deaktivierd.|Houdt de terugzet- en ongedaon-knoppe zichtbaor as de overlay ingeschakeld is, en laat onbeschikbare acties als uitgeschakeld zien.
+83|Des Projekt über Ko-fi unterstützn|S'Projekt über Ko-fi unterstützn|Steun 't project via Ko-fi
+84|Macht die Ko-fi-Seidn vom FlashyReese in deim Browser auf.|Machde de Ko-fi-Seide von FlashyReese in deim Browser uff.|Maokt de Ko-fi-pagina van FlashyReese in oewe browser open.
+85|Schau der meine annern Projekte a|Gugg dir meine andern Projekte an|Bekiek m'n andere projecten
+86|Macht https://flashyreese.me/projects in deim Browser auf.|Machde https://flashyreese.me/projects in deim Browser uff.|Maokt https://flashyreese.me/projects in oewe browser open.
+87|%s ms|%s ms|%s ms
+88|%s Ergebnisse|%s Ergebnise|%s resultaoten
+89|Ersetzt die Sodium-Eistellungsseidn|Ersetzt de Sodium-Einstellungsseide|Vervangt 't instellingsscherm van Sodium
+90|Ersetzt die Sodium-Eistellungsseidn, damit mers leichter bediena koo.|Ersetzt de Sodium-Einstellungsseide, damit mer's leichter bedienn gann.|Vervangt 't instellingsscherm van Sodium om 't gebruik makkelijker te maoken.

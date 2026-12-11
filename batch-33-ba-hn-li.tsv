@@ -1,0 +1,91 @@
+0|Көйләүҙәрҙе эҙләү…|Søk etter innstillingar…|Zeuk nao opties…
+1|йыйылған|samanslegen|ingeklap
+2|йәйелгән|utvida|oetgeklap
+3|Был көйләү ҡулланырлыҡ түгел|Denne innstillingi er ikkje tilgjengeleg|Dees optie is neet besjikbaar
+4|%s ғәҙәти ҡиммәтен ҡайтарыу|Set %s attende til standardverdet|Zèt %s trök op de standaardwaerd
+5|%s үҙгәрештәрен кире алыу|Gjer umbrøytingane i %s ugjorde|Maak de verangeringe aan %s ongedaan
+6|Вертикаль күсереү һыҙаты|Loddrett rullefelt|Verticaal sjroelbalke
+7|Горизонталь күсереү һыҙаты|Vassrett rullefelt|Horizontaal sjroelbalke
+8|Күсереү өсөн өҫкә йәки аҫҡа уҡҡа баҫығыҙ|Trykk pil upp eller ned for å rulla|Drök op de piel nao baove of ónger óm te sjroele
+9|Күсереү өсөн һулға йәки уңға уҡҡа баҫығыҙ|Trykk pil vinstre eller høgre for å rulla|Drök op de piel nao links of rechts óm te sjroele
+10|Алмаштырыу|Skift|Sjakel
+11|Киләһе ҡиммәт|Neste verde|Volgende waerd
+12|Ҡиммәтте көйләү|Brigd verdet|Pas de waerd aan
+13|Әҙер|Ferdug|Gereid
+14|Шыуҙырғыс ҡиммәтен үҙгәртеү|Brigd verdet åt glidestaven|Bewirk de waerd van de sjóefregeler
+15|Үҙгәртеү|Brigda|Bewirk
+16|Йәйеү|Utvida|Klap oet
+17|Йыйыу|Slå saman|Klap in
+18|Ҡайтарыу|Setja attende|Zèt trök
+19|Кире алыу|Gjera ugjort|Maak ongedaan
+20|Алдағы һалынма|Fyre fane|Veurrige tab
+21|Киләһе һалынма|Neste fane|Volgende tab
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Дөйөм|Ålment|Algemein
+24|Reese's Sodium Options ҡабыҙыу|Slå på Reese's Sodium Options|Sjakel Reese's Sodium Options in
+25|Sodium көйләүҙәр экранын Reese's Sodium Options менән алмаштыра. Һүндерелгәндә Sodium ғәҙәти экраны күрһәтелә. Был көйләүҙе ҡулланғанда экран яңынан асыла.|Byter ut innstillingsskjermen åt Sodium med Reese's Sodium Options. Når innstillingi er avslegi, vert standardskjermen åt Sodium synt. Når innstillingi vert nytta, opnar skjermen seg på nytt.|Vervangtj 't optiesjerm van Sodium door Reese's Sodium Options. Es de optie oetgesjakeld is, wèrt 't standaardsjerm van Sodium getoend. Es se dees optie toepas, geit 't sjerm opnuuj ope.
+26|Күренеш|Utsjånad|Oetzich
+27|Торош|Åtferd|Gedraag
+28|Ярҙам|Studnad|Steun
+29|Һалынма башлыҡтарындағы билдәләр|Ikon i faneoverskriftene|Pictogramme in tabkoppe
+30|Һалынма башлыҡтарында мод билдәләре күрһәтелеүен билдәләй.|Avgjer um modifikasjonsikon vert synte i faneoverskriftene.|Bepaolt of modpictogramme in de tabkoppe getoend waere.
+31|Һалынма башлыҡтарындағы версия билдәләре|Versjonsmerke i faneoverskriftene|Versielabels in tabkoppe
+32|Һалынма башлыҡтарында мод версия билдәләре күрһәтелеүен билдәләй.|Avgjer um versjonsmerki åt modifikasjonane vert synte i faneoverskriftene.|Bepaolt of versielabels van mods in de tabkoppe getoend waere.
+33|Һалынма башлыҡтарын йыйыу режимы|Samanslegingsmåte for faneoverskrifter|Inklapmodus van tabkoppe
+34|Ян панелдә мод һалынмалары башлыҡтарының нисек йәйелеүен һәм йыйылыуын билдәләй.|Avgjer korleis faneoverskriftene åt modifikasjonane vert utvida og samanslegne i sidepanelet.|Bepaolt wie de tabkoppe van mods in de ziejbalk in- en oetklappe.
+35|Һайланған төркөм|Vald hop|Gekoze groep
+36|Барыһы ла йәйелгән|Alle utvida|Alles oetgeklap
+37|Ҡулдан|Med handi|Mit de hand
+38|Һалынма башлыҡтары|Faneoverskrifter|Tabkoppe
+39|Йыйыу режимы Барыһы ла йәйелгән булғанда мод башлыҡтары юлдарын күрһәтә.|Syner overskriftsradene åt modifikasjonane når samanslegingsmåten er sett til Alle utvida.|Toent de rieje modkoppe es de inklapmodus op Alles oetgeklap sjteit.
+40|Бер битле төркөмдәрҙе йыйыу|Slå saman hopar med éi sida|Klap groepe mit ein pagina in
+41|Бер битле модтарҙың башлығын ғына күрһәтә, өҫтәмә бит һалынмаһын күрһәтмәй.|Syner berre faneoverskrifti åt modifikasjonar med éi sida, utan ei attåtliggjande sidefane.|Toent bie mods mit ein pagina allein de tabkop, zónger 'n extra paginatab.
+42|Йыйылмалы төркөмдәр|Hopar som kann slåast saman|Inklapbare groepe
+43|Биттәге көйләү төркөмдәре башлыҡтарына баҫып аҫтағы көйләүҙәрҙе йыйырға йәки йәйергә мөмкинлек бирә.|Gjer det mogelegt å klikka på overskriftene åt innstillingshopar for å slå saman eller utvida innstillingane under deim.|Maak de koppe van optiegroepe aanklikbaar óm de opties d'rónger in of oet te klappe.
+44|Аңлатма күрһәтеү тотҡарлығы|Drygjing av verktøytips|Vertraeging van tooltip
+45|Аңлатма күрһәтелгәнсе күрһәткестең көйләү өҫтөндә күпме торорға тейешлеген билдәләй.|Avgjer kor lenge peikaren må vera yver ei innstilling fyrr verktøytipset vert synt.|Bepaolt wie lang de wiezer baove 'n optie moot blieve veurdat de tooltip versjient.
+46|Аңлатмаларҙа көйләү танытҡыстары|Innstillingsmerke i verktøytips|Optie-ID's in tooltips
+47|Көйләү танытҡыстарын аңлатмаларының өҫкө өлөшөндә күрһәтә.|Syner kjennemerki åt innstillingane øvst i verktøytipsi deira.|Toent de optie-ID's baoveaan de tooltips.
+48|Төҫ темалары|Litetema|Kleurthema's
+49|Һалынма төймәләре, көйләү идаралыҡтары һәм аңлатма ситтәре һәр модтың төҫ темаһын ҡулланыуын билдәләй.|Avgjer um faneknappar, innstillingsstyring og verktøytipsrammor nyttar litetemaet åt kvar modifikasjon.|Bepaolt of tabknoppe, optieregelers en tooltipranje 't kleurthema van eder mod gebroeke.
+50|Тема төҫөндәге башлыҡтар һәм тамғалар|Overskrifter og merke i temaliter|Koppe en labels in themakleure
+51|Һәр модтың төҫ темаһын һалынма башлыҡтарына, мод билдәләренә һәм көйләү төркөмдәре тамғаларына ҡуллана.|Nyttar litetemaet åt kvar modifikasjon på faneoverskrifter, ikon og merke åt innstillingshopar.|Pas 't kleurthema van eder mod toe op tabkoppe, modpictogramme en labels van optiegroepe.
+52|Тема төҫөндәге аңлатма ситтәре|Verktøytipsrammor i temaliter|Tooltipranje in themakleure
+53|Һәр модтың төҫ темаһын уның көйләү аңлатмалары ситтәренә ҡуллана.|Nyttar litetemaet åt kvar modifikasjon på rammone kring verktøytipsi åt innstillingane hans.|Pas 't kleurthema van eder mod toe op de ranje van zien optietooltips.
+54|Хәрәкәтте кәметеү|Mindre rørsla|Minder beweging
+55|Һалынма башлыҡтарындағы яҙыуҙың хәрәкәтле күсеүен һәм күрһәткестең әкренләп юғалыуын һүндерә.|Slær av livande tekstrulling i faneoverskriftene og bleikningi av peikaren.|Sjakelt 't geanimeerd sjroele van tabkoptekst en 't verbleke van de wiezer oet.
+56|Ҡиммәттәрҙе кире тәртиптә алмаштырыу|Skift verde i umvend rad|Waerde in ómgekeerde volgorde
+57|Цикллы идаралыҡтарға сысҡандың уң төймәһе менән баҫып алдағы ҡиммәттәргә ҡайтырға мөмкинлек бирә.|Gjer det mogelegt å høgreklikka på kringskiftande styringar for å ganga attende til fyrre verde.|Mit de rechtermuusknoop op 'n cyclische regeler kinse nao de veurrige waerd.
+58|Shift һәм күсереү менән шыуҙырғыстарҙы көйләү|Brigda glidestavar med Shift og rulling|Pas sjóefregelers aan mit Shift en sjroele
+59|Shift төймәһен тотоп торғанда шыуҙырғыс өҫтөндә сысҡан тәгәрмәсен әйләндереп ҡиммәтте көйләргә мөмкинлек бирә.|Gjer det mogelegt å rulla yver glidestavar medan Shift er halde nede for å brigda verdi deira.|Lèt dich mit ingedrökde Shift baove sjóefregelers sjroele óm de waerde aan te passe.
+60|Эҙләү һөҙөмтәләре сиге|Grensa for søkjeresultat|Limiet van zeukresultate
+61|Эҙләүгә тура килгән көйләүҙәрҙең иң ҙур һанын билдәләй.|Avgjer det største talet på samsvarande innstillingar som søket gjev attende.|Bepaolt 't maximumaantal passende opties det de zeukopdrach trökgeuf.
+62|Тура килмәгән көйләүҙәрҙе йәшереү|Gøym innstillingar som ikkje svarar til søket|Verberg neet-passende opties
+63|Хәҙерге эҙләүгә тура килмәгән көйләүҙәрҙе йәшерә.|Gøymer innstillingar som ikkje svarar til det noverande søket.|Verbergjt opties die neet bie de huidige zeukopdrach passe.
+64|Тура килмәгән һалынмаларҙы йәшереү|Gøym fanor som ikkje svarar til søket|Verberg neet-passende tabs
+65|Хәҙерге эҙләүгә тура килгән көйләүҙәре булмаған һалынмаларҙы йәшерә.|Gøymer fanor som ikkje hev innstillingar som svarar til det noverande søket.|Verbergjt tabs zónger opties die bie de huidige zeukopdrach passe.
+66|Һүндерелгән көйләүҙәрҙең күренеүе|Synlegheit åt avslegne innstillingar|Zichbaarheid van oetgesjakelde opties
+67|Һүндерелгән көйләүҙәрҙең исемлектә күренеп тороуын йәки йәшерелеүен билдәләй.|Avgjer um avslegne innstillingar vert verande synlege eller gøymde frå listone.|Bepaolt of oetgesjakelde opties zichbaar blieve of oet de lies verborge waere.
+68|Күренә|Synt|Getoend
+69|Йәшерелгән|Gøymt|Verborge
+70|Фокус сиктәре режимы|Måte for fokusramma|Focusrandmodus
+71|Фокустағы идаралыҡтар тирәләй клавиатура фокусы сиктәренең ҡасан һыҙылыуын билдәләй.|Avgjer når tastaturfokusrammone vert teikna kring styringane i fokus.|Bepaolt wienie de toetsemboordfocusrand rónd regelers mit focus geteikend wèrt.
+72|Клавиатура ғына|Berre tastatur|Allein toetsemboord
+73|Һәр ваҡыт|Stødt|Altyd
+74|Бер ҡасан да|Aldri|Noets
+75|Уйын контроллеры күрһәтмәләре|Rettleiding åt spelstyrar|Controllerwenke
+76|Уйын контроллерын ҡулланғанда ярашлы төймә күрһәтмәләрен күрһәтә.|Syner høvelege knappetips når ein spelstyrar vert nytta.|Toent passende knopwenke bie 't gebroek van 'ne controller.
+77|Өҫтәге ҡайтарыу төймәһе|Yverlagd attendesetjingsknapp|Trökzètknop op de optie
+78|Хәҙерге ҡиммәте ғәҙәти ҡиммәттән айырылған көйләүҙәрҙә ғәҙәти ҡиммәткә ҡайтарыу төймәһен күрһәтә.|Syner knappen for å setja standardverdet attende ved innstillingar der noverande verde skil seg frå standardverdet.|Toent de trökzètknop bie opties waovan de waerd aafwikt van de standaardwaerd.
+79|Өҫтәге кире алыу төймәһе|Yverlagd knapp for ugjering|Ongedaan-knop op de optie
+80|Үҙгәртелгән көйләүҙәрҙә ҡулланылған ҡиммәтте ҡайтарыу өсөн кире алыу төймәһен күрһәтә.|Syner ein knapp ved brigda innstillingar for å få att verdet som er teke i bruk.|Toent 'ne ongedaan-knop bie verangerde opties óm de toegepaste waerd trök te kriege.
+81|Ғәмәл төймәләрен һәр ваҡыт күрһәтеү|Syn handlingsknappar stødt|Toon actieknoppe altyd
+82|Өҫтәге ҡатлам ҡабыҙылғанда ҡайтарыу һәм кире алыу төймәләрен күренерлек итә, мөмкин булмаған ғәмәлдәрҙе һүндерелгән итеп күрһәтә.|Held attendesetjings- og ugjeringsknappane synlege når yverlaget er påslege, og syner utilgjengelege handlingar som avslegne.|Hawt trökzèt- en ongedaan-knoppe zichbaar es de overlay ingesjakeld is, en toent neet-besjikbare acties es oetgesjakeld.
+83|Проектҡа Ko-fi аша ярҙам итеү|Stud prosjektet gjenom Ko-fi|Steun 't project via Ko-fi
+84|Браузерҙа FlashyReese Ko-fi битен аса.|Opnar Ko-fi-sida åt FlashyReese i netlesaren din.|Maak de Ko-fi-pagina van FlashyReese ope in diene browser.
+85|Башҡа проекттарымды ҡарау|Sjå dei andre prosjekti mine|Bekiek mien angere projecte
+86|Браузерҙа https://flashyreese.me/projects адресын аса.|Opnar https://flashyreese.me/projects i netlesaren din.|Maak https://flashyreese.me/projects ope in diene browser.
+87|%s мс|%s ms|%s ms
+88|Һөҙөмтәләр: %s|%s resultat|%s resultate
+89|Sodium көйләүҙәр экранын алмаштыра|Byter ut innstillingsskjermen åt Sodium|Vervangtj 't optiesjerm van Sodium
+90|Ҡулланыусыға уңайлыраҡ булһын өсөн Sodium көйләүҙәр экранын алмаштыра.|Byter ut innstillingsskjermen åt Sodium for å betra brukarupplivingi.|Vervangtj 't optiesjerm van Sodium óm 't gebroek te verbetere.

@@ -1,0 +1,91 @@
+0|尋諸設定…|Suach Einstellunga…|Busca maga opcion…
+1|已收|eiklabbt|plegao
+2|已展|aufklabbt|abierto
+3|此設不可用|De Einstellung is ned verfügbar|Este opcion no disponible
+4|復%s之初值|Setz %s auf'n Standardwert zruck|Volve %s na valor original
+5|撤%s之變|Mach d'Änderunga an %s rückgängig|Deshace maga cambio na %s
+6|縱捲條|Senkrechter Scrollbalken|Barra de desplazamiento vertical
+7|橫捲條|Waagrechter Scrollbalken|Barra de desplazamiento horizontal
+8|按上下鍵以捲|Druck Pfeil auffe oder owe zum Scrolln|Aprieta flecha arriba o abajo para desplaza
+9|按左右鍵以捲|Druck Pfeil links oder rechts zum Scrolln|Aprieta flecha izquierda o derecha para desplaza
+10|易其狀|Umschoitn|Alterna
+11|次值|Nächster Wert|Siguiente valor
+12|調值|Wert oapassn|Ajusta valor
+13|畢|Fertig|Acabao
+14|改滑桿之值|Wert vom Schiabregler ändern|Edita valor del control deslizante
+15|改|Ändern|Edita
+16|展|Aufklappn|Abri
+17|收|Eiklappn|Plega
+18|復初|Zrucksetzn|Restablece
+19|撤改|Rückgängig macha|Deshace
+20|前籤|Voriger Reiter|Pestaña anterior
+21|後籤|Nächster Reiter|Pestaña siguiente
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|通設|Olgmoa|General
+24|啟 Reese's Sodium Options|Reese's Sodium Options eischaltn|Activa Reese's Sodium Options
+25|以 Reese's Sodium Options 易 Sodium 之設面。若停此設，則示 Sodium 原面。施此設，復啟其面。|Ersetzt d'Sodium-Einstellungsseitn durch Reese's Sodium Options. Wann's ausgschaltn is, werd d'Standardseitn vo Sodium zoagt. Beim Übernehma vo dera Einstellung geht d'Seitn wieda auf.|Ta reemplaza el pantalla de opcion de Sodium con Reese's Sodium Options. Si desactivado, ta aparece el pantalla original de Sodium. Al aplica este opcion, ta abri otra vez el pantalla.
+26|形貌|Aussehn|Apariencia
+27|行狀|Verhoitn|Comportamiento
+28|助|Unterstützung|Apoyo
+29|籤首圖誌|Symbole in de Reiterüberschriftn|Icono na encabezado de pestaña
+30|定模組圖誌顯於籤首與否。|Stellt ei, ob Mod-Symbole in de Reiterüberschriftn zoagt werdn.|Ta controla si ta aparece maga icono de mod na maga encabezado de pestaña.
+31|籤首版本誌|Versionsangabn in de Reiterüberschriftn|Etiqueta de version na encabezado
+32|定模組版本誌顯於籤首與否。|Stellt ei, ob Mod-Versionen in de Reiterüberschriftn zoagt werdn.|Ta controla si ta aparece maga etiqueta de version de mod na maga encabezado de pestaña.
+33|籤首收展之式|Klappmodus vo de Reiterüberschriftn|Modo de plega encabezado de pestaña
+34|定旁欄諸模組之籤首如何收展。|Stellt ei, wia de Reiterüberschriftn vo de Mods in da Seitnleistn auf- und eiklappt werdn.|Ta controla como ta abri y plega maga encabezado de pestaña del mod na barra lateral.
+35|所選之組|Ausgwählte Gruppn|Grupo escogido
+36|悉展|Ois aufklappt|Todo abierto
+37|手調|Von Hand|Manual
+38|籤首|Reiterüberschriftn|Encabezado de pestaña
+39|收展之式為悉展時，示模組諸首列。|Zoagt de Mod-Überschriftn, wann da Klappmodus auf Ois aufklappt steht.|Ta mostra maga fila de encabezado del mod si el modo de plega ta na Todo abierto.
+40|收單頁之組|Eiseitige Gruppn eiklappn|Plega grupo de un pagina
+41|模組僅一頁者，惟示籤首，不另示頁籤。|Zoagt bei Mods mit oana Seitn bloß d'Reiterüberschrift, ohne an extra Seitnreiter.|Para mod con un pagina, ta mostra solamente su encabezado de pestaña, sin otro pestaña de pagina.
+42|可收之組|Eiklappbare Gruppn|Grupo plegable
+43|使頁中組首可按，以收展其下諸設。|Macht d'Gruppenüberschriftn anklickbar, damit ma d'Einstellunga drunta auf- und eiklappn ko.|Ta permite hace clic na encabezado de grupo de opcion na un pagina para plega o abri maga opcion abajo.
+44|提示之遲|Wartezeit für Tooltips|Demora del aviso
+45|定指標留於設上幾時，乃顯其提示。|Stellt ei, wia lang da Zeiger über oana Einstellung bleim muaß, bis da Tooltip erscheint.|Ta controla cuanto tiempo debe queda el puntero encima del opcion antes aparece su aviso.
+46|提示中設之識名|Einstellungs-IDs in Tooltips|Identificador de opcion na aviso
+47|示諸設識名於其提示之首。|Zoagt de Einstellungs-IDs obm in de Tooltips.|Ta mostra maga identificador de opcion na parte de arriba del aviso.
+48|色式|Farbthemen|Tema de color
+49|定籤鈕、設控及提示之框，是否從各模組之色式。|Stellt ei, ob Reiterknöpf, Einstellungsregler und Tooltiprahmen s'Farbthema vom jeweiligen Mod hernehma.|Ta controla si maga boton de pestaña, control de opcion y borde de aviso ta usa el tema de color de cada mod.
+50|從色式之首與誌|Überschriftn und Beschriftunga in Themafarbn|Encabezado y etiqueta con color del tema
+51|以各模組之色式施於籤首、圖誌及設組之名。|Wendet s'Farbthema vo jedem Mod auf Reiterüberschriftn, Mod-Symbole und Gruppnbeschriftunga o.|Ta aplica el tema de color de cada mod na encabezado de pestaña, icono de mod y etiqueta de grupo de opcion.
+52|從色式之提示框|Tooltiprahmen in Themafarbn|Borde de aviso con color del tema
+53|以各模組之色式施於其設之提示框。|Wendet s'Farbthema vo jedem Mod auf d'Rahmen vo seine Einstellungs-Tooltips o.|Ta aplica el tema de color de cada mod na maga borde del aviso de su opcion.
+54|減動|Weniger Bewegung|Menos movimiento
+55|止籤首之文動捲及指標漸隱。|Schoit des animierte Scrolln vo Reiterüberschriftn und des Ausblendn vom Zeiger aus.|Ta desactiva el desplazamiento animado del texto de encabezado y el desaparicion gradual del puntero.
+56|逆次易值|Werte rückwärts durchschaltn|Cambia valor na orden inverso
+57|可右按循環之控，以返前值。|Mit am Rechtsklick auf an Wechselschalter geht's zum vorherigen Wert zruck.|Ta permite hace clic derecho na control ciclico para volve na valor anterior.
+58|以 Shift 及捲輪調滑桿|Schiabregler mit Shift und Mausradl oapassn|Ajusta control deslizante con Shift y rueda
+59|持 Shift 而捲滑桿上之輪，可調其值。|Bei druckter Shift-Tastn ko ma mit'm Mausradl überm Schiabregler den Wert ändern.|Ta permite desplaza con rueda del raton encima del control deslizante mientras ta aprieta Shift para ajusta su valor.
+60|尋得之數限|Grenz für Suachergebnisse|Limite de resultado de busqueda
+61|定尋得相合諸設之最多數。|Stellt d'Höchstzahl vo passende Einstellunga ei, de bei da Suach zruckkemman.|Ta controla el cantidad maximo de opcion que el busqueda ta encontra.
+62|隱不合之設|Unpassende Einstellunga ausblendn|Esconde maga opcion que no coincide
+63|隱不合今尋之諸設。|Blendt Einstellunga aus, de ned zur jetzign Suach passn.|Ta esconde maga opcion que no coincide con el busqueda actual.
+64|隱不合之籤|Unpassende Reiter ausblendn|Esconde maga pestaña que no coincide
+65|籤中無合今尋之設者，隱之。|Blendt Reiter aus, in de koa Einstellung zur jetzign Suach passt.|Ta esconde maga pestaña que no tiene opcion que coincide con el busqueda actual.
+66|停用之設可見與否|Sichtbarkeit vo deaktivierte Einstellunga|Visibilidad de opcion desactivado
+67|定停用之設留於列中可見，抑或隱之。|Stellt ei, ob deaktivierte Einstellunga sichtbar bleim oder aus de Listen ausblendt werdn.|Ta controla si maga opcion desactivado queda visible o ta esconde na lista.
+68|顯|Sichtbar|Visible
+69|隱|Ausblendt|Escondido
+70|焦框之式|Fokusrahmen-Modus|Modo del borde de enfoque
+71|定何時繪鍵盤焦框於受焦之控周。|Stellt ei, wann Tastatur-Fokusrahmen um de ausgewählten Regler zeichnet werdn.|Ta controla cuando ta dibuja el borde de enfoque del teclado alrededor del control enfocado.
+72|惟鍵盤|Bloß Tastatur|Teclado solamente
+73|恆|Oiwei|Siempre
+74|不|Nia|Nunca
+75|遊戲柄之指引|Gamepad-Hinweise|Guia del mando
+76|用遊戲柄時，因其境而示諸鈕之指引。|Zoagt passende Knopfhinweise, wann ma a Gamepad hernimmt.|Ta mostra maga aviso de boton segun el situacion cuando ta usa mando de juego.
+77|復初鈕覆層|Überlagerter Zrucksetzknopf|Boton superpuesto de restablece
+78|設今值異於初值者，示其復初鈕。|Zoagt an Zrucksetzknopf bei Einstellunga, deren aktueller Wert vom Standardwert abweicht.|Ta mostra el boton para restablece el valor original na opcion que tiene otro valor actual.
+79|撤改鈕覆層|Überlagerter Rückgängig-Knopf|Boton superpuesto de deshace
+80|於已改之設示撤改鈕，以復已施之值。|Zoagt an Rückgängig-Knopf bei gänderte Einstellunga, damit ma den übernommenen Wert zruckhoit.|Ta mostra un boton de deshace na maga opcion cambiao para volve na valor ya aplicao.
+81|恆示操作諸鈕|Aktionsknöpf oiwei zoagn|Mostra siempre maga boton de accion
+82|覆層啟時，復初與撤改之鈕恆顯；不可行者示為停用。|Lasst d'Zrucksetz- und Rückgängig-Knöpf sichtbar, wann d'Überlagerung eingschaltn is, und zoagt ned verfügbare Aktionen als deaktiviert.|Ta mantene visible el boton de restablece y deshace cuando activado el superposicion, y ta mostra como desactivado maga accion no disponible.
+83|由 Ko-fi 助此作|S'Projekt über Ko-fi unterstützn|Apoya el proyecto por medio de Ko-fi
+84|於覽器中啟 FlashyReese 之 Ko-fi 頁。|Macht d'Ko-fi-Seitn vom FlashyReese in deim Browser auf.|Ta abri el pagina Ko-fi de FlashyReese na tu navegador.
+85|觀吾他作|Schau da meine andern Projekte o|Mira mi maga otro proyecto
+86|於覽器中啟 https://flashyreese.me/projects 此址。|Macht https://flashyreese.me/projects in deim Browser auf.|Ta abri https://flashyreese.me/projects na tu navegador.
+87|%s 毫秒|%s ms|%s ms
+88|得 %s 項|%s Ergebnisse|%s resultado
+89|易 Sodium 之設面|Ersetzt d'Sodium-Einstellungsseitn|Ta reemplaza el pantalla de opcion de Sodium
+90|易 Sodium 之設面，以便用者。|Ersetzt d'Sodium-Einstellungsseitn, damit ma's leichter bediena ko.|Ta reemplaza el pantalla de opcion de Sodium para mejora el experiencia del usuario.
