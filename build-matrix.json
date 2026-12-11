@@ -1,9 +1,9 @@
 {
   "stable_combinations": 68,
   "snapshot_combinations": 8,
-  "archive_validated": 2,
+  "archive_validated": 65,
   "runtime_validated": 0,
-  "pending_stable": 66,
+  "pending_stable": 3,
   "stable": [
     {
       "mc": "26.4",
@@ -31,7 +31,28 @@
       "version": "mc26.3-2.2.9+fabric",
       "id": "4J9doNaF",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "06b52e1227c9ba98c99675aa499a74e327017283a5dbac2a45fe3c38b603dac24aa3593902181c5fd86f26c4c83733db740a7b616d13bcfb40ba7226366d60c6",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.3",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-fabric.jar",
+      "sha256": "4531f569edecff549613c4c1ef46af0283637c21ccd509b01e86e7b378154e11",
+      "size": 336706
     },
     {
       "mc": "26.3",
@@ -39,7 +60,29 @@
       "version": "mc26.3-2.2.9+neoforge",
       "id": "CUDcWaUa",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "a563152c77c1448abcc4e04c8750889c166a3af8a08ca80578981d54aecb81b3612fbf4525a133f3a485254cd47abb2c6ba3860d66fa83e176a5e2071f038af1",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.3",
+      "neoforge_compile_version": "26.3.0.118",
+      "fml_compile_version": "12.0.17",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-neoforge.jar",
+      "sha256": "6dc3a5a840e9b308b5416d9ac72d5fc100b0c3fc68db64e2bd858b817270df39",
+      "size": 337313
     },
     {
       "mc": "26.2",
@@ -47,7 +90,28 @@
       "version": "mc26.2-2.2.9+fabric",
       "id": "fZ8fhgCc",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "2e4d780069a9e09262cc11152c25bd6778715fa313c6e800c35f9b38da923a35fc83805498bd2b3f17f58c77aa3403ad26161cc7d7a42bbe7fe5a1fec11bccff",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.2",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-fabric.jar",
+      "sha256": "770e6cfef716f52c63a0ede26e13b67fa2cd367fb77af9e2a33e8da829f64e3c",
+      "size": 336705
     },
     {
       "mc": "26.2",
@@ -55,7 +119,29 @@
       "version": "mc26.2-2.2.9+neoforge",
       "id": "QzCiwkrg",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "0d86454b66cd4cb411fa215ad2d5fb1999243096dd39e1266c190d0c3ae3918491fffcf54cd8a7a03cc76e6c7d4f8859b63a098bb1a9f43e07bd12f493d7450d",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.2",
+      "neoforge_compile_version": "26.2.0.95",
+      "fml_compile_version": "11.0.16",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-neoforge.jar",
+      "sha256": "f306d14e9072c069e9034689877da30f5967ed705be18c9d6a465fb995697557",
+      "size": 337312
     },
     {
       "mc": "26.1.2",
@@ -63,7 +149,28 @@
       "version": "mc26.1.2-2.2.9+fabric",
       "id": "5cMwdl7G",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "fb07caf277ea2246719df2591c63bcba8a167b3c2b024dce949ef1104415fa28821c3e825ed4bb42fd1e6d142fe939bb2fea66ff8bc6d4f011ce817fa3e9e2fb",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.1.2",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-fabric.jar",
+      "sha256": "6bcfcaae3ee1ce5ca18890582e28e6d352bf47fa46d2fcbee25ed72968f7bdcf",
+      "size": 336707
     },
     {
       "mc": "26.1.2",
@@ -71,7 +178,29 @@
       "version": "mc26.1.2-2.2.9+neoforge",
       "id": "B0MsoArY",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "0ff36b52c6ac5fc2dae2b46f27575c97665c59b28ca3ef06636786093a0351df156cf12240f8a92ec0149dc7b94a0258412cb20bb3d8241c3aac8f923f77691a",
+      "source_keys": 91,
+      "exact_source_matches": 91,
+      "language_files": 138,
+      "entries": 12246,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc26.1.2",
+      "neoforge_compile_version": "26.1.2.130",
+      "fml_compile_version": "11.0.15",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-neoforge.jar",
+      "sha256": "fff4f4b3d515cc7fbc3705a7bf8ebe078e28f6409ba4c7de112cd4180a9eb856",
+      "size": 337315
     },
     {
       "mc": "1.21.11",
@@ -79,7 +208,30 @@
       "version": "mc1.21.11-2.2.9+fabric",
       "id": "plO4qIIS",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "b69b806e9936857ec4f032edfdfa35c6f6d38c631aa89dc29571eab370af723c0cea2f591d9906b832325613e5950db16b0b6ec9ffec4767743dd7236b270c12",
+      "source_keys": 91,
+      "exact_source_matches": 90,
+      "language_files": 138,
+      "entries": 12111,
+      "unfilled_entries_excluding_six_review_codes": 135,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 135
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc1.21.11",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-fabric.jar",
+      "sha256": "5ffa1d99c74d4764b57f6f79cc562a5fa4eaee971c01458342e746381d44bd7c",
+      "size": 332955
     },
     {
       "mc": "1.21.11",
@@ -87,7 +239,31 @@
       "version": "mc1.21.11-2.2.9+neoforge",
       "id": "pUozf1GB",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "6eaa09a3fb92fff1bc217ecd0410b04c6c4cea3d88e8bde0e0defde0ddd54d1bf6cda88664a91e994704977cdbc34e7ab6212d6707b4dadc997a2c356012dccc",
+      "source_keys": 91,
+      "exact_source_matches": 90,
+      "language_files": 138,
+      "entries": 12111,
+      "unfilled_entries_excluding_six_review_codes": 135,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 135
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc1.21.11",
+      "neoforge_compile_version": "21.11.48",
+      "fml_compile_version": "10.0.36",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-neoforge.jar",
+      "sha256": "e0bec29e65e8a508470e7a5619c7608112870c774da2dbf5ceb7b8149bba48d0",
+      "size": 333564
     },
     {
       "mc": "1.21.1",
@@ -95,7 +271,30 @@
       "version": "mc1.21.1-2.2.9+fabric",
       "id": "LY0HYKHO",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f8c0cd9b1ebb35b32f2388328216570bd30745a42c825783255e8aec4d122fd5d3b19c9cbbf6ca5085e6df7e2d733da10cb49101a23bf418dd95226144907233",
+      "source_keys": 91,
+      "exact_source_matches": 90,
+      "language_files": 138,
+      "entries": 12111,
+      "unfilled_entries_excluding_six_review_codes": 135,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 135
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc1.21.1",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-fabric.jar",
+      "sha256": "b4acfd42c64f174b14b876485c50fdb7057e872f478238a1b94f8db094224f1d",
+      "size": 332938
     },
     {
       "mc": "1.21.1",
@@ -103,7 +302,31 @@
       "version": "mc1.21.1-2.2.9+neoforge",
       "id": "j25gmOs5",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4",
+      "source_keys": 91,
+      "exact_source_matches": 90,
+      "language_files": 138,
+      "entries": 12111,
+      "unfilled_entries_excluding_six_review_codes": 135,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 135
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.9+mc1.21.1",
+      "neoforge_compile_version": "21.1.248",
+      "fml_compile_version": "4.0.43",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-neoforge.jar",
+      "sha256": "fa3e93380ebe7e551b7a05b170840cd5e9481b6f6313a5aead4958a8b54bd311",
+      "size": 333547
     },
     {
       "mc": "26.1",
@@ -111,7 +334,30 @@
       "version": "mc26.1.2-2.2.3+fabric",
       "id": "laVM31w1",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "abf9935a392dd1181c731e0cfbbec2e1d105067b057ded8b4fb54e827003708565a0bddddd215bda9583d08a2323c13964a148e132b522c8045beee62f7a1e63",
+      "source_keys": 89,
+      "exact_source_matches": 88,
+      "language_files": 138,
+      "entries": 12093,
+      "unfilled_entries_excluding_six_review_codes": 138,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 138
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.3+mc26.1.2",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-fabric.jar",
+      "sha256": "faa0bec64c665ada39a312668bbaa036f8ade4349ca167146b050ed5a30699b3",
+      "size": 332275
     },
     {
       "mc": "26.1.1",
@@ -119,7 +365,30 @@
       "version": "mc26.1.2-2.2.3+fabric",
       "id": "laVM31w1",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "abf9935a392dd1181c731e0cfbbec2e1d105067b057ded8b4fb54e827003708565a0bddddd215bda9583d08a2323c13964a148e132b522c8045beee62f7a1e63",
+      "source_keys": 89,
+      "exact_source_matches": 88,
+      "language_files": 138,
+      "entries": 12093,
+      "unfilled_entries_excluding_six_review_codes": 138,
+      "missing_by_key": {
+        "rso.options.controller_guides.tooltip": 138
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.3+mc26.1.2",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-fabric.jar",
+      "sha256": "b7a54456ac5f7c427275c306aeb9939ccdc9356955454e5fdea13d7d649361c9",
+      "size": 332276
     },
     {
       "mc": "26.1.1",
@@ -127,7 +396,29 @@
       "version": "mc26.1.2-2.2.0+neoforge",
       "id": "VGmoYGDc",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "7b859fcb8dc14c085d44bbf46ae25ea5145e356429987039a0d42c92dbeaf19330a8cf52b5c932c09496a65769185016cf723b7bcb1b387438ec96243f8ee1cf",
+      "source_keys": 51,
+      "exact_source_matches": 51,
+      "language_files": 138,
+      "entries": 6987,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.2.0+mc26.1.2",
+      "neoforge_compile_version": "26.1.1.15-beta",
+      "fml_compile_version": "11.0.5",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-neoforge.jar",
+      "sha256": "d8b25a04a81178bd5df98e9e1e16619e26f7dd094332327671e336615b7f0255",
+      "size": 231082
     },
     {
       "mc": "26.1",
@@ -135,7 +426,32 @@
       "version": "mc26.1.2-2.1.0+neoforge",
       "id": "6uDeIhtx",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "2780ad7bd116bc0423964089aa7e6add31b6642830490380c1f5d121dd7cd65239c6e1b52e83074c16bd18d5078e4e6d32e988e3fc5c5e322a12b0567e7e1250",
+      "source_keys": 37,
+      "exact_source_matches": 35,
+      "language_files": 138,
+      "entries": 4779,
+      "unfilled_entries_excluding_six_review_codes": 276,
+      "missing_by_key": {
+        "rso.options.reset_button_overlay.name": 138,
+        "rso.options.reset_button_overlay.tooltip": 138
+      },
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.1.0+mc26.1.2",
+      "neoforge_compile_version": "26.1.0.19-beta",
+      "fml_compile_version": "11.0.5",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-neoforge.jar",
+      "sha256": "2510a43453db5ec6406a1b6d77e50e86e50505c58be08b954cab0f84b71ed8a2",
+      "size": 178274
     },
     {
       "mc": "1.21.11",
@@ -143,7 +459,28 @@
       "version": "mc1.21.11-2.0.3+fabric",
       "id": "yIgAFMna",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "13b54698be3cbecdcf544ff92186423652c6b1e91544864c979f51297a3159137f794db4e3ee21e0bae3abcf651bb4ecc0e2a5b4aa1eab1f1a81d6529fe82e59",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 121,
+      "entries": 363,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "2.0.3+mc1.21.11",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-quilt.jar",
+      "sha256": "c04b6b767b763bdc0653009bcd48b4caf3b9e776e4718a8dc5d3594580257206",
+      "size": 43233
     },
     {
       "mc": "1.21.10",
@@ -151,7 +488,28 @@
       "version": "mc1.21.10-1.8.6+fabric",
       "id": "nUGhyPwZ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "3cbf1e48c0e6beb743695c5cc922dde95f4fe1b3080ba97bcd9a10c6666491b853d3f0cd071ed519a02c7a9a4d79c5d2be393ebafe25db80b48bf3ad1ca8cdb6",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-fabric.jar",
+      "sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "size": 43633
     },
     {
       "mc": "1.21.10",
@@ -159,7 +517,28 @@
       "version": "mc1.21.10-1.8.6+fabric",
       "id": "nUGhyPwZ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "3cbf1e48c0e6beb743695c5cc922dde95f4fe1b3080ba97bcd9a10c6666491b853d3f0cd071ed519a02c7a9a4d79c5d2be393ebafe25db80b48bf3ad1ca8cdb6",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-quilt.jar",
+      "sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "size": 43633
     },
     {
       "mc": "1.21.9",
@@ -167,7 +546,28 @@
       "version": "mc1.21.10-1.8.6+fabric",
       "id": "nUGhyPwZ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "3cbf1e48c0e6beb743695c5cc922dde95f4fe1b3080ba97bcd9a10c6666491b853d3f0cd071ed519a02c7a9a4d79c5d2be393ebafe25db80b48bf3ad1ca8cdb6",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.9-fabric.jar",
+      "sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "size": 43634
     },
     {
       "mc": "1.21.9",
@@ -175,7 +575,28 @@
       "version": "mc1.21.10-1.8.6+fabric",
       "id": "nUGhyPwZ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "3cbf1e48c0e6beb743695c5cc922dde95f4fe1b3080ba97bcd9a10c6666491b853d3f0cd071ed519a02c7a9a4d79c5d2be393ebafe25db80b48bf3ad1ca8cdb6",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.9-quilt.jar",
+      "sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "size": 43634
     },
     {
       "mc": "1.21.10",
@@ -183,7 +604,29 @@
       "version": "mc1.21.10-1.8.6+neoforge",
       "id": "rulHktXe",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "ee7caa3c6996a3fa57d4cb2fb0081346c1e28e62e4492b019c93a98636835ab3dcd37a43233106eaa0ad8ef6f7e4cb95658508f24b3c86d567fa2fae86249190",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "neoforge_compile_version": "21.10.64",
+      "fml_compile_version": "10.0.32",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-neoforge.jar",
+      "sha256": "a6483c91b3f557872033e91895b9834f6a9e5b7c84e010243a562672e0732e8d",
+      "size": 44241
     },
     {
       "mc": "1.21.9",
@@ -191,7 +634,29 @@
       "version": "mc1.21.10-1.8.6+neoforge",
       "id": "rulHktXe",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "ee7caa3c6996a3fa57d4cb2fb0081346c1e28e62e4492b019c93a98636835ab3dcd37a43233106eaa0ad8ef6f7e4cb95658508f24b3c86d567fa2fae86249190",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 122,
+      "entries": 366,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.6+mc1.21.10",
+      "neoforge_compile_version": "21.9.16-beta",
+      "fml_compile_version": "10.0.14",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.9-neoforge.jar",
+      "sha256": "6974a357825cc55f9076e3720984db899d564cb9cb26805c633cf50d5bc3e1c4",
+      "size": 44244
     },
     {
       "mc": "1.21.6",
@@ -199,7 +664,29 @@
       "version": "mc1.21.6-1.8.4+neoforge",
       "id": "ABFHNC13",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "ffdcf4a41146ac94f207dd16cc29cf6fb4f8b621527fa80c4549eb367c8224938dd9b563fa193807c2a6fbbcb9251d197d766b395b4a6d2bbcbb93406bcb8411",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "neoforge_compile_version": "21.6.20-beta",
+      "fml_compile_version": "9.0.2",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-neoforge.jar",
+      "sha256": "c35bfca7feb442623e712093a48d348d47d83a10d43b8c9940a776b564811034",
+      "size": 45246
     },
     {
       "mc": "1.21.7",
@@ -207,7 +694,29 @@
       "version": "mc1.21.6-1.8.4+neoforge",
       "id": "ABFHNC13",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "ffdcf4a41146ac94f207dd16cc29cf6fb4f8b621527fa80c4549eb367c8224938dd9b563fa193807c2a6fbbcb9251d197d766b395b4a6d2bbcbb93406bcb8411",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "neoforge_compile_version": "21.7.25-beta",
+      "fml_compile_version": "9.0.14",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-neoforge.jar",
+      "sha256": "9d610d1f9c0cf903d96e718dac426b02e0315288421d0c71d5eb1becad50730e",
+      "size": 45248
     },
     {
       "mc": "1.21.8",
@@ -215,7 +724,29 @@
       "version": "mc1.21.6-1.8.4+neoforge",
       "id": "ABFHNC13",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "ffdcf4a41146ac94f207dd16cc29cf6fb4f8b621527fa80c4549eb367c8224938dd9b563fa193807c2a6fbbcb9251d197d766b395b4a6d2bbcbb93406bcb8411",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "neoforge_compile_version": "21.8.57",
+      "fml_compile_version": "9.0.18",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-neoforge.jar",
+      "sha256": "3d6a52e6a63e5e395ecb176b7bb8502042cdc229dfcf9e95b0382ca140fde6fb",
+      "size": 45248
     },
     {
       "mc": "1.21.6",
@@ -223,7 +754,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-fabric.jar",
+      "sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "size": 44638
     },
     {
       "mc": "1.21.6",
@@ -231,7 +783,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-quilt.jar",
+      "sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "size": 44638
     },
     {
       "mc": "1.21.7",
@@ -239,7 +812,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-fabric.jar",
+      "sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "size": 44638
     },
     {
       "mc": "1.21.7",
@@ -247,7 +841,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-quilt.jar",
+      "sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "size": 44638
     },
     {
       "mc": "1.21.8",
@@ -255,7 +870,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-fabric.jar",
+      "sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "size": 44638
     },
     {
       "mc": "1.21.8",
@@ -263,7 +899,28 @@
       "version": "mc1.21.6-1.8.4+fabric",
       "id": "AgGRyydH",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.4+mc1.21.6",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-quilt.jar",
+      "sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "size": 44638
     },
     {
       "mc": "1.21",
@@ -271,7 +928,29 @@
       "version": "mc1.21.4-1.8.3+neoforge",
       "id": "xAiCe6w8",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "neoforge_compile_version": "21.0.167",
+      "fml_compile_version": "4.0.23",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21-neoforge.jar",
+      "sha256": "de4f3837fcf6bf6feecb8d436d589d485b1bce66414496c346e30262e488ed52",
+      "size": 45247
     },
     {
       "mc": "1.21.2",
@@ -279,7 +958,29 @@
       "version": "mc1.21.4-1.8.3+neoforge",
       "id": "xAiCe6w8",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "neoforge_compile_version": "21.2.1-beta",
+      "fml_compile_version": "4.0.29",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-neoforge.jar",
+      "sha256": "f41a04f225e8b63504f02a433364e8a444f6f741683343bd1351998556ee56af",
+      "size": 45247
     },
     {
       "mc": "1.21.3",
@@ -287,7 +988,29 @@
       "version": "mc1.21.4-1.8.3+neoforge",
       "id": "xAiCe6w8",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "neoforge_compile_version": "21.3.100",
+      "fml_compile_version": "5.0.8",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-neoforge.jar",
+      "sha256": "eab97f67c6a69dc0e1d4b3cc7ab8a27536765f3bce32fa616b517a0ad91801d8",
+      "size": 45248
     },
     {
       "mc": "1.21.4",
@@ -295,7 +1018,29 @@
       "version": "mc1.21.4-1.8.3+neoforge",
       "id": "xAiCe6w8",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "neoforge_compile_version": "21.4.161",
+      "fml_compile_version": "6.0.18",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-neoforge.jar",
+      "sha256": "17eb97e7c07e2e7566d8c51101d95e21bffdcfaf01ac46788d1a786523c91bfa",
+      "size": 45246
     },
     {
       "mc": "1.21.5",
@@ -303,7 +1048,29 @@
       "version": "mc1.21.4-1.8.3+neoforge",
       "id": "xAiCe6w8",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "neoforge_compile_version": "21.5.101",
+      "fml_compile_version": "7.0.13",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-neoforge.jar",
+      "sha256": "c50673c19d0ad8592d3f7bf4a67df74ff67e51b354842ad064fa434a778b00ae",
+      "size": 45248
     },
     {
       "mc": "1.21",
@@ -311,7 +1078,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21-fabric.jar",
+      "sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "size": 44636
     },
     {
       "mc": "1.21",
@@ -319,7 +1107,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21-quilt.jar",
+      "sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "size": 44636
     },
     {
       "mc": "1.21.1",
@@ -327,7 +1136,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-quilt.jar",
+      "sha256": "bfa500a72146006b099fc4b9c23a1a40c947d2e1d620e2e4596aa7ab005d09b6",
+      "size": 44637
     },
     {
       "mc": "1.21.2",
@@ -335,7 +1165,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-fabric.jar",
+      "sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "size": 44638
     },
     {
       "mc": "1.21.2",
@@ -343,7 +1194,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-quilt.jar",
+      "sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "size": 44638
     },
     {
       "mc": "1.21.3",
@@ -351,7 +1223,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-fabric.jar",
+      "sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "size": 44638
     },
     {
       "mc": "1.21.3",
@@ -359,7 +1252,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-quilt.jar",
+      "sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "size": 44638
     },
     {
       "mc": "1.21.4",
@@ -367,7 +1281,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-fabric.jar",
+      "sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "size": 44638
     },
     {
       "mc": "1.21.4",
@@ -375,7 +1310,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-quilt.jar",
+      "sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "size": 44638
     },
     {
       "mc": "1.21.5",
@@ -383,7 +1339,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-fabric.jar",
+      "sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "size": 44638
     },
     {
       "mc": "1.21.5",
@@ -391,7 +1368,28 @@
       "version": "mc1.21.4-1.8.3+fabric",
       "id": "KoUrx3jJ",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 125,
+      "entries": 375,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.8.3+mc1.21.4",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-quilt.jar",
+      "sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "size": 44638
     },
     {
       "mc": "1.20.5",
@@ -399,7 +1397,28 @@
       "version": "mc1.20.6-1.7.3",
       "id": "eVQOh2ku",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "4bf4bb98a1ed2e24ae0a23612e2a9ec9015de1eeb1712623998ab8cb6020d007a832fb700b10b6bc3acb918e6c2557f281fbe492ee9c54250e1dbc2f54fe774d",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 127,
+      "entries": 381,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.3+mc1.20.6",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.5-fabric.jar",
+      "sha256": "665b252868ce5f12dc5d07678fb6940f847e639b584dce284a757ae8214c4920",
+      "size": 45302
     },
     {
       "mc": "1.20.6",
@@ -407,7 +1426,28 @@
       "version": "mc1.20.6-1.7.3",
       "id": "eVQOh2ku",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "4bf4bb98a1ed2e24ae0a23612e2a9ec9015de1eeb1712623998ab8cb6020d007a832fb700b10b6bc3acb918e6c2557f281fbe492ee9c54250e1dbc2f54fe774d",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 127,
+      "entries": 381,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.3+mc1.20.6",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.6-fabric.jar",
+      "sha256": "dcc8c3d87d2f7e468319301503bbd82d3ec00cc0a37f7f7bd17f39944eded0be",
+      "size": 45301
     },
     {
       "mc": "1.20.5",
@@ -415,7 +1455,28 @@
       "version": "mc1.20.5-1.7.2",
       "id": "JKZokbpT",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "76b94247db9cf416791280e87e0acd3e39a7eb75d4b7d482e2b69cdb99fd007453f89269a794fcd19941cbdc009a3dc614a1b826d6bacc2e3b7e0b338fa9314e",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.2+mc1.20.5-build.103",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.5-quilt.jar",
+      "sha256": "54e9c7a2b05668f4716b495d2dc1d6c90c632774673928658da15f71748681e6",
+      "size": 46009
     },
     {
       "mc": "1.20.6",
@@ -423,7 +1484,28 @@
       "version": "mc1.20.5-1.7.2",
       "id": "JKZokbpT",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "76b94247db9cf416791280e87e0acd3e39a7eb75d4b7d482e2b69cdb99fd007453f89269a794fcd19941cbdc009a3dc614a1b826d6bacc2e3b7e0b338fa9314e",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.2+mc1.20.5-build.103",
+      "quilt_uses_fabric_metadata": true,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.6-quilt.jar",
+      "sha256": "7c9da07e787e388be6009f1844b978831ca373c5e28b87ea3f1643e454b73299",
+      "size": 46010
     },
     {
       "mc": "1.20.3",
@@ -431,7 +1513,28 @@
       "version": "mc1.20.4-1.7.2",
       "id": "fkLiGoHs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "6b890d098ed7168714a35452ad30b0bb41f4539874e651717daa69e65f916667ff59c6dd1ecf4d49b9b406b0bf97c675d94dea5091eb44f0417b448ff5ac0948",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.2+mc1.20.4-build.102",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.3-fabric.jar",
+      "sha256": "e50e589824fcfeb25edaa1e4668aecd38fc2c866ed8f46aff84d827ea590f6b0",
+      "size": 46010
     },
     {
       "mc": "1.20.4",
@@ -439,7 +1542,28 @@
       "version": "mc1.20.4-1.7.2",
       "id": "fkLiGoHs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "6b890d098ed7168714a35452ad30b0bb41f4539874e651717daa69e65f916667ff59c6dd1ecf4d49b9b406b0bf97c675d94dea5091eb44f0417b448ff5ac0948",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.2+mc1.20.4-build.102",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.4-fabric.jar",
+      "sha256": "f19202c2d68532734aeeca35b343dcb15008106009967e16acd80fc00181695c",
+      "size": 46009
     },
     {
       "mc": "1.20.1",
@@ -447,7 +1571,28 @@
       "version": "mc1.20.1-1.7.2",
       "id": "Rc9pkPug",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "efb5eab3caea346f9d13ea7c73e856f286bba1c87508c7250deada7bf4e9ad179a12e9861f61145d5c9578d88f740abf19c564f14579aac5da1f46bf6f086977",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.2+mc1.20.1-build.101",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.1-fabric.jar",
+      "sha256": "ac6f48c33554142efa41dd29c4a33ce6b2b7216356ac107b45bf99caaa1016aa",
+      "size": 46007
     },
     {
       "mc": "1.20.2",
@@ -455,7 +1600,28 @@
       "version": "mc1.20.2-1.7.0",
       "id": "YxKBGhki",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "445ad9aa5109fd2e885e5b02be02ee5119a6a11e78cb5814ae42d347214723d7a1a69dcffc4e9f547d4d4fa1b11ffb860e50de7f4adc6e619ddeb73a5c2c72d4",
+      "source_keys": 3,
+      "exact_source_matches": 3,
+      "language_files": 129,
+      "entries": 387,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.7.0+mc1.20.2-build.97",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.2-fabric.jar",
+      "sha256": "de59571007e446d8b0f5b73e5d31e25224e02c279c2055c8f48a46e56104a15a",
+      "size": 46007
     },
     {
       "mc": "1.19",
@@ -463,7 +1629,23 @@
       "version": "mc1.19.2-1.6.4",
       "id": "uCsFu5xs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "a42fba6c31a4cf223992e4d39d3c0197e7a05bc2d14af68383a8c10b78cd87f108d067e2b93e54ea48bc56bff69b5ca86606992d2e6fef9237f34e78078c71ad",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 122,
+      "entries": 122,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 124,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19-fabric.jar",
+      "sha256": "4b04042400c9c8b20555cba71362ae9c1b816e872a823474860154d0750952ec",
+      "size": 29145
     },
     {
       "mc": "1.19.1",
@@ -471,7 +1653,23 @@
       "version": "mc1.19.2-1.6.4",
       "id": "uCsFu5xs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "a42fba6c31a4cf223992e4d39d3c0197e7a05bc2d14af68383a8c10b78cd87f108d067e2b93e54ea48bc56bff69b5ca86606992d2e6fef9237f34e78078c71ad",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 122,
+      "entries": 122,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 124,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.1-fabric.jar",
+      "sha256": "acb10be8a6dfdb9a48a7e72eee71c1d952f386a946da45f412a75877e142d8ba",
+      "size": 29145
     },
     {
       "mc": "1.19.2",
@@ -479,7 +1677,23 @@
       "version": "mc1.19.2-1.6.4",
       "id": "uCsFu5xs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "a42fba6c31a4cf223992e4d39d3c0197e7a05bc2d14af68383a8c10b78cd87f108d067e2b93e54ea48bc56bff69b5ca86606992d2e6fef9237f34e78078c71ad",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 122,
+      "entries": 122,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 124,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.2-fabric.jar",
+      "sha256": "f5d5e25a7c5482a39633e41973a1cdb0ca62fccf7e6e84d29a8ac8f20099e0b3",
+      "size": 29145
     },
     {
       "mc": "1.19.3",
@@ -487,7 +1701,28 @@
       "version": "mc1.19.2-1.6.4",
       "id": "uCsFu5xs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "a42fba6c31a4cf223992e4d39d3c0197e7a05bc2d14af68383a8c10b78cd87f108d067e2b93e54ea48bc56bff69b5ca86606992d2e6fef9237f34e78078c71ad",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 138,
+      "entries": 138,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.3-fabric.jar",
+      "sha256": "8dc6c093bccd5485e3d874c8b15db612e292a8eddd7bdeaa803dec733c06d751",
+      "size": 32735
     },
     {
       "mc": "1.20",
@@ -495,7 +1730,28 @@
       "version": "mc1.20.1-1.6.3",
       "id": "PCctWHcc",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d16498b478de9d9c8e7c8a11e57cd47c4ace6a0962a5473aed96bca274da2e840492af75f80ca4bf84d1ba248e7f2ecbcb44b66a363a628c2a4466737cade208",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 138,
+      "entries": 138,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.6.3+mc1.20.1-build.92",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20-fabric.jar",
+      "sha256": "1b98ea667d00e7b0f25d368bfb18618f267867fc6221f4c2451d33809f2e4342",
+      "size": 32733
     },
     {
       "mc": "1.19.4",
@@ -503,7 +1759,28 @@
       "version": "mc1.19.4-1.6.3",
       "id": "vjKE54Zq",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f263a7caeb5918448cd6762195d61015d3ff000482630d306db169fc0aa59d500253f8be9fb4ad55d434850b12f8182f8b00339b9fd05061b47b8b1d84020e9c",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 138,
+      "entries": 138,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 145,
+      "review_codes_excluded": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_mod_version": "1.6.3+mc1.19.4-build.90",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.4-fabric.jar",
+      "sha256": "68dc4d74cb810de0ce92c355a65b3923912b85aa846b0cdace2e6dc8d7bd04c7",
+      "size": 32734
     },
     {
       "mc": "1.18.2",
@@ -511,7 +1788,23 @@
       "version": "mc1.18.2-1.6.3",
       "id": "BZU4WdR5",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d2d8f4de6a51233576eece9c51887ceb16f1529f23943966d918a06d97ebbdf219b5bd6b0e5e478244db8aebcc4431662d38bcce0e2d65f7fe0df7b8e291844d",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 122,
+      "entries": 122,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 124,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.3+mc1.18.2-build.88",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.18.2-fabric.jar",
+      "sha256": "e4549921ae5172b34fd4f353f385fb272b424d00546b064845cc30366613b9fc",
+      "size": 29144
     },
     {
       "mc": "1.17.1",
@@ -519,7 +1812,23 @@
       "version": "mc1.17.1-1.6.3",
       "id": "g7GMB1UL",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "d9c4157727f58cf6e1e2b420685248947a354b0f2a5fed700fee99e80e276662b533211a1b4b4a6ef5938a0e946d27bf1b3997ebb69f2950432969991fbb71f6",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 121,
+      "entries": 121,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 123,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.3+mc1.17.1-build.87",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.17.1-fabric.jar",
+      "sha256": "0bf5fc521d06824b7ef9718d0ae96ec6f0b7d4913fc267c0cee0d19e4ad94101",
+      "size": 28906
     },
     {
       "mc": "1.16.5",
@@ -527,7 +1836,23 @@
       "version": "mc1.16.5-1.6.3",
       "id": "Em4mC86n",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "archive_validated_runtime_not_tested",
+      "upstream_sha512": "f69d918f92aa269d92f21b936cd6b3680fab66b84cfce6390a452de0cd7b3baf7e1478535f4a07accfa579bed41bc2f39d399d2eccfe3f71f31763943251f3f8",
+      "source_keys": 1,
+      "exact_source_matches": 1,
+      "language_files": 123,
+      "entries": 123,
+      "unfilled_entries_excluding_six_review_codes": 0,
+      "missing_by_key": {},
+      "game_locale_count": 125,
+      "review_codes_excluded": [
+        "qya_aa"
+      ],
+      "upstream_mod_version": "1.6.3+mc1.16.5-build.86",
+      "quilt_uses_fabric_metadata": false,
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.16.5-fabric.jar",
+      "sha256": "ddcfb828549cafaf0779ed1d792a90bbc008eca03443d1fdf42fbdbfeff4586c",
+      "size": 29338
     },
     {
       "mc": "1.18",
@@ -535,7 +1860,8 @@
       "version": "mc1.18.2-1.4.9",
       "id": "hl16W0ql",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "no_language_resources_in_audited_upstream",
+      "reason": "Selected original archive has no language resource files; no empty add-on generated."
     },
     {
       "mc": "1.18.1",
@@ -543,7 +1869,8 @@
       "version": "mc1.18.2-1.4.9",
       "id": "hl16W0ql",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "no_language_resources_in_audited_upstream",
+      "reason": "Selected original archive has no language resource files; no empty add-on generated."
     },
     {
       "mc": "1.17",
@@ -551,7 +1878,8 @@
       "version": "mc1.17.1-1.2.3",
       "id": "2ZjwMMUs",
       "type": "release",
-      "status": "upstream_archive_and_license_audit_pending"
+      "status": "no_language_resources_in_audited_upstream",
+      "reason": "Selected original archive has no language resource files; no empty add-on generated."
     }
   ],
   "snapshots": [
@@ -620,5 +1948,9 @@
       "status": "upstream_archive_and_license_audit_pending"
     }
   ],
-  "note": "Historical upstream language keys and exact English source strings must be verified before reusing translations. Six complete experimental review dictionaries remain excluded. No mod distribution publication authorized."
+  "note": "Historical upstream language keys and exact English source strings must be verified before reusing translations. Six complete experimental review dictionaries remain excluded. No mod distribution publication authorized.",
+  "without_language_resources": 3,
+  "archive_complete_except_review_codes": 58,
+  "archive_partial_historical_keys": 7,
+  "missing_historical_entries_across_combinations": 1092
 }

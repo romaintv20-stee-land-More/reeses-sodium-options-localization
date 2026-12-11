@@ -1,0 +1,519 @@
+[
+  {
+    "id": "Yswi3f0r",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc26.4.jar",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df"
+  },
+  {
+    "id": "jLDjAA5K",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc26.4.jar",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d360ff64dd869fc142bd58b2aecb7e3390d8c088f3863b6deff26ed817ecd9852bda5669f0d9c7dc9ab486ff275df4316df7aaf63b7400d3903f86ce1d71efcc"
+  },
+  {
+    "id": "4J9doNaF",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
+    "game_versions": [
+      "26.3"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "06b52e1227c9ba98c99675aa499a74e327017283a5dbac2a45fe3c38b603dac24aa3593902181c5fd86f26c4c83733db740a7b616d13bcfb40ba7226366d60c6"
+  },
+  {
+    "id": "CUDcWaUa",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc26.3.jar",
+    "game_versions": [
+      "26.3"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "a563152c77c1448abcc4e04c8750889c166a3af8a08ca80578981d54aecb81b3612fbf4525a133f3a485254cd47abb2c6ba3860d66fa83e176a5e2071f038af1"
+  },
+  {
+    "id": "fZ8fhgCc",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc26.2.jar",
+    "game_versions": [
+      "26.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "2e4d780069a9e09262cc11152c25bd6778715fa313c6e800c35f9b38da923a35fc83805498bd2b3f17f58c77aa3403ad26161cc7d7a42bbe7fe5a1fec11bccff"
+  },
+  {
+    "id": "QzCiwkrg",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc26.2.jar",
+    "game_versions": [
+      "26.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "0d86454b66cd4cb411fa215ad2d5fb1999243096dd39e1266c190d0c3ae3918491fffcf54cd8a7a03cc76e6c7d4f8859b63a098bb1a9f43e07bd12f493d7450d"
+  },
+  {
+    "id": "5cMwdl7G",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc26.1.2.jar",
+    "game_versions": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "fb07caf277ea2246719df2591c63bcba8a167b3c2b024dce949ef1104415fa28821c3e825ed4bb42fd1e6d142fe939bb2fea66ff8bc6d4f011ce817fa3e9e2fb"
+  },
+  {
+    "id": "B0MsoArY",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc26.1.2.jar",
+    "game_versions": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "0ff36b52c6ac5fc2dae2b46f27575c97665c59b28ca3ef06636786093a0351df156cf12240f8a92ec0149dc7b94a0258412cb20bb3d8241c3aac8f923f77691a"
+  },
+  {
+    "id": "plO4qIIS",
+    "keys": 91,
+    "exact_matches": 90,
+    "unmatched": {
+      "rso.options.controller_guides.tooltip": "Shows controller button hints in the footer when using a controller."
+    },
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc1.21.11.jar",
+    "game_versions": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "b69b806e9936857ec4f032edfdfa35c6f6d38c631aa89dc29571eab370af723c0cea2f591d9906b832325613e5950db16b0b6ec9ffec4767743dd7236b270c12"
+  },
+  {
+    "id": "pUozf1GB",
+    "keys": 91,
+    "exact_matches": 90,
+    "unmatched": {
+      "rso.options.controller_guides.tooltip": "Shows controller button hints in the footer when using a controller."
+    },
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc1.21.11.jar",
+    "game_versions": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "6eaa09a3fb92fff1bc217ecd0410b04c6c4cea3d88e8bde0e0defde0ddd54d1bf6cda88664a91e994704977cdbc34e7ab6212d6707b4dadc997a2c356012dccc"
+  },
+  {
+    "id": "LY0HYKHO",
+    "keys": 91,
+    "exact_matches": 90,
+    "unmatched": {
+      "rso.options.controller_guides.tooltip": "Shows controller button hints in the footer when using a controller."
+    },
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "f8c0cd9b1ebb35b32f2388328216570bd30745a42c825783255e8aec4d122fd5d3b19c9cbbf6ca5085e6df7e2d733da10cb49101a23bf418dd95226144907233"
+  },
+  {
+    "id": "j25gmOs5",
+    "keys": 91,
+    "exact_matches": 90,
+    "unmatched": {
+      "rso.options.controller_guides.tooltip": "Shows controller button hints in the footer when using a controller."
+    },
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4"
+  },
+  {
+    "id": "laVM31w1",
+    "keys": 89,
+    "exact_matches": 88,
+    "unmatched": {
+      "rso.options.controller_guides.tooltip": "Shows controller button hints in the footer when using a controller."
+    },
+    "filename": "reeses-sodium-options-fabric-2.2.3+mc26.1.2.jar",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "abf9935a392dd1181c731e0cfbbec2e1d105067b057ded8b4fb54e827003708565a0bddddd215bda9583d08a2323c13964a148e132b522c8045beee62f7a1e63"
+  },
+  {
+    "id": "VGmoYGDc",
+    "keys": 51,
+    "exact_matches": 51,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-2.2.0+mc26.1.2.jar",
+    "game_versions": [
+      "26.1.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "7b859fcb8dc14c085d44bbf46ae25ea5145e356429987039a0d42c92dbeaf19330a8cf52b5c932c09496a65769185016cf723b7bcb1b387438ec96243f8ee1cf"
+  },
+  {
+    "id": "6uDeIhtx",
+    "keys": 37,
+    "exact_matches": 35,
+    "unmatched": {
+      "rso.options.reset_button_overlay.name": "Sodium Reset Button Overlay",
+      "rso.options.reset_button_overlay.tooltip": "Shows Sodium's Shift-hover reset-to-default button on changed options."
+    },
+    "filename": "reeses-sodium-options-neoforge-2.1.0+mc26.1.2.jar",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "2780ad7bd116bc0423964089aa7e6add31b6642830490380c1f5d121dd7cd65239c6e1b52e83074c16bd18d5078e4e6d32e988e3fc5c5e322a12b0567e7e1250"
+  },
+  {
+    "id": "yIgAFMna",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.0.3+mc1.21.11.jar",
+    "game_versions": [
+      "1.21.11"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "13b54698be3cbecdcf544ff92186423652c6b1e91544864c979f51297a3159137f794db4e3ee21e0bae3abcf651bb4ecc0e2a5b4aa1eab1f1a81d6529fe82e59"
+  },
+  {
+    "id": "nUGhyPwZ",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-1.8.6+mc1.21.10.jar",
+    "game_versions": [
+      "1.21.10",
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "3cbf1e48c0e6beb743695c5cc922dde95f4fe1b3080ba97bcd9a10c6666491b853d3f0cd071ed519a02c7a9a4d79c5d2be393ebafe25db80b48bf3ad1ca8cdb6"
+  },
+  {
+    "id": "rulHktXe",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-1.8.6+mc1.21.10.jar",
+    "game_versions": [
+      "1.21.10",
+      "1.21.9"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "ee7caa3c6996a3fa57d4cb2fb0081346c1e28e62e4492b019c93a98636835ab3dcd37a43233106eaa0ad8ef6f7e4cb95658508f24b3c86d567fa2fae86249190"
+  },
+  {
+    "id": "ABFHNC13",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-1.8.4+mc1.21.6.jar",
+    "game_versions": [
+      "1.21.6",
+      "1.21.7",
+      "1.21.8"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "ffdcf4a41146ac94f207dd16cc29cf6fb4f8b621527fa80c4549eb367c8224938dd9b563fa193807c2a6fbbcb9251d197d766b395b4a6d2bbcbb93406bcb8411"
+  },
+  {
+    "id": "AgGRyydH",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-1.8.4+mc1.21.6.jar",
+    "game_versions": [
+      "1.21.6",
+      "1.21.7",
+      "1.21.8"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a"
+  },
+  {
+    "id": "xAiCe6w8",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744"
+  },
+  {
+    "id": "KoUrx3jJ",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba"
+  },
+  {
+    "id": "eVQOh2ku",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.7.3+mc1.20.6.jar",
+    "game_versions": [
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "4bf4bb98a1ed2e24ae0a23612e2a9ec9015de1eeb1712623998ab8cb6020d007a832fb700b10b6bc3acb918e6c2557f281fbe492ee9c54250e1dbc2f54fe774d"
+  },
+  {
+    "id": "JKZokbpT",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.7.2+mc1.20.5-build.103.jar",
+    "game_versions": [
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "sha512": "76b94247db9cf416791280e87e0acd3e39a7eb75d4b7d482e2b69cdb99fd007453f89269a794fcd19941cbdc009a3dc614a1b826d6bacc2e3b7e0b338fa9314e"
+  },
+  {
+    "id": "fkLiGoHs",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.7.2+mc1.20.4-build.102.jar",
+    "game_versions": [
+      "1.20.3",
+      "1.20.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "6b890d098ed7168714a35452ad30b0bb41f4539874e651717daa69e65f916667ff59c6dd1ecf4d49b9b406b0bf97c675d94dea5091eb44f0417b448ff5ac0948"
+  },
+  {
+    "id": "Rc9pkPug",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "efb5eab3caea346f9d13ea7c73e856f286bba1c87508c7250deada7bf4e9ad179a12e9861f61145d5c9578d88f740abf19c564f14579aac5da1f46bf6f086977"
+  },
+  {
+    "id": "YxKBGhki",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.7.0+mc1.20.2-build.97.jar",
+    "game_versions": [
+      "1.20.2",
+      "1.20.3",
+      "1.20.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "445ad9aa5109fd2e885e5b02be02ee5119a6a11e78cb5814ae42d347214723d7a1a69dcffc4e9f547d4d4fa1b11ffb860e50de7f4adc6e619ddeb73a5c2c72d4"
+  },
+  {
+    "id": "uCsFu5xs",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.4+mc1.19.2-build.93.jar",
+    "game_versions": [
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "a42fba6c31a4cf223992e4d39d3c0197e7a05bc2d14af68383a8c10b78cd87f108d067e2b93e54ea48bc56bff69b5ca86606992d2e6fef9237f34e78078c71ad"
+  },
+  {
+    "id": "PCctWHcc",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.3+mc1.20.1-build.92.jar",
+    "game_versions": [
+      "1.20",
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "d16498b478de9d9c8e7c8a11e57cd47c4ace6a0962a5473aed96bca274da2e840492af75f80ca4bf84d1ba248e7f2ecbcb44b66a363a628c2a4466737cade208"
+  },
+  {
+    "id": "vjKE54Zq",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.3+mc1.19.4-build.90.jar",
+    "game_versions": [
+      "1.19.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "f263a7caeb5918448cd6762195d61015d3ff000482630d306db169fc0aa59d500253f8be9fb4ad55d434850b12f8182f8b00339b9fd05061b47b8b1d84020e9c"
+  },
+  {
+    "id": "BZU4WdR5",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.3+mc1.18.2-build.88.jar",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "d2d8f4de6a51233576eece9c51887ceb16f1529f23943966d918a06d97ebbdf219b5bd6b0e5e478244db8aebcc4431662d38bcce0e2d65f7fe0df7b8e291844d"
+  },
+  {
+    "id": "g7GMB1UL",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.3+mc1.17.1-build.87.jar",
+    "game_versions": [
+      "1.17.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "d9c4157727f58cf6e1e2b420685248947a354b0f2a5fed700fee99e80e276662b533211a1b4b4a6ef5938a0e946d27bf1b3997ebb69f2950432969991fbb71f6"
+  },
+  {
+    "id": "Em4mC86n",
+    "keys": 1,
+    "exact_matches": 1,
+    "unmatched": {},
+    "filename": "reeses_sodium_options-1.6.3+mc1.16.5-build.86.jar",
+    "game_versions": [
+      "1.16.5"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "f69d918f92aa269d92f21b936cd6b3680fab66b84cfce6390a452de0cd7b3baf7e1478535f4a07accfa579bed41bc2f39d399d2eccfe3f71f31763943251f3f8"
+  },
+  {
+    "id": "hl16W0ql",
+    "error": "'en_us'"
+  },
+  {
+    "id": "2ZjwMMUs",
+    "error": "'en_us'"
+  }
+]
