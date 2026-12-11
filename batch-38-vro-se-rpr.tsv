@@ -1,0 +1,91 @@
+0|Otsi säädungit…|Oza heivehusaid…|Поискъ настроекъ…
+1|kokko pant|čoahkkáibidjon|свёрнуто
+2|valla tett|viiddiduvvon|развёрнуто
+3|Taa säädung ei olõ kättesaadav|Dát heivehus ii leat olámuttus|Эта настройка недоступна
+4|Panõq %s algväärtüse pääle tagasi|Máhcat %s standárdaárvui|Возстановить исходное значеніе %s
+5|Võtaq %s muutmisõq tagasi|Gáđa %s rievdadusat|Отмѣнить измѣненія %s
+6|Püstü kerimisriba|Ceaggut skovllanholga|Вертикальная полоса прокрутки
+7|Külili kerimisriba|Láskut skovllanholga|Горизонтальная полоса прокрутки
+8|Kerimises vaotaq üles- vai allanuulõklahvi|Deaddil bajás- dah vulosnjuola vai skovllat|Нажмите стрѣлку вверхъ или внизъ для прокрутки
+9|Kerimises vaotaq kura- vai hääkäenuulõklahvi|Deaddil gurut- dah olgešnjuola vai skovllat|Нажмите стрѣлку влѣво или вправо для прокрутки
+10|Vahetaq|Molso|Переключить
+11|Järgmine väärtüs|Boahtte árvu|Слѣдующее значеніе
+12|Säädü väärtüst|Heivet árvvu|Настроить значеніе
+13|Tettü|Gárvvis|Готово
+14|Muudaq liuguri väärtüst|Rievdat liugganstivrra árvvu|Измѣнить значеніе ползунка
+15|Muudaq|Rievdat|Измѣнить
+16|Teeq valla|Viiddit|Развернуть
+17|Panõq kokko|Bija oktii|Свернуть
+18|Panõq tagasi|Máhcat|Сбросить
+19|Võtaq tagasi|Gáđa|Отмѣнить
+20|Eelmine kaart|Ovddit gilkor|Предыдущая вкладка
+21|Järgmine kaart|Boahtte gilkor|Слѣдующая вкладка
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Üldine|Oppalaš|Общія
+24|Panõq Reese's Sodium Options käümä|Bija Reese's Sodium Options ala|Включить Reese's Sodium Options
+25|Asõndas Sodiumi säädungide ekraani Reese's Sodium Optionsi ekraaniga. Ku taa om vällä lülitet, näüdätäs Sodiumi algset ekraani. Taa säädungi pruukminõ tege ekraani vahtsõst valla.|Buhtte Sodium heivehusšearpma Reese's Sodium Options šearpmain. Go heivehus ii leat alde, čájehuvvo Sodium standárdašearbma. Go heivehusa geavaha, šearbma rahpasa ođđasit.|Замѣняетъ экранъ настроекъ Sodium экраномъ Reese's Sodium Options. При отключеніи показывается исходный экранъ Sodium. Примѣненіе этой настройки повторно открываетъ экранъ.
+26|Välimüs|Fárda|Внѣшній видъ
+27|Käütümine|Láhtten|Поведеніе
+28|Tugi|Doarjja|Поддержка
+29|Ikoonõq kaartõ päälkirän|Govvašat gilkoriid bajilčállagiin|Значки въ заголовкахъ вкладокъ
+30|Määr, kas modõ ikoonõ näüdätäs kaartõ päälkirän.|Mearrida čájehuvvojitgo modaid govvašat gilkoriid bajilčállagiin.|Опредѣляетъ, показываются ли значки модовъ въ заголовкахъ вкладокъ.
+31|Versioonimärgiq kaartõ päälkirän|Veršuvdnamearkkat gilkoriid bajilčállagiin|Обозначенія версій въ заголовкахъ вкладокъ
+32|Määr, kas modõ versioonimärke näüdätäs kaartõ päälkirän.|Mearrida čájehuvvojitgo modaid veršuvdnamearkkat gilkoriid bajilčállagiin.|Опредѣляетъ, показываются ли обозначенія версій модовъ въ заголовкахъ вкладокъ.
+33|Kaartõ päälkirju kokkopandmisõ viis|Gilkoriid bajilčállagiid oktii bidjanvuohki|Режимъ свёртыванія заголовковъ вкладокъ
+34|Määr, kuis modõ kaartõ päälkirju külüriban valla tetäs ja kokko pandas.|Mearrida mo modaid gilkoriid bajilčállagat viiddiduvvojit ja bidjojit oktii siidoholggas.|Опредѣляетъ, какъ развёртываются и свёртываются заголовки вкладокъ модовъ на боковой панели.
+35|Vallitu rühm|Válljejuvvon joavku|Выбранная группа
+36|Kõik valla tett|Buot viiddiduvvon|Всѣ развёрнуты
+37|Käsilde|Gieđain|Вручную
+38|Kaartõ päälkiräq|Gilkoriid bajilčállagat|Заголовки вкладокъ
+39|Näüt modõ päälkiräridu, ku kokkopandmisõ viis om Kõik valla tett.|Čájeha modaid bajilčálaid linnjáid go oktii bidjanvuohki lea Buot viiddiduvvon.|Показываетъ строки заголовковъ модовъ, когда выбранъ режимъ Всѣ развёрнуты.
+40|Panõq ütelehekülitsed rühmäq kokko|Bija ovttasiidosaš joavkkuid oktii|Сворачивать одностраничныя группы
+41|Üte leheküle modõl näüt õnnõ kaardi päälkirja ilma lisakaardilda.|Čájeha ovttasiidosaš modain dušše gilkora bajilčállaga, almmá liige siidogilkora haga.|Для модовъ съ одной страницей показываетъ лишь заголовокъ вкладки, безъ дополнительной вкладки страницы.
+42|Kokkopandavaq rühmäq|Oktii bidjanláhkai joavkkut|Сворачиваемыя группы
+43|Lask lehekülje säädungirühmä päälkirä pääle klõpsa, et all olõvaq säädungiq kokko panda vai vallalõ tetä.|Diktá coahkkalit heivehusjoavkkuid bajilčállagiid vai sáhttá bidjat daid vuolde heivehusaid oktii dah viiddit daid.|Позволяетъ щёлкать по заголовкамъ группъ настроекъ на страницѣ для свёртыванія или развёртыванія находящихся подъ ними настроекъ.
+44|Kohtspikri viivüs|Neavvagiela maŋideapmi|Задержка подсказокъ
+45|Määr, ku kaua piät kursor säädungi pääl olõma, inne ku kohtspikker tulõ nähtäväle.|Mearrida man guhká čujuhus galgá leat heivehusa alde ovdal go dan neavvagiella čájehuvvo.|Опредѣляетъ, сколько времени указатель долженъ находиться надъ настройкой до появленія ея подсказки.
+46|Säädungitunnussõq kohtspikrin|Heivehusaid dovddaldagat neavvagiellain|Идентификаторы настроекъ въ подсказкахъ
+47|Näüt säädungitunnussit näide kohtspikrõ üläotsan.|Čájeha heivehusaid dovddaldagaid daid neavvagielaid bajimusas.|Показываетъ идентификаторы настроекъ въ верхней части подсказокъ.
+48|Värviteemaq|Ivnnittemát|Цвѣтовыя темы
+49|Määr, kas kaardinupuq, säädungide juhtelemendiq ja kohtspikrõ veereq pruukvaq egä modi värviteemat.|Mearrida geavahitgo gilkorboalut, heivehusaid stivrrat ja neavvagielaid ravddat juohke moda ivdnitemá.|Опредѣляетъ, используютъ ли кнопки вкладокъ, элементы управленія настройками и рамки подсказокъ цвѣтовую тему каждаго мода.
+50|Päälkiräq ja sildiq teemavärven|Bajilčállagat ja mearkkat temáivnniin|Заголовки и надписи въ цвѣтахъ темы
+51|Pruuk egä modi värviteemat kaartõ päälkirjo, ikoonõ ja säädungirühmi silte man.|Geavaha juohke moda ivdnitemá gilkoriid bajilčállagiin, modaid govvažiin ja heivehusjoavkkuid mearkkain.|Примѣняетъ цвѣтовую тему каждаго мода къ заголовкамъ вкладокъ, значкамъ модовъ и надписямъ группъ настроекъ.
+52|Kohtspikrõ veereq teemavärven|Neavvagielaid ravddat temáivnniin|Рамки подсказокъ въ цвѣтахъ темы
+53|Pruuk egä modi värviteemat timä säädungide kohtspikrõ veeri man.|Geavaha juohke moda ivdnitemá dan heivehusaid neavvagielaid ravddain.|Примѣняетъ цвѣтовую тему каждаго мода къ рамкамъ подсказокъ его настроекъ.
+54|Vähämb liikmist|Unnit lihkadeapmi|Уменьшенное движеніе
+55|Lülit vällä kaartõ päälkirjateksti liikuva kerimisõ ja kursori pikkamisi kaotamisõ.|Jáddada gilkoriid bajilčállaga teavstta animašuvdna skovllama ja čujuhusa dađistaga jávkama.|Отключаетъ анимированную прокрутку текста заголовковъ вкладокъ и постепенное исчезновеніе указателя.
+56|Vahetaq väärtüisi tagurpidi kõrran|Molso árvvuid nuppe láhkai|Обратный порядокъ переключенія значеній
+57|Lask tsüklilidõ juhtelementide pääl hääkäe klõpsuga eelmädsele väärtüsele tagasi minnä.|Diktá olgešcoahkkalemiin máhccat ovddit árvui jorri stivrrain.|Позволяетъ правой кнопкой мыши на циклическихъ элементахъ управленія возвращаться къ предыдущимъ значеніямъ.
+58|Säädü liugurit Shift-klahvi ja kerimisega|Heivet liugganstivrraid Shift ja skovllamiin|Настройка ползунковъ съ Shift и прокруткой
+59|Lask liuguri väärtüst säädü, ku hoiat Shift-klahvi all ja kerit hiire rattaga liuguri pääl.|Diktá heivet liugganstivrraid árvvuid skovllamiin daid alde go doalat Shift-boalu deaddiluvvon.|Позволяетъ настраивать значенія ползунковъ колёсикомъ мыши при удержаніи клавиши Shift.
+60|Otsmistulõmuisõ piirmäär|Ohcanbohtosiid ráddji|Ограниченіе результатовъ поиска
+61|Määr kõgõ suurõmba arvu säädungit, miä otsmisõga kokku passvaq.|Mearrida eanemus heivvolaš heivehusaid logu maid ohcan gávdná.|Опредѣляетъ наибольшее число подходящихъ настроекъ, возвращаемыхъ поискомъ.
+62|Peidäq mittepassvaq säädungiq|Čiega heivehusaid mat eai heive|Скрывать неподходящія настройки
+63|Peidäs säädungiq, miä parhilladsõ otsmisõga kokku ei passa.|Čiegada heivehusaid mat eai heive dálá ohcamii.|Скрываетъ настройки, не соотвѣтствующія текущему поиску.
+64|Peidäq mittepassvaq kaardiq|Čiega gilkoriid mat eai heive|Скрывать неподходящія вкладки
+65|Peidäs kaardiq, kon ei olõ säädungit, miä parhilladsõ otsmisõga kokku pass.|Čiegada gilkoriid main eai leat dálá ohcamii heivvolaš heivehusat.|Скрываетъ вкладки, не содержащія настроекъ, соотвѣтствующихъ текущему поиску.
+66|Vällä lülitedüisi säädungide nättävüs|Eai alde heivehusaid oidnositvuohta|Видимость отключённыхъ настроекъ
+67|Määr, kas vällä lülitet säädungiq jääse nättäväs vai peidetäs nimekiräst.|Mearrida oidnojitgo eai alde heivehusat ain dah čiehkaduvvojit heivehuslisttuin.|Опредѣляетъ, остаются ли отключённыя настройки видимыми или скрываются изъ списковъ.
+68|Näüdät|Čájehuvvon|Показаны
+69|Peidet|Čiehkaduvvon|Скрыты
+70|Fookuse veere viis|Fokusaráji vuohki|Режимъ рамки фокуса
+71|Määr, kunas klahvistu fookuse veer joonistõdas fookusõn juhtelementide ümbre.|Mearrida goas boallobeavddi fokusarádji sárgojuvvo fokusas leahkki stivrraid birra.|Опредѣляетъ, когда вокругъ элементовъ управленія въ фокусѣ рисуется рамка клавіатурнаго фокуса.
+72|Õnnõ klahvistu|Dušše boallobeavdi|Только клавіатура
+73|Alati|Álo|Всегда
+74|Mitte kunagi|Ii goassege|Никогда
+75|Mängupuldi juhisõq|Speallanstivrra bagadusat|Подсказки для игроваго контроллера
+76|Näüt olukõrralõ passvit nupujuhissit mängupuldi pruukmisel.|Čájeha dilálašvuhtii heivvolaš boallobagadusaid go geavaha speallanstivrra.|Показываетъ контекстныя подсказки кнопокъ при использованіи игроваго контроллера.
+77|Päälekattet tagasipanõmisõ nupp|Badjelis máhccanboallu|Наложенная кнопка сброса
+78|Näüt algväärtüse tagasipanõmisõ nuppu säändside säädungide man, miä väärtüs om algväärtüsest tõistmuudu.|Čájeha standárdaárvvu máhccanboalu heivehusain maid dálá árvu lea earálágan go standárdaárvu.|Показываетъ кнопку возстановленія исходнаго значенія у настроекъ, текущее значеніе которыхъ отличается отъ исходнаго.
+79|Päälekattet tagasivõtmisõ nupp|Badjelis gáđadanboallu|Наложенная кнопка отмѣны
+80|Näüt muudet säädungide man tagasivõtmisõ nuppu, et panda tagasi pruugitu väärtüs.|Čájeha gáđadanboalu rievdaduvvon heivehusain vai máhccat geavahuvvon árvui.|Показываетъ кнопку отмѣны у измѣнённыхъ настроекъ для возстановленія примѣнённаго значенія.
+81|Näüt teonuppõ alati|Čájet doaibmaboaluid álo|Всегда показывать кнопки дѣйствій
+82|Hoits tagasipanõmisõ ja tagasivõtmisõ nupuq nättävän, ku päälekattõ om sisse lülitet, ja näüt mittepruugitavit tekkõ vällä lülitedüisin.|Doallá máhccan- ja gáđadanboaluid oidnosis go badjelis čájeheapmi lea alde, ja čájeha olámuttus eai leahkki doaimmaid eret bidjon.|Оставляетъ кнопки сброса и отмѣны видимыми, когда наложеніе включено, а недоступныя дѣйствія показываетъ отключёнными.
+83|Toõdaq projekti Ko-fi kaudu|Doarjju prošeavtta Ko-fi bokte|Поддержать проектъ черезъ Ko-fi
+84|Tege FlashyReese Ko-fi leheküle su brauserin vallalõ.|Rahpá FlashyReese Ko-fi siiddu du neahttalohkkis.|Открываетъ страницу FlashyReese на Ko-fi въ вашемъ браузерѣ.
+85|Kaeq mu muid projekte|Geahča mu eará prošeavttaid|Посмотрѣть другіе мои проекты
+86|Tege https://flashyreese.me/projects su brauserin vallalõ.|Rahpá https://flashyreese.me/projects du neahttalohkkis.|Открываетъ https://flashyreese.me/projects въ вашемъ браузерѣ.
+87|%s ms|%s ms|%s мс
+88|Tulõmusõq: %s|Bohtosat: %s|Результатовъ: %s
+89|Asõndas Sodiumi säädungide ekraani|Buhtte Sodium heivehusšearpma|Замѣняетъ экранъ настроекъ Sodium
+90|Asõndas Sodiumi säädungide ekraani, et olõsi parõmb pruuki.|Buhtte Sodium heivehusšearpma vai geavaheapmi šaddá buoret.|Замѣняетъ экранъ настроекъ Sodium для болѣе удобнаго использованія.

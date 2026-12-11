@@ -1,0 +1,91 @@
+0|Pošuk naład…|Глядати штімованя…|Шукати настави…
+1|zhornuta|згорнено|згорнене
+2|razhornuta|розгорнено|розгорнене
+3|Hetaja nałada niedastupnaja|Тото штімованя недоступне|Ця настава недоступна
+4|Skinuć %s da pradvyznačanaha značeńnia|Вернути %s на передзначену вартость|Вернути %s до первісної вартости
+5|Skasavać źmieny ŭ %s|Зрушити зміны в %s|Відкликати зміни в %s
+6|Vertykalnaja pałasa prakrutki|Вертікална полоса прокручованя|Вертикальна смуга прокручуваня
+7|Haryzantalnaja pałasa prakrutki|Горізонтална полоса прокручованя|Позема смуга прокручуваня
+8|Naciśnicie strełku ŭvierch abo ŭniz dla prakrutki|Натисни стрілку догоры або вдолину про прокручованя|Натисни стрілку догори або вдолину для прокручуваня
+9|Naciśnicie strełku ŭleva abo ŭprava dla prakrutki|Натисни стрілку налїво або направо про прокручованя|Натисни стрілку влїво або вправо для прокручуваня
+10|Pieraklučyć|Переключіти|Перемкнути
+11|Nastupnaje značeńnie|Далша вартость|Наступна вартість
+12|Naładzić značeńnie|Наштімовати вартость|Наставити вартість
+13|Hatova|Готово|Готово
+14|Źmianić značeńnie paŭzunka|Змінити вартость повзунка|Змінити вартість повзунця
+15|Źmianić|Змінити|Змінити
+16|Razharnuć|Розгорнути|Розгорнути
+17|Zharnuć|Згорнути|Згорнути
+18|Skinuć|Вернути передзначене|Вернути первісне
+19|Skasavać|Зрушыти|Відкликати
+20|Papiaredniaja ŭkładka|Попередня карта|Попередна закладка
+21|Nastupnaja ŭkładka|Далша карта|Наступна закладка
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Ahulnyja|Общі|Загальні
+24|Uklučyć Reese's Sodium Options|Уключіти Reese's Sodium Options|Вімкнути Reese's Sodium Options
+25|Zamianiaje ekran naład Sodium ekranam Reese's Sodium Options. Kali nałada vyklučanaja, pakazvajecca pradvyznačany ekran Sodium. Užyvańnie hetaj nałady paŭtorna adkryvaje ekran.|Замінює екран штімовань Sodium екраном Reese's Sodium Options. Кідь выключено, указує ся передзначеный екран Sodium. По примінїню того штімованя екран одкрыє ся знова.|Заступає єкран настав Sodium єкраном Reese's Sodium Options. Як вимкнене, показує ся первісний єкран Sodium. По приміненю сеї настави єкран отворяє ся знов.
+26|Vyhlad|Выгляд|Вигляд
+27|Pavodziny|Хованя|Поведінка
+28|Padtrymka|Підпора|Підпора
+29|Znački ŭ zahałoŭkach układak|Значкы в заголовках карт|Значки в наголовках закладок
+30|Vyznačaje, ci pakazvajucca znački modaŭ u zahałoŭkach układak.|Визначує, ці указують ся значкы модів у заголовках карт.|Визначає, ци показують ся значки модів у наголовках закладок.
+31|Paznaki viersij u zahałoŭkach|Позначкы верзій у заголовках карт|Позначки верзий у наголовках
+32|Vyznačaje, ci pakazvajucca viersii modaŭ u zahałoŭkach układak.|Визначує, ці указують ся позначкы верзій модів у заголовках карт.|Визначає, ци показують ся позначки верзий модів у наголовках закладок.
+33|Režym zhortvańnia zahałoŭkaŭ|Режім згортованя заголовків карт|Спосіб згортаня наголовків
+34|Vyznačaje, jak zahałoŭki ŭkładak modaŭ razhortvajucca i zhortvajucca na bakavoj paneli.|Визначує, як заголовкы карт модів розгортовують ся і згортовують ся на бочній панелї.|Визначає, як наголовки закладок модів розгортають ся й згортають ся на бічній смузї.
+35|Vybranaja hrupa|Выбрана ґрупа|Вибрана ґрупа
+36|Usie razhornuty|Вшыткы розгорнены|Всї розгорнені
+37|Uručnuju|Ручно|Ручно
+38|Zahałoŭki ŭkładak|Заголовкы карт|Наголовки закладок
+39|Pakazvaje radki zahałoŭkaŭ modaŭ, kali režym zhortvańnia maje značeńnie Usie razhornuty.|Указує рядкы заголовків модів, кідь режім згортованя наштімовано на Вшыткы розгорнены.|Показує рядки наголовків модів, як спосіб згортаня наставлено на Всї розгорнені.
+40|Zhortvać hrupy z adnoj staronkaj|Згорнути ґрупы з єднов сторінков|Згорнути ґрупи з одною сторінкою
+41|Dla modaŭ z adnoj staronkaj pakazvaje tolki zahałovak układki biez dadatkovaj układki staronki.|Про моды з єднов сторінков указує лем заголовок карты без далшой карты сторінкы.|Для модів з одною сторінкою показує лиш наголовок закладки без додаткової закладки сторінки.
+42|Hrupy, jakija možna zharnuć|Ґрупы, котры мож згорнути|Ґрупи, що мож згорнути
+43|Dazvalaje naciśkać na zahałoŭki hrup naład, kab zhortvać abo razhortvać nałady pad imi.|Дозволює клацати на заголовкы ґруп штімовань про згортованя або розгортованя штімовань під нима.|Позваляє кляцати на наголовки ґруп настав, аби згорнути або розгорнути настави під ними.
+44|Zatrymka padkazak|Задержка підказок|Спізненє підказок
+45|Vyznačaje, kolki času pakazalnik musić znachodzicca nad naładaj da zjaŭleńnia padkazki.|Визначує, кедько часу має быти указатель над штімованём, покы появить ся підказка.|Визначає, кілько часу показник має бути над наставою, заки покаже ся її підказка.
+46|Identyfikatary naład u padkazkach|Ідентіфікаторы штімовань у підказках|Ідентифікатори настав у підказках
+47|Pakazvaje identyfikatary naład uviersie ich padkazak.|Указує ідентіфікаторы штімовань наверху їх підказок.|Показує ідентифікатори настав на горі їх підказок.
+48|Kalarovyja temy|Темы кольорів|Цьвітові теми
+49|Vyznačaje, ci vykarystoŭvajuć knopki ŭkładak, elementy kiravańnia i ramki padkazak kalarovuju temu kožnaha moda.|Визначує, ці кнопкы карт, елементы корманёваня і рамкы підказок хоснують кольорову тему каждого мода.|Визначає, ци ґузики закладок, елементи заряду й обвідки підказок уживають цьвітову тему кождого мода.
+50|Zahałoŭki i paznaki ŭ kolierach temy|Заголовкы і позначкы в кольорах темы|Наголовки й позначки у цьвітах теми
+51|Užyvaje kalarovuju temu kožnaha moda da zahałoŭkaŭ układak, značkoŭ i paznak hrup naład.|Примінює кольорову тему каждого мода на заголовкы карт, значкы модів і позначкы ґруп штімовань.|Приміняє цьвітову тему кождого мода до наголовків закладок, значків і позначок ґруп настав.
+52|Ramki padkazak u kolierach temy|Рамкы підказок у кольорах темы|Обвідки підказок у цьвітах теми
+53|Užyvaje kalarovuju temu kožnaha moda da ramak padkazak jaho naład.|Примінює кольорову тему каждого мода на рамкы підказок його штімовань.|Приміняє цьвітову тему кождого мода до обвідок підказок єго настав.
+54|Pamienšany ruch|Зменшеный рух|Менший рух
+55|Vyklučaje animiravanuju prakrutku tekstu zahałoŭkaŭ i pastupovaje źniknieńnie kursora.|Выключає анімоване прокручованя тексту заголовків карт і поступне зниканя курсора.|Вимикає анімоване прокручуванє тексту наголовків закладок і повільне зниканє курсора.
+56|Advarotnaje pieraklučeńnie značeńniaŭ|Переключаня вартостей в оберненім порядку|Перемиканє вартостий у зворотнім порядку
+57|Dazvalaje pravym klikam pa cykličnych elementach kiravańnia pierachodzić da papiarednich značeńniaŭ.|Дозволює правым клацанём по ціклічных елементах корманёваня вернути ся до попередніх вартостей.|Позваляє правим кляцанєм на циклічних елементах заряду вернути ся до попередних вартостий.
+58|Nałada paŭzunkoŭ z Shift i kołcam|Штімованя повзунків з Shift і колїщатком|Наставленє повзунцїв з Shift і колїщатком
+59|Dazvalaje źmianiać značeńni paŭzunkoŭ kołcam myšy pry ŭtrymańni Shift.|Дозволює штімовати вартости повзунків колїщатком мышы при натиснутім Shift.|Позваляє наставляти вартости повзунцїв колїщатком миші при натиснутім Shift.
+60|Abmiežavańnie vynikaŭ pošuku|Ліміт резултатів гляданя|Границя вислїдів шуканя
+61|Vyznačaje najbolšuju kolkaść adpaviednych naład u vynikach pošuku.|Визначує максималне число підхожых штімовань, котры вертать гляданя.|Визначає найбільше число відповідних настав, які дає шуканє.
+62|Chavać nieadpaviednyja nałady|Сховати непідхожі штімованя|Сховати невідповідні настави
+63|Chavaje nałady, jakija nie adpaviadajuć biahučamu pošuku.|Ховає штімованя, котры не одповідают теперішнёму гляданю.|Ховає настави, котрі не відповідають теперішному шуканю.
+64|Chavać nieadpaviednyja ŭkładki|Сховати непідхожі карты|Сховати невідповідні закладки
+65|Chavaje ŭkładki, u jakich niama naład, adpaviednych biahučamu pošuku.|Ховає карты, в котрых не є штімовань, одповідных теперішнёму гляданю.|Ховає закладки, в яких нема настав, відповідних теперішному шуканю.
+66|Bačnaść vyklučanych naład|Видимість выключеных штімовань|Видимість вимкнених настав
+67|Vyznačaje, ci zastajucca vyklučanyja nałady bačnymi, ci chavajucca sa śpisaŭ naład.|Визначує, ці выключены штімованя остають ся видимы, або ховають ся зо списків.|Визначає, ци вимкнені настави зістають ся видимі, або ховають ся зо списків настав.
+68|Bačnyja|Указаны|Показані
+69|Schavanyja|Схованы|Сховані
+70|Režym ramki fokusa|Режім рамкы фокуса|Спосіб обвідки фокуса
+71|Vyznačaje, kali vakoł elementaŭ kiravańnia ŭ fokusie malujecca ramka fokusa klavijatury.|Визначує, коли малює ся рамка фокуса клавіатуры довкола елементів корманёваня у фокусї.|Визначає, коли рисує ся обвідка фокуса клавіятури довкола елементів заряду у фокусї.
+72|Tolki klavijatura|Лем клавіатура|Лиш клавіятура
+73|Zaŭsiody|Все|Все
+74|Nikoli|Николи|Нїколи
+75|Padkazki dla kantroliera|Підказкы про ґеймпад|Підказки для ігрової манетки
+76|Pakazvaje kantekstnyja padkazki knopak pry vykarystańni kantroliera.|Указує підказкы кнопок подля сітуації при хоснованю ґеймпада.|Показує підказки ґузиків відповідно до обставин при уживаню ігрової манетки.
+77|Nakładzienaja knopka skidu|Накладена кнопка вертаня|Накладений ґузик вертаня
+78|Pakazvaje knopku skidu da pradvyznačanaha značeńnia dla naład, čyje biahučyja značeńni adroźnivajucca ad pradvyznačanych.|Указує кнопку вертаня передзначеной вартости при штімованях, котрых теперішня вартость одмінна од передзначеной.|Показує ґузик вертаня первісної вартости для настав, що мають теперішню вартість відмінну від первісної.
+79|Nakładzienaja knopka skasavańnia|Накладена кнопка зрушіня|Накладений ґузик відкликаня
+80|Pakazvaje knopku skasavańnia dla źmienienych naład, kab viarnuć užytaje značeńnie.|Указує кнопку зрушіня при зміненых штімованях, абы вернути примінену вартость.|Показує ґузик відкликаня для змінених настав, аби вернути примінену вартість.
+81|Zaŭsiody pakazvać knopki dziejańniaŭ|Все указовати кнопкы дїй|Все показувати ґузики дїй
+82|Pakidaje knopki skidu i skasavańnia bačnymi, kali nakładańnie ŭklučanaje, i pakazvaje niedastupnyja dziejańni jak vyklučanyja.|Оставляє кнопкы вертаня і зрушіня видимы, кідь накладаня уключене, а недоступны дїї указує як выключены.|Зіставляє ґузики вертаня й відкликаня видимими, як накладанє вімкнене, й показує недоступні дїї як вимкнені.
+83|Padtrymać prajekt praz Ko-fi|Підпорити проєкт через Ko-fi|Підперти проєкт через Ko-fi
+84|Adkryvaje staronku FlashyReese na Ko-fi ŭ braŭziery.|Одкрыває сторінку FlashyReese на Ko-fi в твоїм браузерї.|Отворяє сторінку FlashyReese на Ko-fi в твоїм переглядачі.
+85|Pahladzieć inšyja maje prajekty|Позерати мої другы проєкты|Подивити ся на мої инші проєкти
+86|Adkryvaje https://flashyreese.me/projects u braŭziery.|Одкрыває https://flashyreese.me/projects в твоїм браузерї.|Отворяє https://flashyreese.me/projects в твоїм переглядачі.
+87|%s ms|%s мс|%s мс
+88|Vynikaŭ: %s|Резултаты: %s|Вислїди: %s
+89|Zamianiaje ekran naład Sodium|Замінює екран штімовань Sodium|Заступає єкран настав Sodium
+90|Zamianiaje ekran naład Sodium, kab palepšyć karystalnicki dosvied.|Замінює екран штімовань Sodium про полїпшіня хоснованя.|Заступає єкран настав Sodium, аби полїпшити вигоду уживаня.

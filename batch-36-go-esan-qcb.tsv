@@ -1,0 +1,91 @@
+0|Qeri les opcions…|Buccâh ôççionê…|Buscar ucionis…
+1|repllë|plegao|plegáu
+2|depllë|dêpplegao|desplegáu
+3|C'te opcion-la n'ét pou disponible|Êtta ôççión no êttá dipponible|Esta ución nu está disponible
+4|Remete %s a sa valeur de deffaot|Rêttableçêh er balôh predeterminao de %s|Restablecer el valor predetermináu de %s
+5|Defére les chanjements a %s|Dêhhaçêh lô cambio de %s|Desjacer los cambios de %s
+6|Bârre de defilement haot-ba|Barra de dêpplaçamiento berticâh|Barra de desplazamientu vertical
+7|Bârre de defilement en travèrs|Barra de dêpplaçamiento oriçontâh|Barra de desplazamientu horizontal
+8|Pouille su la flleche d'amont ou d'ava pour defiler|Pulça la flexa parriba o pabaho pa dêpplaçarte|Pulsa la flecha pa riba o pa baju pa desplazati
+9|Pouille su la flleche de gaoche ou de drete pour defiler|Pulça la flexa pa la îqquierda o la derexa pa dêpplaçarte|Pulsa la flecha pa la izquierda o la derecha pa desplazati
+10|Bâiller l'aote estat|Cambîâh de êttao|Cambiar d'estáu
+11|Valeur d'après|Balôh çiguiente|Valor siguiente
+12|Ajuster la valeur|Ahûttâh er balôh|Ajustar el valor
+13|Abutë|Lîtto|Jechu
+14|Chanjier la valeur du curseur|Editâh er balôh der contrôh dêlliçante|Editar el valor del control deslizanti
+15|Chanjier|Editâh|Editar
+16|Depller|Dêpplegâh|Desplegar
+17|Repller|Plegâh|Plegar
+18|Remete|Rêttableçêh|Restablecer
+19|Defére|Dêhhaçêh|Desjacer
+20|Languete de devant|Pêttaña anteriôh|Pestaña anterior
+21|Languete d'après|Pêttaña çiguiente|Pestaña siguiente
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Jenerâ|Henerâh|General
+24|Aloer Reese's Sodium Options|Actibâh Reese's Sodium Options|Activar Reese's Sodium Options
+25|Remplace l'orbée des opcions de Sodium par Reese's Sodium Options. Si c'ét tuë, l'orbée de deffaot de Sodium ét montrée. Aplliqer c'te opcion-la rouvre l'orbée.|Çûttituye la pantaya d'ôççionê de Sodium por Reese's Sodium Options. Çi êttá dêççactibao, çe muehtra la pantaya predeterminá de Sodium. Ar aplicâh êtta ôççión, la pantaya çe buerbe a abrîh.|Sustitúi la pantalla d'ucionis de Sodium por Reese's Sodium Options. Si está desactiváu, muéstrasi la pantalla predeterminá de Sodium. Al aplicar esta ución, la pantalla güelvi a abrir.
+26|Aparançe|Apariençia|Apariencia
+27|Conduite|Comportamiento|Comportamientu
+28|Aide|Apoyo|Apoyu
+29|Imâjes ès tetes de languetes|Iconô en lô encabezáô de pêttaña|Iconos enos encabezáos de pestañes
+30|Conduz si les imâjes des mods sont montrées ès tetes de languetes.|Controla çi çe muehtran lô iconô de lô mô en lô encabezáô de pêttaña.|Controla si s'enseñan los iconos de los mods enos encabezáos de pestañes.
+31|Etichetâjes de version ès tetes|Etiquetâ de berçión en lô encabezáô|Etiquetes de versión enos encabezáos
+32|Conduz si les versions des mods sont montrées ès tetes de languetes.|Controla çi çe muehtran lâ etiquetâ de berçión de lô mô en lô encabezáô de pêttaña.|Controla si s'enseñan les etiquetes de versión de los mods enos encabezáos de pestañes.
+33|Mode de replliâje des tetes de languetes|Modo de plegao de lô encabezáô de pêttaña|Modu de plegáu de los encabezáos
+34|Conduz coment les tetes de languetes des mods sont depllées ou repllées den la bârre de costë.|Controla cómo çe dêpplegan i çe pliegan lô encabezáô de pêttaña de lô mô en la barra laterâh.|Controla cómo se despliegan y se pliegan los encabezáos de pestañes de los mods ena barra lateral.
+35|Qhulée chouézie|Grupo çelêççionao|Grupu escogíu
+36|Tout depllë|Tó dêpplegao|Tolos desplegáos
+37|A la mein|Manuâh|Manual
+38|Tetes de languetes|Encabezáô de pêttaña|Encabezáos de pestañes
+39|Montre les rangées de tetes des mods qant le mode de replliâje ét Tout depllë.|Muehtra lâ filâ d'encabezáô de lô mô cuando er modo de plegao êttá en Tó dêpplegao.|Enseña les fileres d'encabezáos de los mods cuando el modu de plegáu está en Tolos desplegáos.
+40|Repller les qhulées d'une pâje|Plegâh grupô d'una çola páhina|Plegar grupos d'una sola página
+41|Pour les mods d'une pâje, montre ren q'la tete de languete, point de languete de pâje de pus.|Pa lô mô d'una çola páhina, muehtra na mâ er encabezao de pêttaña, çin otra pêttaña de páhina.|Pa los mods d'una sola página, enseña solo l'encabezáu de la pestaña, sin otra pestaña de página.
+42|Qhulées q'on peut repller|Grupô plegablê|Grupos plegables
+43|Permet de cliqer su les tetes des qhulées d'opcions d'une pâje pour repller ou depller les opcions de desout.|Permite açêh cli en lô encabezáô de lô grupô d'ôççionê d'una páhina pa plegâh o dêpplegâh lâ ôççionê d'abaho.|Permiti jacer clic enos encabezáos de los grupos d'ucionis d'una página pa plegar o desplegar les ucionis de baju.
+44|Retard des bulles d'aide|Retrâço de lô conçehô emergentê|Retrasu de los avisos emergentis
+45|Conduz combien de temp le montrou deit demorer su une opcion devant qe sa bulle d'aide seit montrée.|Controla cuánto tiempo tiene que êttâh er puntero çobre una ôççión antê de que çalga çu conçuêho.|Controla cuánto tiempu tien de quedar el punteru sobre una ución antis de salir el so avisu.
+46|Identifiants d'opcions den les bulles d'aide|Identificadorê d'ôççionê en lô conçehô|Identificaores d'ucionis enos avisos
+47|Montre les identifiants des opcions en haot de leûs bulles d'aide.|Muehtra lô identificadorê d'ôççionê arriba de çû conçehô emergentê.|Enseña los identificaores d'ucionis en cima de los sus avisos emergentis.
+48|Temes de coulours|Temâ de colorê|Temas de coloris
+49|Conduz si les boutons de languetes, les menouers d'opcions e les bords des bulles d'aide ûzent du teme de coulours de chaqe mod.|Controla çi lô botonê de pêttaña, lô controlê d'ôççionê i lô bordê de lô conçehô ûçan er tema de colorê de cá mô.|Controla si los botonis de pestaña, los controlis d'ucionis y los bordis de los avisos usan el tema de coloris de cada mod.
+50|Tetes e etichetâjes és coulours du teme|Encabezáô i etiquetâ der tema|Encabezáos y etiquetes del tema
+51|Aplliqe le teme de coulours de chaqe mod és tetes de languetes, és imâjes des mods e és etichetâjes des qhulées d'opcions.|Aplica er tema de colorê de cá mô a lô encabezáô de pêttaña, a lô iconô de mô i a lâ etiquetâ de lô grupô d'ôççionê.|Aplica el tema de coloris de cada mod a los encabezáos de pestaña, a los iconos de los mods y a les etiquetes de grupos d'ucionis.
+52|Bords des bulles d'aide és coulours du teme|Bordê de lô conçehô der tema|Bordis de los avisos del tema
+53|Aplliqe le teme de coulours de chaqe mod és bords des bulles d'aide de ses opcions.|Aplica er tema de colorê de cá mô a lô bordê de lô conçehô de çû ôççionê.|Aplica el tema de coloris de cada mod a los bordis de los avisos de les sus ucionis.
+54|Mains de mouvement|Menô mobimiento|Menos movimientu
+55|Tue le defilement animé du texe des tetes e la disparicion petit a petit du curseur.|Dêççactiba er dêpplaçamiento animao der têtto de lô encabezáô i er dêbbaneçimiento der curçôh.|Desactiva el desplazamientu animáu del testu de los encabezáos y el desvanecimientu del cursor.
+56|Chanjier les valeurs den l'orde envers|Cambiâh balorê en orden ar rebêh|Cambiar valoris n'orde inversu
+57|Permet de cliqer a drete su les menouers qi vont en ronde pour reveni és valeurs de devant.|Permite açêh cli derexo en controlê çíclicô pa borbêh a lô balorê anteriorê.|Permiti jacer clic drechu en controlis cíclicos pa güelver a los valoris anterioris.
+58|Ajuster les curseurs o Shift e la roüe|Ahûttâh lô controlê dêlliçantê con Mayú i la ruea|Ajustar los controlis deslizantis con Mayús y la rueda
+59|Permet d'ajuster les valeurs des curseurs o la roüe de la souri en tenant Shift pouillë.|Permite ahûttâh lô balorê de lô controlê dêlliçantê con la ruea der ratón mientrâ çe mantiene pulsá Mayú.|Permiti ajustar los valoris de los controlis deslizantis con la rueda del ratón mientras se mantién apretá Mayús.
+60|Limite des rezultats de qerance|Límite de rêçurtaô de búqquea|Límite de resultaos de búsqueda
+61|Conduz le nombie le pus grand d'opcions qi qhitent de la qerance.|Controla er número máççimo d’ôççionê que la búqquea debuerbe.|Controla el númiru máximu d'ucionis que coinciden con la búsqueda.
+62|Cacher les opcions qi ne correspondent pou|Êccondêh lâ ôççionê que no coinçiden|Esconder les ucionis que nu coinciden
+63|Cache les opcions qi ne correspondent pou a la qerance d'astoure.|Êcconde lâ ôççionê que no coinçiden con la búqquea d'agora.|Escondi les ucionis que nu coinciden con la búsqueda actual.
+64|Cacher les languetes qi ne correspondent pou|Êccondêh lâ pêttañâ que no coinçiden|Esconder les pestañes que nu coinciden
+65|Cache les languetes qi n'ont pou d'opcions qi correspondent a la qerance d'astoure.|Êcconde lâ pêttañâ que no tienen ôççionê que coinçidan con la búqquea d'agora.|Escondi les pestañes sin ucionis que coincidan con la búsqueda actual.
+66|Vayance des opcions tuées|Biçibilidá de lâ ôççionê dêççactibâ|Visibilidá de les ucionis desactivás
+67|Conduz si les opcions tuées restent vayantes ou sont cachées des listes d'opcions.|Controla çi lâ ôççionê dêççactibâ çiguen biçiblê o çe êcconden de lâ lîttâ.|Controla si les ucionis desactivás siguen visibles o s'esconden de les listes.
+68|Montrées|Môhtrâ|Enseñás
+69|Cachées|Êccondíâ|Escondías
+70|Mode du bord de focus|Modo der borde de foco|Modu del bordi de focu
+71|Conduz qant le bord du focus du cllavier ét dessinë alentour des menouers qi ont le focus.|Controla cuándo çe dibuha er borde de foco der teclao arredeôh de lô controlê enfocaô.|Controla cuándo se dibuja'l bordi de focu del tecláu al rodiu de los controlis enfocáos.
+72|Cllavier senment|Teclao na mâ|Solo tecláu
+73|Toujou|Çiempre|Siempre
+74|Jamés|Nunca|Nunca
+75|Menouers de la manete|Guíâ der mando|Guíes del mandu
+76|Montre des indications de boutons selon la situacion qant on ûze d'une manete.|Muehtra indicaçionê de botonê çegún er contêtto ar uçâh un mando.|Enseña indicacionis de botonis según el contestu al usar un mandu.
+77|Bouton de remete par de su|Botón de rêttableçimiento çuperpuêtto|Botón de restablecimientu superpuestu
+78|Montre le bouton pour remete la valeur de deffaot su les opcions dont la valeur d'astoure ét different de la valeur de deffaot.|Muehtra er botón de rêttableçêh er balôh predeterminao en lâ ôççionê cuyo balôh actuâh êh diferente der predeterminao.|Enseña'l botón pa restablecer el valor predetermináu enes ucionis con valor actual distintu del predetermináu.
+79|Bouton de defére par de su|Botón de dêhhaçêh çuperpuêtto|Botón de desjacer superpuestu
+80|Montre un bouton de defére su les opcions chanjées pour remete la valeur aplliqée.|Muehtra un botón de dêhhaçêh en lâ ôççionê modificâ pa recuperâh er balôh aplicao.|Enseña un botón de desjacer enes ucionis modificás pa recuperar el valor aplicáu.
+81|Montrer toujou les boutons d'acion|Môhtrâh çiempre lô botonê d'âççión|Enseñar siempre los botonis d'ación
+82|Garde les boutons de remete e de defére vayants qant leû superposicion ét aloée, e montre les acions indisponibles comme tuées.|Mantiene biçiblê lô botonê de rêttableçêh i dêhhaçêh cuando la çuperpoçiçión êttá actibá, i muehtra lâ âççionê no dipponiblê como dêççactibâ.|Mantié visibles los botonis de restablecer y desjacer cuando la superposición está activá, y enseña les acionis nu disponibles como desactivás.
+83|Aider le projèt par Ko-fi|Apoyâh er proyêtto por Ko-fi|Apoyar el proyeutu por Ko-fi
+84|Ouvre la pâje Ko-fi de FlashyReese den le butin de navigacion.|Abre la páhina Ko-fi de FlashyReese en tu nabegadôh.|Abri la página Ko-fi de FlashyReese en el tu navegador.
+85|Vair mes aotes projèts|Bêh mî otrô proyêttô|Ver los mios otros proyeutos
+86|Ouvre https://flashyreese.me/projects den le butin de navigacion.|Abre https://flashyreese.me/projects en tu nabegadôh.|Abri https://flashyreese.me/projects en el tu navegador.
+87|%s ms|%s ms|%s ms
+88|%s rezultats|%s rêçurtaô|%s resultaos
+89|Remplace l'orbée des opcions de Sodium|Çûttituye la pantaya d'ôççionê de Sodium|Sustitúi la pantalla d'ucionis de Sodium
+90|Remplace l'orbée des opcions de Sodium pour qe l'ûzance seit pus aisee.|Çûttituye la pantaya d'ôççionê de Sodium pa mehorâh la êpperiençia der uçuario.|Sustitúi la pantalla d'ucionis de Sodium pa mejorar la esperiencia del usuariu.
