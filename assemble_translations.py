@@ -11,7 +11,7 @@ if (P/'upstream/neoforge-languages.json').exists():assert official==read('upstre
 assert official['en_us']==en
 locales=set(read('minecraft-locales-26.4.json'))
 translations={};provenance={}
-for filename,langs in [('batch-01-fr-de-it.tsv',['fr_fr','de_de','it_it']),('batch-02-pt-ru-nl.tsv',['pt_br','ru_ru','nl_nl']),('batch-03-ja-ko-pl.tsv',['ja_jp','ko_kr','pl_pl']),('batch-04-zh-tw-tr.tsv',['zh_tw','tr_tr']),('batch-05-sv-da-no.tsv',['sv_se','da_dk','no_no']),('batch-06-cs-sk-hr.tsv',['cs_cz','sk_sk','hr_hr']),('batch-07-fi-hu-ro.tsv',['fi_fi','hu_hu','ro_ro']),('batch-08-id-ms-vi.tsv',['id_id','ms_my','vi_vn'])]:
+for filename,langs in [('batch-01-fr-de-it.tsv',['fr_fr','de_de','it_it']),('batch-02-pt-ru-nl.tsv',['pt_br','ru_ru','nl_nl']),('batch-03-ja-ko-pl.tsv',['ja_jp','ko_kr','pl_pl']),('batch-04-zh-tw-tr.tsv',['zh_tw','tr_tr']),('batch-05-sv-da-no.tsv',['sv_se','da_dk','no_no']),('batch-06-cs-sk-hr.tsv',['cs_cz','sk_sk','hr_hr']),('batch-07-fi-hu-ro.tsv',['fi_fi','hu_hu','ro_ro']),('batch-08-id-ms-vi.tsv',['id_id','ms_my','vi_vn']),('batch-09-ca-el-bg.tsv',['ca_es','el_gr','bg_bg']),('batch-10-ar-he-fa.tsv',['ar_sa','he_il','fa_ir']),('batch-11-hi-th-ta.tsv',['hi_in','th_th','ta_in']),('batch-12-af-et-sl.tsv',['af_za','et_ee','sl_si'])]:
  rows={}
  for line in (P/filename).read_text(encoding='utf-8-sig').splitlines():
   if not line.strip():continue

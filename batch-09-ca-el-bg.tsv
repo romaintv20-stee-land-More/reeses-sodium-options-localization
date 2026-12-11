@@ -1,0 +1,91 @@
+0|Cerca opcions…|Αναζήτηση επιλογών…|Търсене на настройки…
+1|plegat|συμπτυγμένο|свито
+2|desplegat|ανεπτυγμένο|разгънато
+3|Aquesta opció no està disponible|Αυτή η επιλογή δεν είναι διαθέσιμη|Тази настройка не е достъпна
+4|Restableix el valor predeterminat de %s|Επαναφορά της προεπιλεγμένης τιμής του %s|Възстановяване на стойността по подразбиране за %s
+5|Desfés els canvis de %s|Αναίρεση αλλαγών στο %s|Отмяна на промените в %s
+6|Barra de desplaçament vertical|Κατακόρυφη γραμμή κύλισης|Вертикална лента за превъртане
+7|Barra de desplaçament horitzontal|Οριζόντια γραμμή κύλισης|Хоризонтална лента за превъртане
+8|Prem Fletxa amunt o Fletxa avall per desplaçar-te|Πατήστε Πάνω ή Κάτω για κύλιση|Натиснете стрелка нагоре или надолу за превъртане
+9|Prem Fletxa esquerra o Fletxa dreta per desplaçar-te|Πατήστε Αριστερά ή Δεξιά για κύλιση|Натиснете стрелка наляво или надясно за превъртане
+10|Commuta|Εναλλαγή|Превключване
+11|Valor següent|Επόμενη τιμή|Следваща стойност
+12|Ajusta el valor|Προσαρμογή τιμής|Настройване на стойността
+13|Fet|Τέλος|Готово
+14|Edita el valor del control lliscant|Επεξεργασία τιμής ρυθμιστικού|Редактиране на стойността на плъзгача
+15|Edita|Επεξεργασία|Редактиране
+16|Desplega|Ανάπτυξη|Разгъване
+17|Plega|Σύμπτυξη|Свиване
+18|Restableix|Επαναφορά|Възстановяване
+19|Desfés|Αναίρεση|Отмяна
+20|Pestanya anterior|Προηγούμενη καρτέλα|Предишен раздел
+21|Pestanya següent|Επόμενη καρτέλα|Следващ раздел
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|General|Γενικά|Общи
+24|Activa Reese's Sodium Options|Ενεργοποίηση του Reese's Sodium Options|Включване на Reese's Sodium Options
+25|Substitueix la pantalla d'opcions de Sodium per la de Reese's Sodium Options. Si es desactiva, es mostra la pantalla predeterminada de Sodium. En aplicar aquesta opció, la pantalla es torna a obrir.|Αντικαθιστά την οθόνη επιλογών του Sodium με το Reese's Sodium Options. Όταν είναι απενεργοποιημένο, εμφανίζεται η προεπιλεγμένη οθόνη του Sodium. Η εφαρμογή αυτής της επιλογής ανοίγει ξανά την οθόνη.|Заменя екрана с настройки на Sodium с Reese's Sodium Options. Когато е изключено, се показва стандартният екран на Sodium. Прилагането на тази настройка отваря екрана отново.
+26|Aparença|Εμφάνιση|Външен вид
+27|Comportament|Συμπεριφορά|Поведение
+28|Suport|Υποστήριξη|Подкрепа
+29|Icones a les capçaleres de pestanya|Εικονίδια στις κεφαλίδες καρτελών|Икони в заглавията на разделите
+30|Controla si es mostren les icones dels mods a les capçaleres de pestanya.|Καθορίζει αν εμφανίζονται τα εικονίδια των mods στις κεφαλίδες καρτελών.|Определя дали иконите на модовете се показват в заглавията на разделите.
+31|Etiquetes de versió a les capçaleres|Ετικέτες εκδόσεων στις κεφαλίδες καρτελών|Етикети на версиите в заглавията
+32|Controla si es mostren les versions dels mods a les capçaleres de pestanya.|Καθορίζει αν εμφανίζονται οι εκδόσεις των mods στις κεφαλίδες καρτελών.|Определя дали версиите на модовете се показват в заглавията на разделите.
+33|Mode de plegat de capçaleres|Λειτουργία σύμπτυξης κεφαλίδων|Режим на свиване на заглавията
+34|Controla com es despleguen i es pleguen les capçaleres de pestanya dels mods a la barra lateral.|Καθορίζει πώς αναπτύσσονται και συμπτύσσονται οι κεφαλίδες καρτελών των mods στην πλαϊνή γραμμή.|Определя как се разгъват и свиват заглавията на разделите на модовете в страничната лента.
+35|Grup seleccionat|Επιλεγμένη ομάδα|Избрана група
+36|Tot desplegat|Όλα ανεπτυγμένα|Всички разгънати
+37|Manual|Χειροκίνητα|Ръчно
+38|Capçaleres de pestanya|Κεφαλίδες καρτελών|Заглавия на разделите
+39|Mostra les files de capçalera dels mods quan el mode de plegat és Tot desplegat.|Εμφανίζει τις σειρές κεφαλίδων των mods όταν η λειτουργία σύμπτυξης είναι Όλα ανεπτυγμένα.|Показва редовете със заглавия на модовете, когато режимът на свиване е Всички разгънати.
+40|Plega els grups d'una sola pàgina|Σύμπτυξη ομάδων μίας σελίδας|Свиване на групите с една страница
+41|Mostra només la capçalera dels mods d'una sola pàgina en lloc de mostrar també una pestanya de pàgina.|Για mods με μία μόνο σελίδα εμφανίζει μόνο την κεφαλίδα αντί για επιπλέον καρτέλα σελίδας.|За модове с една страница показва само заглавието, без допълнителен раздел за страницата.
+42|Grups plegables|Συμπτυσσόμενες ομάδες|Свиваеми групи
+43|Permet fer clic a les capçaleres dels grups d'opcions per plegar o desplegar les opcions que hi ha a sota.|Επιτρέπει το πάτημα στις κεφαλίδες ομάδων επιλογών μιας σελίδας για σύμπτυξη ή ανάπτυξη των επιλογών τους.|Позволява щракване върху заглавията на групите с настройки за свиване или разгъване на настройките под тях.
+44|Retard de les indicacions emergents|Καθυστέρηση επεξηγήσεων|Забавяне на подсказките
+45|Controla quant de temps cal mantenir el punter sobre una opció abans que se'n mostri la indicació emergent.|Καθορίζει πόσο πρέπει να παραμένει ο δείκτης πάνω από μια επιλογή πριν εμφανιστεί η επεξήγησή της.|Определя колко време показалецът трябва да остане над настройка, преди да се покаже подсказката ѝ.
+46|Identificadors d'opció a les indicacions|Αναγνωριστικά επιλογών στις επεξηγήσεις|Идентификатори на настройките в подсказките
+47|Mostra els identificadors de les opcions a la part superior de les indicacions emergents.|Εμφανίζει τα αναγνωριστικά επιλογών στην κορυφή των επεξηγήσεών τους.|Показва идентификаторите на настройките в горната част на подсказките им.
+48|Temes de color|Χρωματικά θέματα|Цветови теми
+49|Controla si els botons de pestanya, els controls d'opcions i les vores de les indicacions utilitzen el tema de color de cada mod.|Καθορίζει αν τα κουμπιά καρτελών, τα στοιχεία ελέγχου και τα περιγράμματα επεξηγήσεων χρησιμοποιούν το χρωματικό θέμα κάθε mod.|Определя дали бутоните на разделите, контролите и рамките на подсказките използват цветовата тема на всеки мод.
+50|Capçaleres i etiquetes amb tema|Κεφαλίδες και ετικέτες με θέμα|Тематични заглавия и етикети
+51|Aplica el tema de color de cada mod a les capçaleres de pestanya, les icones dels mods i les etiquetes dels grups d'opcions.|Εφαρμόζει το χρωματικό θέμα κάθε mod στις κεφαλίδες καρτελών, στα εικονίδια των mods και στις ετικέτες ομάδων επιλογών.|Прилага цветовата тема на всеки мод към заглавията на разделите, иконите и етикетите на групите с настройки.
+52|Vores de les indicacions amb tema|Περιγράμματα επεξηγήσεων με θέμα|Тематични рамки на подсказките
+53|Aplica el tema de color de cada mod a les vores de les indicacions de les seves opcions.|Εφαρμόζει το χρωματικό θέμα κάθε mod στα περιγράμματα των επεξηγήσεων των επιλογών του.|Прилага цветовата тема на всеки мод към рамките на подсказките на неговите настройки.
+54|Moviment reduït|Μειωμένη κίνηση|Намалено движение
+55|Desactiva el desplaçament animat del text de les capçaleres i l'esvaïment del cursor.|Απενεργοποιεί την κινούμενη κύλιση του κειμένου κεφαλίδων και τη σταδιακή εξαφάνιση του δρομέα.|Изключва анимираното превъртане на текста в заглавията и избледняването на курсора.
+56|Inverteix el recorregut dels valors|Αντίστροφη εναλλαγή τιμών|Обратно превключване на стойностите
+57|Permet fer clic dret als controls cíclics per retrocedir entre els valors.|Επιτρέπει το δεξί κλικ στα κυκλικά στοιχεία ελέγχου για μετάβαση στην προηγούμενη τιμή.|Позволява с десен бутон върху циклични контроли да се преминава към предишните стойности.
+58|Ajusta els controls lliscants amb Maj i la roda|Ρύθμιση ρυθμιστικών με Shift και κύλιση|Настройване на плъзгачите с Shift и колелцето
+59|Permet ajustar els valors dels controls lliscants amb la roda del ratolí mentre es manté premuda la tecla Maj.|Επιτρέπει την κύλιση πάνω από ρυθμιστικά με πατημένο το Shift για προσαρμογή των τιμών τους.|Позволява промяна на стойностите на плъзгачите с колелцето на мишката при задържан Shift.
+60|Límit de resultats de cerca|Όριο αποτελεσμάτων αναζήτησης|Ограничение на резултатите от търсенето
+61|Controla el nombre màxim d'opcions coincidents que retorna la cerca.|Καθορίζει τον μέγιστο αριθμό επιλογών που επιστρέφει η αναζήτηση.|Определя максималния брой съвпадащи настройки, върнати от търсенето.
+62|Amaga les opcions no coincidents|Απόκρυψη επιλογών που δεν ταιριάζουν|Скриване на несъвпадащите настройки
+63|Amaga les opcions que no coincideixen amb la cerca actual.|Αποκρύπτει τις επιλογές που δεν ταιριάζουν με την τρέχουσα αναζήτηση.|Скрива настройките, които не съвпадат с текущото търсене.
+64|Amaga les pestanyes no coincidents|Απόκρυψη καρτελών που δεν ταιριάζουν|Скриване на несъвпадащите раздели
+65|Amaga les pestanyes que no contenen cap opció coincident amb la cerca actual.|Αποκρύπτει τις καρτέλες που δεν περιέχουν επιλογές που ταιριάζουν με την τρέχουσα αναζήτηση.|Скрива разделите, които не съдържат настройки, съвпадащи с текущото търсене.
+66|Visibilitat de les opcions desactivades|Ορατότητα απενεργοποιημένων επιλογών|Видимост на изключените настройки
+67|Controla si les opcions desactivades continuen visibles o s'amaguen de les llistes d'opcions.|Καθορίζει αν οι απενεργοποιημένες επιλογές παραμένουν ορατές ή αποκρύπτονται από τις λίστες επιλογών.|Определя дали изключените настройки остават видими, или се скриват от списъците.
+68|Visibles|Ορατές|Видими
+69|Ocultes|Κρυφές|Скрити
+70|Mode de la vora de focus|Λειτουργία περιγράμματος εστίασης|Режим на рамката за фокус
+71|Controla quan es dibuixa la vora del focus del teclat al voltant dels controls enfocats.|Καθορίζει πότε σχεδιάζεται το περίγραμμα εστίασης πληκτρολογίου γύρω από τα εστιασμένα στοιχεία ελέγχου.|Определя кога около фокусираните контроли се изчертава рамка за фокус от клавиатурата.
+72|Només teclat|Μόνο πληκτρολόγιο|Само клавиатура
+73|Sempre|Πάντα|Винаги
+74|Mai|Ποτέ|Никога
+75|Indicacions del comandament|Υποδείξεις χειριστηρίου|Подсказки за контролера
+76|Mostra indicacions contextuals dels botons quan s'utilitza un comandament.|Εμφανίζει υποδείξεις κουμπιών ανάλογα με την περίσταση κατά τη χρήση χειριστηρίου.|Показва контекстни подсказки за бутоните при използване на контролер.
+77|Botó de restabliment superposat|Επικάλυψη κουμπιού επαναφοράς|Насложен бутон за възстановяване
+78|Mostra el botó de restabliment del valor predeterminat a les opcions el valor actual de les quals és diferent del predeterminat.|Εμφανίζει το κουμπί επαναφοράς της προεπιλεγμένης τιμής στις επιλογές των οποίων η τρέχουσα τιμή διαφέρει από την προεπιλεγμένη.|Показва бутона за възстановяване на стойността по подразбиране при настройки, чиято текуща стойност се различава от стандартната.
+79|Botó de desfer superposat|Επικάλυψη κουμπιού αναίρεσης|Насложен бутон за отмяна
+80|Mostra un botó de desfer a les opcions modificades per recuperar-ne el valor aplicat.|Εμφανίζει κουμπί αναίρεσης στις τροποποιημένες επιλογές για επαναφορά της εφαρμοσμένης τιμής τους.|Показва бутон за отмяна при променените настройки, за да възстанови приложената им стойност.
+81|Mostra sempre els botons d'acció|Εμφάνιση κουμπιών ενεργειών πάντα|Винаги показване на бутоните за действия
+82|Manté visibles els botons de restabliment i desfer quan la superposició està activada i mostra les accions no disponibles com a desactivades.|Διατηρεί ορατά τα κουμπιά επαναφοράς και αναίρεσης όταν είναι ενεργή η επικάλυψη, εμφανίζοντας τις μη διαθέσιμες ενέργειες ως ανενεργές.|Запазва видими бутоните за възстановяване и отмяна при включено наслагване, като показва недостъпните действия като неактивни.
+83|Dona suport al projecte a Ko-fi|Υποστηρίξτε το έργο μέσω Ko-fi|Подкрепете проекта чрез Ko-fi
+84|Obre la pàgina de FlashyReese a Ko-fi al navegador.|Ανοίγει τη σελίδα Ko-fi του FlashyReese στον περιηγητή σας.|Отваря страницата на FlashyReese в Ko-fi в браузъра.
+85|Descobreix els meus altres projectes|Δείτε τα άλλα έργα μου|Разгледайте другите ми проекти
+86|Obre https://flashyreese.me/projects al navegador.|Ανοίγει το https://flashyreese.me/projects στον περιηγητή σας.|Отваря https://flashyreese.me/projects в браузъра.
+87|%s ms|%s ms|%s мс
+88|%s resultats|%s αποτελέσματα|Резултати: %s
+89|Substitueix la pantalla d'opcions de Sodium|Αντικαθιστά την οθόνη επιλογών του Sodium|Заменя екрана с настройки на Sodium
+90|Substitueix la pantalla d'opcions de Sodium per millorar l'experiència d'usuari.|Αντικαθιστά την οθόνη επιλογών του Sodium με στόχο τη βελτίωση της εμπειρίας χρήστη.|Заменя екрана с настройки на Sodium за подобряване на потребителското изживяване.

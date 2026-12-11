@@ -1,0 +1,91 @@
+0|Soek opsies…|Otsi valikuid…|Iskanje možnosti…
+1|ingevou|ahendatud|strnjeno
+2|uitgevou|laiendatud|razširjeno
+3|Hierdie opsie is nie beskikbaar nie|See valik pole saadaval|Ta možnost ni na voljo
+4|Stel %s terug na die verstekwaarde|Taasta %s vaikeväärtus|Ponastavi %s na privzeto vrednost
+5|Maak veranderinge aan %s ongedaan|Võta %s muudatused tagasi|Razveljavi spremembe za %s
+6|Vertikale rolbalk|Vertikaalne kerimisriba|Navpični drsni trak
+7|Horisontale rolbalk|Horisontaalne kerimisriba|Vodoravni drsni trak
+8|Druk Op of Af om te rol|Kerimiseks vajuta üles- või allanooleklahvi|Za pomikanje pritisni puščico gor ali dol
+9|Druk Links of Regs om te rol|Kerimiseks vajuta vasak- või paremnooleklahvi|Za pomikanje pritisni puščico levo ali desno
+10|Wissel|Lülita ümber|Preklopi
+11|Volgende waarde|Järgmine väärtus|Naslednja vrednost
+12|Pas waarde aan|Kohanda väärtust|Prilagodi vrednost
+13|Klaar|Valmis|Končano
+14|Wysig skuifbalkwaarde|Muuda liuguri väärtust|Uredi vrednost drsnika
+15|Wysig|Muuda|Uredi
+16|Vou uit|Laienda|Razširi
+17|Vou in|Ahenda|Strni
+18|Stel terug|Lähtesta|Ponastavi
+19|Maak ongedaan|Võta tagasi|Razveljavi
+20|Vorige oortjie|Eelmine vahekaart|Prejšnji zavihek
+21|Volgende oortjie|Järgmine vahekaart|Naslednji zavihek
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Algemeen|Üldine|Splošno
+24|Aktiveer Reese's Sodium Options|Luba Reese's Sodium Options|Omogoči Reese's Sodium Options
+25|Vervang Sodium se opsieskerm met Reese's Sodium Options. Wanneer dit gedeaktiveer is, word Sodium se verstekskerm gewys. Wanneer hierdie opsie toegepas word, maak die skerm weer oop.|Asendab Sodiumi valikute kuva Reese's Sodium Optionsi kuvaga. Kui valik on keelatud, kuvatakse Sodiumi vaikekuva. Valiku rakendamisel avatakse kuva uuesti.|Zamenja zaslon možnosti Sodiuma z zaslonom Reese's Sodium Options. Ko je možnost onemogočena, se prikaže privzeti zaslon Sodiuma. Uveljavitev možnosti ponovno odpre zaslon.
+26|Voorkoms|Välimus|Videz
+27|Gedrag|Käitumine|Vedenje
+28|Ondersteuning|Toetus|Podpora
+29|Ikone in oortjieopskrifte|Ikoonid vahekaartide päistes|Ikone v glavah zavihkov
+30|Bepaal of modifikasie-ikone in oortjieopskrifte gewys word.|Määrab, kas vahekaartide päistes kuvatakse modifikatsioonide ikoone.|Določa, ali so ikone modifikacij prikazane v glavah zavihkov.
+31|Weergawe-etikette in oortjieopskrifte|Versioonisildid vahekaartide päistes|Oznake različic v glavah zavihkov
+32|Bepaal of modifikasies se weergawes in oortjieopskrifte gewys word.|Määrab, kas vahekaartide päistes kuvatakse modifikatsioonide versioone.|Določa, ali so oznake različic modifikacij prikazane v glavah zavihkov.
+33|Invoumodus van oortjieopskrifte|Vahekaardipäiste ahendamisrežiim|Način strnjevanja glav zavihkov
+34|Bepaal hoe modifikasies se oortjieopskrifte in die sybalk uit- en ingevou word.|Määrab, kuidas külgribal modifikatsioonide vahekaartide päiseid laiendatakse ja ahendatakse.|Določa, kako se glave zavihkov modifikacij razširijo in strnejo v stranski vrstici.
+35|Gekose groep|Valitud rühm|Izbrana skupina
+36|Alles uitgevou|Kõik laiendatud|Vse razširjeno
+37|Handmatig|Käsitsi|Ročno
+38|Oortjieopskrifte|Vahekaartide päised|Glave zavihkov
+39|Wys die modifikasies se opskrifrye wanneer die invoumodus op Alles uitgevou gestel is.|Kuvab modifikatsioonide päiseread, kui ahendamisrežiimiks on valitud Kõik laiendatud.|Prikaže vrstice glav modifikacij, ko je način strnjevanja nastavljen na Vse razširjeno.
+40|Vou enkelbladsygroepe in|Ahenda ühelehelised rühmad|Strni skupine z eno stranjo
+41|Wys vir modifikasies met een bladsy net die oortjieopskrif, sonder 'n bykomende bladsyoortjie.|Üheleheliste modifikatsioonide puhul kuvatakse ainult vahekaardi päis, mitte täiendav lehe vahekaart.|Pri modifikacijah z eno stranjo prikaže samo glavo zavihka namesto dodatnega zavihka strani.
+42|Invoubare groepe|Ahendatavad rühmad|Skupine, ki jih je mogoče strniti
+43|Laat jou op die opsiegroepopskrifte klik om die opsies daaronder in of uit te vou.|Võimaldab lehel valikurühmade päistel klõpsates nende all olevaid valikuid ahendada või laiendada.|Omogoča klik na glave skupin možnosti na strani za strnjevanje ali razširjanje možnosti pod njimi.
+44|Vertraging van nutswenke|Kohtspikri viivitus|Zakasnitev namiga
+45|Bepaal hoe lank die wyser oor 'n opsie moet bly voordat die nutswenk verskyn.|Määrab, kui kaua peab kursor valikul püsima enne selle kohtspikri kuvamist.|Določa, kako dolgo mora kazalec ostati nad možnostjo, preden se prikaže njen namig.
+46|Opsie-identifiseerders in nutswenke|Valikute tunnused kohtspikrites|Identifikatorji možnosti v namigih
+47|Wys opsie-identifiseerders boaan hul nutswenke.|Kuvab valikute tunnused nende kohtspikrite ülaosas.|Prikaže identifikatorje možnosti na vrhu njihovih namigov.
+48|Kleurtemas|Värviteemad|Barvne teme
+49|Bepaal of oortjieknoppies, opsiekontroles en nutswenkrame elke modifikasie se kleurtema gebruik.|Määrab, kas vahekaardinupud, valikute juhtelemendid ja kohtspikrite äärised kasutavad iga modifikatsiooni värviteemat.|Določa, ali gumbi zavihkov, kontrolniki možnosti in robovi namigov uporabljajo barvno temo posamezne modifikacije.
+50|Tema-opskrifte en -etikette|Teemavärvides päised ja sildid|Glave in oznake v barvah teme
+51|Pas elke modifikasie se kleurtema op oortjieopskrifte, modifikasie-ikone en opsiegroepetikette toe.|Rakendab iga modifikatsiooni värviteema vahekaardipäistele, ikoonidele ja valikurühmade siltidele.|Uporabi barvno temo posamezne modifikacije za glave zavihkov, ikone in oznake skupin možnosti.
+52|Nutswenkrame volgens tema|Teemavärvides kohtspikri äärised|Robovi namigov v barvah teme
+53|Pas elke modifikasie se kleurtema op die rame van sy opsienutswenke toe.|Rakendab iga modifikatsiooni värviteema selle valikute kohtspikrite ääristele.|Uporabi barvno temo posamezne modifikacije za robove namigov njenih možnosti.
+54|Verminderde beweging|Vähendatud liikumine|Zmanjšano gibanje
+55|Deaktiveer geanimeerde teksrol in oortjieopskrifte en die geleidelike verdwyning van die wyser.|Keelab vahekaardipäiste teksti animeeritud kerimise ja kursori hajumise.|Onemogoči animirano pomikanje besedila glav zavihkov in bledenje kazalca.
+56|Wissel waardes in omgekeerde volgorde|Väärtuste vahetamine vastupidises järjekorras|Obratno kroženje vrednosti
+57|Laat regskliek op sikliese kontroles toe om na vorige waardes terug te gaan.|Võimaldab tsüklilistel juhtelementidel paremklõpsuga eelmisele väärtusele liikuda.|Omogoča desni klik na ciklične kontrolnike za prehod na prejšnje vrednosti.
+58|Pas skuifbalke met Shift en rol aan|Liugurite kohandamine Shifti ja kerimisega|Prilagajanje drsnikov s Shift in koleščkom
+59|Laat jou waardes aanpas deur oor skuifbalke te rol terwyl Shift ingehou word.|Võimaldab liugurite väärtusi muuta, kerides nende kohal allavajutatud Shift-klahviga.|Omogoča prilagajanje vrednosti drsnikov s koleščkom miške ob pridržani tipki Shift.
+60|Soekresultaatlimiet|Otsingutulemuste piirang|Omejitev rezultatov iskanja
+61|Bepaal die maksimum aantal passende opsies wat die soektog teruggee.|Määrab otsingu tagastatavate sobivate valikute suurima arvu.|Določa največje število ujemajočih se možnosti, ki jih vrne iskanje.
+62|Versteek opsies wat nie pas nie|Peida mittesobivad valikud|Skrij neujemajoče se možnosti
+63|Versteek opsies wat nie met die huidige soektog ooreenstem nie.|Peidab valikud, mis ei vasta praegusele otsingule.|Skrije možnosti, ki se ne ujemajo s trenutno iskalno poizvedbo.
+64|Versteek oortjies wat nie pas nie|Peida mittesobivad vahekaardid|Skrij neujemajoče se zavihke
+65|Versteek oortjies wat geen opsies bevat wat by die huidige soektog pas nie.|Peidab vahekaardid, mis ei sisalda praegusele otsingule vastavaid valikuid.|Skrije zavihke brez možnosti, ki se ujemajo s trenutno iskalno poizvedbo.
+66|Sigbaarheid van gedeaktiveerde opsies|Keelatud valikute nähtavus|Vidnost onemogočenih možnosti
+67|Bepaal of gedeaktiveerde opsies sigbaar bly of uit opsielyste versteek word.|Määrab, kas keelatud valikud jäävad nähtavaks või peidetakse valikuloenditest.|Določa, ali onemogočene možnosti ostanejo vidne ali so skrite s seznamov možnosti.
+68|Sigbaar|Kuvatud|Prikazane
+69|Versteek|Peidetud|Skrite
+70|Fokusraammodus|Fookuse äärise režiim|Način obrobe fokusa
+71|Bepaal wanneer sleutelbordfokusrame rondom gefokusde kontroles geteken word.|Määrab, millal joonistatakse klaviatuurifookuse ääris fookuses juhtelementide ümber.|Določa, kdaj se okoli kontrolnikov s fokusom nariše obroba fokusa tipkovnice.
+72|Slegs sleutelbord|Ainult klaviatuur|Samo tipkovnica
+73|Altyd|Alati|Vedno
+74|Nooit|Mitte kunagi|Nikoli
+75|Beheerderwenke|Mängupuldi juhised|Namigi za igralni krmilnik
+76|Wys toepaslike knoppiewenke wanneer 'n spelbeheerder gebruik word.|Kuvab mängupuldi kasutamisel olukorrale vastavaid nupuvihjeid.|Prikaže kontekstne namige za gumbe med uporabo igralnega krmilnika.
+77|Oorlegknoppie vir terugstelling|Lähtestusnupu ülekate|Prekrivni gumb za ponastavitev
+78|Wys die terugstelknoppie by opsies waarvan die huidige waarde van die verstekwaarde verskil.|Kuvab vaikeväärtuse taastamise nupu valikute juures, mille praegune väärtus erineb vaikeväärtusest.|Prikaže gumb za ponastavitev na privzeto vrednost pri možnostih, katerih trenutna vrednost se razlikuje od privzete.
+79|Oorlegknoppie vir ongedaan maak|Tagasivõtunupu ülekate|Prekrivni gumb za razveljavitev
+80|Wys 'n ongedaanmaakknoppie by veranderde opsies om die toegepaste waarde te herstel.|Kuvab muudetud valikute juures tagasivõtunupu rakendatud väärtuse taastamiseks.|Prikaže gumb za razveljavitev pri spremenjenih možnostih za obnovitev uveljavljene vrednosti.
+81|Wys aksieknoppies altyd|Kuva toimingunupud alati|Vedno prikaži gumbe dejanj
+82|Hou die terugstel- en ongedaanmaakknoppies sigbaar wanneer hul oorleg geaktiveer is, en wys onbeskikbare aksies as gedeaktiveer.|Jätab lähtestus- ja tagasivõtunupud nähtavaks, kui nende ülekate on lubatud, ning kuvab kättesaamatud toimingud keelatuna.|Ohrani gumba za ponastavitev in razveljavitev vidna, ko je prekrivanje omogočeno, nedostopna dejanja pa prikaže kot onemogočena.
+83|Ondersteun die projek via Ko-fi|Toeta projekti Ko-fi kaudu|Podpri projekt prek Ko-fi
+84|Maak FlashyReese se Ko-fi-bladsy in jou blaaier oop.|Avab FlashyReese'i Ko-fi lehe sinu brauseris.|Odpre stran FlashyReese na Ko-fi v brskalniku.
+85|Kyk na my ander projekte|Vaata minu teisi projekte|Oglej si moje druge projekte
+86|Maak https://flashyreese.me/projects in jou blaaier oop.|Avab https://flashyreese.me/projects sinu brauseris.|Odpre https://flashyreese.me/projects v brskalniku.
+87|%s ms|%s ms|%s ms
+88|%s resultate|%s tulemust|Rezultati: %s
+89|Vervang Sodium se opsieskerm|Asendab Sodiumi valikute kuva|Zamenja zaslon možnosti Sodiuma
+90|Vervang Sodium se opsieskerm om die gebruikerservaring te verbeter.|Asendab Sodiumi valikute kuva kasutuskogemuse parandamiseks.|Zamenja zaslon možnosti Sodiuma za izboljšanje uporabniške izkušnje.
