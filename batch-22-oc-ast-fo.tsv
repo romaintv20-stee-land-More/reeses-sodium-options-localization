@@ -1,0 +1,91 @@
+0|Cercar d'opcions…|Buscar opciones…|Leita eftir valmøguleikum…
+1|plegat|plegáu|samanlagt
+2|desplegat|esplegáu|víðkað
+3|Aquesta opcion es pas disponibla|Esta opción nun ta disponible|Hesin valmøguleikin er ikki tøkur
+4|Restablir la valor per defaut de %s|Restablecer el valor predetermináu de %s|Set %s aftur til standardvirðið
+5|Anullar las modificacions de %s|Desfacer los cambeos de %s|Angra broytingar í %s
+6|Barra de desfilament verticala|Barra de desplazamientu vertical|Loddrætt rullustong
+7|Barra de desfilament orizontala|Barra de desplazamientu horizontal|Vatnrætt rullustong
+8|Quichatz la sageta naut o bas per desfilar|Primi la flecha arriba o abaxo pa desplazate|Trýst á píl upp ella niður fyri at rulla
+9|Quichatz la sageta esquèrra o drecha per desfilar|Primi la flecha izquierda o derecha pa desplazate|Trýst á píl til vinstru ella høgru fyri at rulla
+10|Alternar|Alternar|Skift
+11|Valor seguenta|Valor siguiente|Næsta virði
+12|Ajustar la valor|Axustar el valor|Stilla virði
+13|Acabat|Fecho|Liðugt
+14|Modificar la valor del cursor|Editar el valor del control eslizante|Broyt virðið á glíðaranum
+15|Modificar|Editar|Broyt
+16|Desplegar|Esplegar|Víðka
+17|Plegar|Plegar|Legg saman
+18|Restablir|Restablecer|Set aftur
+19|Anullar|Desfacer|Angra
+20|Onglet precedent|Llingüeta anterior|Undanfarna skiljiblað
+21|Onglet seguent|Llingüeta siguiente|Næsta skiljiblað
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|General|Xeneral|Alment
+24|Activar Reese's Sodium Options|Activar Reese's Sodium Options|Virkja Reese's Sodium Options
+25|Remplaça l'ecran d'opcions de Sodium per lo de Reese's Sodium Options. Quand es desactivada, l'ecran per defaut de Sodium es afichat. L'aplicacion d'aquesta opcion dobrís tornarmai l'ecran.|Sustitúi la pantalla d'opciones de Sodium pola de Reese's Sodium Options. Al desactivala, amuésase la pantalla predeterminada de Sodium. Al aplicar esta opción vuelve abrise la pantalla.|Skiftir valmøguleikaskíggjan hjá Sodium út við Reese's Sodium Options. Tá valmøguleikin er óvirkin, verður standardskíggin hjá Sodium vístur. Skíggin letur upp aftur, tá stillingin verður nýtt.
+26|Aspècte|Aspeutu|Útsjónd
+27|Comportament|Comportamientu|Atburður
+28|Sosten|Sofitu|Stuðul
+29|Icònas dins las entèstas d'onglets|Iconos nos encabezamientos de llingüetes|Ímyndir í yvirskriftum á skiljibløðum
+30|Determina se las icònas dels mods son afichadas dins las entèstas d'onglets.|Determina si s'amuesen los iconos de los mods nos encabezamientos de les llingüetes.|Stýrir, um ímyndir hjá moddum verða vístar í yvirskriftum á skiljibløðum.
+31|Etiquetas de version dins las entèstas|Etiquetes de versión nos encabezamientos|Útgávumerki í yvirskriftum á skiljibløðum
+32|Determina se las etiquetas de version dels mods son afichadas dins las entèstas d'onglets.|Determina si s'amuesen les etiquetes de versión de los mods nos encabezamientos de les llingüetes.|Stýrir, um útgávumerki hjá moddum verða víst í yvirskriftum á skiljibløðum.
+33|Mòde de plegatge de las entèstas d'onglets|Mou de plegáu de los encabezamientos|Háttur at leggja yvirskriftir saman
+34|Determina cossí las entèstas d'onglets dels mods se desplegan e se plegan dins la barra laterala.|Determina cómo s'espleguen y se plieguen los encabezamientos de les llingüetes de los mods na barra llateral.|Stýrir, hvussu yvirskriftir á skiljibløðum hjá moddum verða víðkaðar og lagdar saman í síðustongini.
+35|Grop seleccionat|Grupu seleicionáu|Valdur bólkur
+36|Totes desplegats|Toos esplegaos|Øll víðkað
+37|Manual|Manual|Manuelt
+38|Entèstas d'onglets|Encabezamientos de llingüetes|Yvirskriftir á skiljibløðum
+39|Aficha las linhas d'entèstas dels mods quand lo mòde de plegatge es reglat sus Totes desplegats.|Amuesa les files d'encabezamientos de los mods cuando'l mou de plegáu ta afitáu en Toos esplegaos.|Vísir yvirskriftarraðir hjá moddum, tá samanleggingarhátturin er settur til Øll víðkað.
+40|Plegar los grops d'una sola pagina|Plegar los grupos d'una sola páxina|Legg bólkar við einari síðu saman
+41|Pels mods d'una sola pagina, aficha sonque l'entèsta d'onglet sens onglet de pagina suplementari.|Pa los mods d'una sola páxina, amuesa namái l'encabezamientu de la llingüeta, ensin una llingüeta de páxina adicional.|Vísir bert yvirskriftina hjá moddum við einari síðu, heldur enn eisini eitt eyka síðuskiljiblað.
+42|Grops plegables|Grupos plegables|Bólkar, ið kunnu leggjast saman
+43|Permet de clicar sus las entèstas dels grops d'opcions d'una pagina per plegar o desplegar las opcions dejós.|Permite calcar nos encabezamientos de los grupos d'opciones d'una páxina pa plegar o esplegar les opciones que tienen debaxo.|Ger tað møguligt at trýsta á yvirskriftir hjá valmøguleikabólkum á einari síðu fyri at leggja valmøguleikarnar niðanfyri saman ella víðka teir.
+44|Relambi de las entresenhas|Retardu de los conseyos emerxentes|Seinking av amboðsráðum
+45|Determina quant de temps lo puntador deu demorar sus una opcion abans l'afichatge de son entresenha.|Determina cuánto tiempu tien de tar el punteru sobre una opción enantes de que s'amuese'l conseyu emerxente.|Stýrir, hvussu leingi vísarin skal vera yvir einum valmøguleika, áðrenn amboðsráðið verður víst.
+46|Identificants d'opcions dins las entresenhas|Identificadores d'opciones nos conseyos emerxentes|Eyðmerkingar av valmøguleikum í amboðsráðum
+47|Aficha los identificants d'opcions en naut de lors entresenhas.|Amuesa los identificadores d'opciones na parte superior de los sos conseyos emerxentes.|Vísir eyðmerkingarnar hjá valmøguleikum ovast í amboðsráðunum.
+48|Tèmas de colors|Temes de colores|Littemu
+49|Determina se los botons d'onglets, los contraròtles d'opcions e los bòrds d'entresenhas utilizan lo tèma de colors de cada mod.|Determina si los botones de llingüetes, los controles d'opciones y los bordes de conseyos usen el tema de colores de cada mod.|Stýrir, um knappar á skiljibløðum, stýringar og karmar um amboðsráð nýta littemað hjá hvørjum moddi.
+50|Entèstas e etiquetas amb tèma|Encabezamientos y etiquetes temáticos|Yvirskriftir og merki í temalitum
+51|Aplica lo tèma de colors de cada mod als entèstas d'onglets, a las icònas e a las etiquetas dels grops d'opcions.|Aplica'l tema de colores de cada mod a los encabezamientos de llingüetes, los iconos de los mods y les etiquetes de los grupos d'opciones.|Nýtir littemað hjá hvørjum moddi til yvirskriftir, moddmyndir og merki á valmøguleikabólkum.
+52|Bòrds d'entresenhas amb tèma|Bordes temáticos de conseyos emerxentes|Karmar um amboðsráð í temalitum
+53|Aplica lo tèma de colors de cada mod als bòrds de las entresenhas de sas opcions.|Aplica'l tema de colores de cada mod a los bordes de los conseyos emerxentes de les sos opciones.|Nýtir littemað hjá hvørjum moddi til karmarnar um amboðsráðini hjá tess valmøguleikum.
+54|Movement reduch|Movimientu reducíu|Minni rørsla
+55|Desactiva lo desfilament animat del tèxte de las entèstas e l'esfaçament progressiu del cursor.|Desactiva'l desplazamientu animáu del testu de los encabezamientos y el desvanecimientu del cursor.|Ger lívgaða tekstrulling í yvirskriftum og líðandi hvurving av vísaranum óvirkin.
+56|Alternar las valors en òrdre invèrs|Alternar los valores n'orde inversu|Skift virði í øvutari raðfylgju
+57|Permet de clicar amb lo boton drech suls contraròtles ciclics per tornar a las valors precedentas.|Permite calcar col botón derechu nos controles cíclicos pa volver a los valores anteriores.|Ger tað møguligt at høgraklikkja á kringrásarstýringar fyri at fara aftur til undanfarin virði.
+58|Ajustar los cursors amb Maj e la roda|Axustar los controles eslizantes con Mayús y la rueda|Stilla glíðarar við Shift og rulling
+59|Permet d'ajustar las valors dels cursors amb la roda de la mirga en mantenent Maj quichada.|Permite axustar los valores de los controles eslizantes cola rueda del mur mientres se calca Mayús.|Ger tað møguligt at stilla virðini hjá glíðarum við músahjólinum, meðan Shift verður hildið niðri.
+60|Limit dels resultats de recèrca|Llímite de resultaos de busca|Mark fyri leitiúrslit
+61|Determina lo nombre maximal d'opcions correspondentas tornadas per la recèrca.|Determina'l númberu máximu d'opciones coincidentes que devuelve la busca.|Stýrir størsta talinum av samsvarandi valmøguleikum, ið leitingin gevur.
+62|Amagar las opcions que correspondon pas|Anubrir les opciones non coincidentes|Fjal valmøguleikar, ið ikki samsvara
+63|Amaga las opcions que correspondon pas a la recèrca actuala.|Anubre les opciones que nun coinciden cola busca actual.|Fjalir valmøguleikar, ið ikki samsvara við verandi leiting.
+64|Amagar los onglets que correspondon pas|Anubrir les llingüetes non coincidentes|Fjal skiljibløð, ið ikki samsvara
+65|Amaga los onglets que contenon pas d'opcions correspondentas a la recèrca actuala.|Anubre les llingüetes que nun contienen opciones coincidentes cola busca actual.|Fjalir skiljibløð, ið ikki hava nakran valmøguleika, sum samsvarar við verandi leiting.
+66|Visibilitat de las opcions desactivadas|Visibilidá de les opciones desactivaes|Sjónligheit hjá óvirknum valmøguleikum
+67|Determina se las opcions desactivadas demòran visiblas o son amagadas dins las listas d'opcions.|Determina si les opciones desactivaes siguen visibles o s'anubren de les llistes d'opciones.|Stýrir, um óvirknir valmøguleikar framvegis eru sjónligir ella fjaldir í valmøguleikalistunum.
+68|Afichadas|Amosaes|Vístir
+69|Amagadas|Anubríes|Fjaldir
+70|Mòde del bòrd de focus|Mou del borde de focu|Háttur fyri fokuskarm
+71|Determina quand lo bòrd de focus del clavièr es dessenhat a l'entorn dels contraròtles que tenon lo focus.|Determina cuándo se dibuxa'l borde de focu del tecláu alredor de los controles enfocaos.|Stýrir, nær fokuskarmin hjá knappaborðinum verður teknaður rundan um stýringar í fokusi.
+72|Clavièr solament|Namái tecláu|Bert knappaborð
+73|Totjorn|Siempre|Altíð
+74|Jamai|Nunca|Ongantíð
+75|Indicacions de maneta|Guíes del mandu|Leiðbeiningar til spælstýrara
+76|Aficha d'indicacions de botons adaptadas al contèxte quand una maneta es utilizada.|Amuesa indicaciones contextuales de botones al usar un mandu.|Vísir hóskandi knapparáð, tá ein spælstýrari verður nýttur.
+77|Boton de restabliment superpausat|Botón de restablecimientu superpuestu|Yvirlagdur aftursetingarknappur
+78|Aficha lo boton de restabliment de la valor per defaut sus las opcions que lor valor actuala diferís de la valor per defaut.|Amuesa'l botón de restablecer el valor predetermináu nes opciones que tienen un valor actual distintu del predetermináu.|Vísir knøttin at seta standardvirðið aftur hjá valmøguleikum, har verandi virðið er øðrvísi enn standardvirðið.
+79|Boton d'anullacion superpausat|Botón de desfacer superpuestu|Yvirlagdur angriknappur
+80|Aficha un boton d'anullacion sus las opcions modificadas per restablir lor valor aplicada.|Amuesa un botón de desfacer nes opciones modificaes pa recuperar el valor aplicáu.|Vísir ein angriknapp hjá broyttum valmøguleikum fyri at fáa nýtta virðið aftur.
+81|Afichar totjorn los botons d'accion|Amosar siempre los botones d'aición|Vís altíð handlingsknappar
+82|Manten los botons de restabliment e d'anullacion visibles quand lor superposicion es activada e aficha las accions indisponiblas coma desactivadas.|Mantién visibles los botones de restablecer y desfacer cuando la superposición ta activada y amuesa les aiciones non disponibles como desactivaes.|Held aftursetingar- og angriknappar sjónligar, tá yvirlagið er virkið, og vísir ótøkar gerðir sum óvirknar.
+83|Sostenir lo projècte via Ko-fi|Sofitar el proyectu per Ko-fi|Stuðla verkætlanini umvegis Ko-fi
+84|Dobrís la pagina Ko-fi de FlashyReese dins vòstre navigador.|Abre la páxina de Ko-fi de FlashyReese nel navegador.|Letur Ko-fi síðuna hjá FlashyReese upp í kaganum.
+85|Veire mos autres projèctes|Ver los mios otros proyectos|Sí hinar verkætlanirnar hjá mær
+86|Dobrís https://flashyreese.me/projects dins vòstre navigador.|Abre https://flashyreese.me/projects nel navegador.|Letur https://flashyreese.me/projects upp í kaganum.
+87|%s ms|%s ms|%s ms
+88|%s resultats|%s resultaos|%s úrslit
+89|Remplaça l'ecran d'opcions de Sodium|Sustitúi la pantalla d'opciones de Sodium|Skiftir valmøguleikaskíggjan hjá Sodium út
+90|Remplaça l'ecran d'opcions de Sodium per melhorar l'experiéncia d'utilizacion.|Sustitúi la pantalla d'opciones de Sodium pa meyorar la esperiencia del usuariu.|Skiftir valmøguleikaskíggjan hjá Sodium út fyri at bøta um brúkaraupplivingina.

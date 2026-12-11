@@ -1,0 +1,91 @@
+0|Chwilio am ddewisiadau…|Cuardaigh roghanna…|Lorg roghainnean…
+1|wedi crebachu|laghdaithe|paisgte
+2|wedi ehangu|leathnaithe|leudaichte
+3|Nid yw'r dewis hwn ar gael|Níl an rogha seo ar fáil|Chan eil an roghainn seo ri fhaighinn
+4|Ailosod %s i'r gwerth diofyn|Athshocraigh %s go dtí an luach réamhshocraithe|Ath-shuidhich %s dhan luach bhunaiteach
+5|Dadwneud newidiadau i %s|Cealaigh athruithe ar %s|Neo-dhèan atharrachaidhean air %s
+6|Bar sgrolio fertigol|Barra scrollaithe ingearach|Bàr-sgrolaidh inghearach
+7|Bar sgrolio llorweddol|Barra scrollaithe cothrománach|Bàr-sgrolaidh còmhnard
+8|Pwyswch y saeth i fyny neu i lawr i sgrolio|Brúigh an tsaighead suas nó síos le scrollú|Brùth an t-saighead suas no sìos gus sgroladh
+9|Pwyswch y saeth i'r chwith neu'r dde i sgrolio|Brúigh an tsaighead chlé nó dheas le scrollú|Brùth an t-saighead chlì no dheas gus sgroladh
+10|Toglo|Scoránaigh|Toglaich
+11|Gwerth nesaf|An chéad luach eile|An ath luach
+12|Addasu'r gwerth|Coigeartaigh an luach|Gleus an luach
+13|Gorffen|Déanta|Deiseil
+14|Golygu gwerth y llithrydd|Cuir luach an tsleamhnáin in eagar|Deasaich luach an t-sleamhnachain
+15|Golygu|Cuir in eagar|Deasaich
+16|Ehangu|Leathnaigh|Leudaich
+17|Crebachu|Laghdaigh|Paisg
+18|Ailosod|Athshocraigh|Ath-shuidhich
+19|Dadwneud|Cealaigh|Neo-dhèan
+20|Tab blaenorol|An cluaisín roimhe seo|An taba roimhe
+21|Tab nesaf|An chéad chluaisín eile|An ath thaba
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Cyffredinol|Ginearálta|Coitcheann
+24|Galluogi Reese's Sodium Options|Cumasaigh Reese's Sodium Options|Cuir Reese's Sodium Options an comas
+25|Yn disodli sgrin dewisiadau Sodium â Reese's Sodium Options. Pan fydd wedi'i analluogi, dangosir sgrin ddiofyn Sodium. Mae cymhwyso'r dewis hwn yn ailagor y sgrin.|Cuireann sé Reese's Sodium Options in ionad scáileán roghanna Sodium. Nuair atá sé díchumasaithe, taispeántar scáileán réamhshocraithe Sodium. Athosclaítear an scáileán nuair a chuirtear an rogha seo i bhfeidhm.|Cuiridh seo Reese's Sodium Options an àite sgrìn roghainnean Sodium. Ma bhios e à comas, chithear sgrìn bhunaiteach Sodium. Fosglaidh an sgrìn a-rithist nuair a chuirear an roghainn seo an sàs.
+26|Ymddangosiad|Cuma|Coltas
+27|Ymddygiad|Iompar|Giùlan
+28|Cefnogaeth|Tacaíocht|Taic
+29|Eiconau ym mhenawdau tabiau|Deilbhíní i gceannteidil cluaisíní|Ìomhaigheagan ann an cinn thabaichean
+30|Yn pennu a ddangosir eiconau addasiadau ym mhenawdau tabiau.|Rialaíonn sé an dtaispeántar deilbhíní modhnuithe i gceannteidil cluaisíní.|Smachdaichidh seo am faicear ìomhaigheagan nam modan ann an cinn thabaichean.
+31|Labeli fersiwn ym mhenawdau tabiau|Lipéid leagain i gceannteidil cluaisíní|Leubailean tionndaidh ann an cinn thabaichean
+32|Yn pennu a ddangosir labeli fersiynau addasiadau ym mhenawdau tabiau.|Rialaíonn sé an dtaispeántar lipéid leagain na modhnuithe i gceannteidil cluaisíní.|Smachdaichidh seo am faicear leubailean tionndaidh nam modan ann an cinn thabaichean.
+33|Modd crebachu penawdau tabiau|Mód laghdaithe cheannteidil na gcluaisíní|Modh pasgadh chinn thabaichean
+34|Yn pennu sut mae penawdau tabiau addasiadau yn ehangu ac yn crebachu yn y bar ochr.|Rialaíonn sé conas a leathnaítear agus a laghdaítear ceannteidil chluaisíní na modhnuithe sa bharra taoibh.|Smachdaichidh seo mar a leudaichear is a phaisgear cinn thabaichean nam modan sa bhàr-taoibh.
+35|Grŵp a ddewiswyd|Grúpa roghnaithe|Buidheann a thaghadh
+36|Pob un wedi ehangu|Gach ceann leathnaithe|Uile leudaichte
+37|Â llaw|De láimh|A làimh
+38|Penawdau tabiau|Ceannteidil cluaisíní|Cinn thabaichean
+39|Yn dangos rhesi penawdau addasiadau pan osodir y modd crebachu i Pob un wedi ehangu.|Taispeánann sé sraitheanna ceannteidil na modhnuithe nuair atá an mód laghdaithe socraithe ar Gach ceann leathnaithe.|Seallaidh seo sreathan chinn nam modan nuair a bhios am modh pasgaidh air Uile leudaichte.
+40|Crebachu grwpiau un dudalen|Laghdaigh grúpaí aon leathanaigh|Paisg buidhnean aon-duilleige
+41|Yn dangos pennawd tab yn unig ar gyfer addasiadau un dudalen, heb dab tudalen ychwanegol.|Ní thaispeánann sé ach ceannteideal cluaisín do mhodhnuithe aon leathanaigh, gan cluaisín leathanaigh breise.|Cha seall seo ach ceann an taba airson modan aig nach eil ach aon duilleag, gun taba duilleige a bharrachd.
+42|Grwpiau y gellir eu crebachu|Grúpaí inlaghdaithe|Buidhnean a ghabhas pasgadh
+43|Yn galluogi clicio ar benawdau grwpiau dewisiadau ar dudalen i grebachu neu ehangu'r dewisiadau oddi tanynt.|Ligeann sé duit cliceáil ar cheannteidil ghrúpaí roghanna ar leathanach chun na roghanna fúthu a laghdú nó a leathnú.|Leigidh seo leat briogadh air cinn bhuidhnean roghainnean air duilleag gus na roghainnean fodhpa a phasgadh no a leudachadh.
+44|Oedi cynghorion offer|Moill leide uirlise|Dàil nam gliocas-sgrìn
+45|Yn pennu pa mor hir y rhaid i'r pwyntydd aros dros ddewis cyn dangos ei gyngor offer.|Rialaíonn sé cá fhad a chaithfidh an pointeoir fanacht os cionn rogha sula dtaispeántar a leid uirlise.|Smachdaichidh seo dè cho fada 's a dh'fheumas an cursair fuireach os cionn roghainn mus nochd an gliocas-sgrìn aice.
+46|Dynodwyr dewisiadau mewn cynghorion offer|Aitheantóirí roghanna i leideanna uirlise|Aithnichearan roghainnean sna gliocasan-sgrìn
+47|Yn dangos dynodwyr dewisiadau ar frig eu cynghorion offer.|Taispeánann sé aitheantóirí roghanna ag barr a leideanna uirlise.|Seallaidh seo aithnichearan roghainnean aig mullach nan gliocasan-sgrìn aca.
+48|Themâu lliw|Téamaí dathanna|Ùrlaran datha
+49|Yn pennu a yw botymau tabiau, rheolyddion dewisiadau a ffiniau cynghorion offer yn defnyddio thema liw pob addasiad.|Rialaíonn sé an mbaineann cnaipí cluaisíní, rialtáin roghanna agus imill leideanna uirlise úsáid as téama dathanna gach modhnaithe.|Smachdaichidh seo an cleachd putanan thabaichean, uidheaman-smachd roghainnean is oirean ghliocasan-sgrìn ùrlar datha gach mod.
+50|Penawdau a labeli â thema|Ceannteidil agus lipéid théamaithe|Cinn is leubailean le dathan an ùrlair
+51|Yn cymhwyso thema liw pob addasiad i benawdau tabiau, eiconau addasiadau a labeli grwpiau dewisiadau.|Cuireann sé téama dathanna gach modhnaithe i bhfeidhm ar cheannteidil cluaisíní, deilbhíní modhnuithe agus lipéid ghrúpaí roghanna.|Cuiridh seo ùrlar datha gach mod an sàs air cinn thabaichean, ìomhaigheagan nam modan is leubailean bhuidhnean roghainnean.
+52|Ffiniau cynghorion offer â thema|Imill théamaithe leideanna uirlise|Oirean ghliocasan-sgrìn le dathan an ùrlair
+53|Yn cymhwyso thema liw pob addasiad i ffiniau cynghorion offer ei ddewisiadau.|Cuireann sé téama dathanna gach modhnaithe i bhfeidhm ar imill leideanna uirlise a roghanna.|Cuiridh seo ùrlar datha gach mod an sàs air oirean ghliocasan-sgrìn nan roghainnean aige.
+54|Llai o symudiad|Gluaiseacht laghdaithe|Nas lugha de ghluasad
+55|Yn analluogi sgrolio testun animeiddiedig penawdau tabiau a phylu'r cyrchwr.|Díchumasaíonn sé scrollú beoite théacs na gceannteideal agus céimniú an chúrsóra.|Cuiridh seo sgroladh beòthail teacsa chinn thabaichean is seargadh a' chursair à comas.
+56|Cylchu drwy werthoedd i'r gwrthwyneb|Athraigh luachanna san ord droim ar ais|Cuairtich luachan san òrdugh chaochlaideach
+57|Yn caniatáu clicio ar y dde ar reolyddion cylchol i fynd yn ôl drwy'r gwerthoedd.|Ceadaíonn sé deaschliceáil ar rialtáin timthriallacha chun dul siar trí na luachanna.|Leigidh seo leat briogadh deas air uidheaman-smachd cuairteach gus a dhol air ais tro na luachan.
+58|Addasu llithryddion â Shift a sgrolio|Coigeartaigh sleamhnáin le Shift agus scrollú|Gleus sleamhnachain le Shift is sgroladh
+59|Yn caniatáu sgrolio dros lithryddion wrth ddal Shift i addasu eu gwerthoedd.|Ceadaíonn sé scrollú os cionn sleamhnán agus Shift á choinneáil síos chun a luachanna a choigeartú.|Leigidh seo leat sgroladh os cionn sleamhnachain fhad 's a chumas tu Shift sìos gus na luachan aca a ghleusadh.
+60|Terfyn canlyniadau chwilio|Teorainn torthaí cuardaigh|Crìoch thoraidhean luirg
+61|Yn pennu uchafswm y dewisiadau cyfatebol a ddychwelir gan y chwiliad.|Rialaíonn sé an líon uasta roghanna comhoiriúnacha a thugann an cuardach ar ais.|Smachdaichidh seo an àireamh as motha de roghainnean a fhreagras ris an lorg.
+62|Cuddio dewisiadau nad ydynt yn cyfateb|Folaigh roghanna nach meaitseálann|Falaich roghainnean nach eil a' freagairt
+63|Yn cuddio dewisiadau nad ydynt yn cyfateb i'r chwiliad presennol.|Folaíonn sé roghanna nach meaitseálann an cuardach reatha.|Falaichidh seo roghainnean nach eil a' freagairt ris an lorg làithreach.
+64|Cuddio tabiau nad ydynt yn cyfateb|Folaigh cluaisíní nach meaitseálann|Falaich tabaichean nach eil a' freagairt
+65|Yn cuddio tabiau heb ddewisiadau sy'n cyfateb i'r chwiliad presennol.|Folaíonn sé cluaisíní nach bhfuil roghanna iontu a mheaitseálann an cuardach reatha.|Falaichidh seo tabaichean anns nach eil roghainnean a fhreagras ris an lorg làithreach.
+66|Gwelededd dewisiadau analluog|Infheictheacht roghanna díchumasaithe|Faicsinneachd roghainnean à comas
+67|Yn pennu a yw dewisiadau analluog yn aros yn weladwy neu'n cael eu cuddio o restrau dewisiadau.|Rialaíonn sé an bhfanann roghanna díchumasaithe infheicthe nó an bhfolaítear iad sna liostaí roghanna.|Smachdaichidh seo am bi roghainnean à comas rim faicinn fhathast no am bi iad falaichte sna liostaichean.
+68|Wedi'u dangos|Taispeánta|Ri fhaicinn
+69|Cudd|Folaithe|Falaichte
+70|Modd ffin ffocws|Mód imill fócais|Modh oir fòcais
+71|Yn pennu pryd y llunnir ffin ffocws y bysellfwrdd o amgylch rheolyddion sydd â ffocws.|Rialaíonn sé cathain a tharraingítear imill fócais an mhéarchláir timpeall rialtán atá i bhfócas.|Smachdaichidh seo cuin a thèid oir fòcais a' mheur-chlàir a tharraing timcheall air uidheaman-smachd air a bheil fòcas.
+72|Bysellfwrdd yn unig|Méarchlár amháin|Meur-chlàr a-mhàin
+73|Bob amser|I gcónaí|An-còmhnaidh
+74|Byth|Choíche|Chan ann idir
+75|Canllawiau rheolydd gêm|Treoracha don rialtán cluiche|Stiùireadh rianadair geama
+76|Yn dangos awgrymiadau botymau sy'n berthnasol i'r cyd-destun wrth ddefnyddio rheolydd gêm.|Taispeánann sé leideanna cnaipe comhthéacsúla agus rialtán cluiche in úsáid.|Seallaidh seo gliocasan putain a rèir a' cho-theacsa nuair a chleachdar rianadair geama.
+77|Botwm ailosod troshaenedig|Cnaipe athshocraithe forleagtha|Putan ath-shuidheachaidh os cionn
+78|Yn dangos y botwm ailosod i'r gwerth diofyn ar ddewisiadau y mae eu gwerth presennol yn wahanol i'r gwerth diofyn.|Taispeánann sé an cnaipe athshocraithe ar roghanna a bhfuil luach reatha acu atá difriúil leis an luach réamhshocraithe.|Seallaidh seo am putan ath-shuidheachaidh aig roghainnean aig a bheil luach làithreach eadar-dhealaichte on luach bhunaiteach.
+79|Botwm dadwneud troshaenedig|Cnaipe cealaithe forleagtha|Putan neo-dhèanaimh os cionn
+80|Yn dangos botwm dadwneud ar ddewisiadau a newidiwyd i adfer y gwerth a gymhwyswyd.|Taispeánann sé cnaipe cealaithe ar roghanna athraithe chun an luach a cuireadh i bhfeidhm a athbhunú.|Seallaidh seo putan neo-dhèanaimh aig roghainnean a chaidh atharrachadh gus an luach a chaidh a chur an sàs a thoirt air ais.
+81|Dangos botymau gweithredu bob amser|Taispeáin cnaipí gníomhaíochta i gcónaí|Seall putanan gnìomha an-còmhnaidh
+82|Yn cadw'r botymau ailosod a dadwneud yn weladwy pan fydd eu troshaen wedi'i galluogi, gan ddangos gweithredoedd nad ydynt ar gael fel rhai analluog.|Coinníonn sé na cnaipí athshocraithe agus cealaithe infheicthe nuair atá a bhforleagan cumasaithe, agus taispeánann sé gníomhartha nach bhfuil ar fáil mar ghníomhartha díchumasaithe.|Cumaidh seo na putanan ath-shuidheachaidh is neo-dhèanaimh rim faicinn nuair a bhios an còmhdach aca an comas, is seallaidh e gnìomhan nach eil rim faighinn mar ghnìomhan à comas.
+83|Cefnogwch y prosiect drwy Ko-fi|Tacaigh leis an tionscadal trí Ko-fi|Cuir taic ris a' phròiseact tro Ko-fi
+84|Yn agor tudalen Ko-fi FlashyReese yn eich porwr.|Osclaíonn sé leathanach Ko-fi FlashyReese i do bhrabhsálaí.|Fosglaidh seo duilleag Ko-fi aig FlashyReese sa bhrabhsair agad.
+85|Gweld fy mhrosiectau eraill|Féach ar mo thionscadail eile|Thoir sùil air na pròiseactan eile agam
+86|Yn agor https://flashyreese.me/projects yn eich porwr.|Osclaíonn sé https://flashyreese.me/projects i do bhrabhsálaí.|Fosglaidh seo https://flashyreese.me/projects sa bhrabhsair agad.
+87|%s ms|%s ms|%s ms
+88|Canlyniadau: %s|Torthaí: %s|Toraidhean: %s
+89|Yn disodli sgrin dewisiadau Sodium|Cuireann sé scáileán eile in ionad scáileán roghanna Sodium|Cuiridh seo sgrìn eile an àite sgrìn roghainnean Sodium
+90|Yn disodli sgrin dewisiadau Sodium er mwyn gwella profiad y defnyddiwr.|Cuireann sé scáileán eile in ionad scáileán roghanna Sodium chun eispéireas an úsáideora a fheabhsú.|Cuiridh seo sgrìn eile an àite sgrìn roghainnean Sodium gus piseach a thoirt air eòlas a' chleachdaiche.

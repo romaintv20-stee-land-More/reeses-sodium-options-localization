@@ -1,0 +1,91 @@
+0|Баптауларды іздеу…|Жөндөөлөрдү издөө…|Sozlamalarni qidirish…
+1|жиырылған|жыйылган|yig‘ilgan
+2|жайылған|жайылган|yoyilgan
+3|Бұл баптау қолжетімсіз|Бул жөндөө жеткиликсиз|Bu sozlama mavjud emas
+4|%s әдепкі мәнін қалпына келтіру|%s демейки маанисин калыбына келтирүү|%s ning standart qiymatini tiklash
+5|%s өзгерістерін болдырмау|%s өзгөртүүлөрүн жокко чыгаруу|%s dagi o‘zgarishlarni bekor qilish
+6|Тік айналдыру жолағы|Тик жылдыруу тилкеси|Vertikal aylantirish paneli
+7|Көлденең айналдыру жолағы|Туурасынан жылдыруу тилкеси|Gorizontal aylantirish paneli
+8|Айналдыру үшін жоғары не төмен көрсеткі пернесін басыңыз|Жылдыруу үчүн өйдө же ылдый жебени басыңыз|Aylantirish uchun yuqori yoki pastki strelkani bosing
+9|Айналдыру үшін солға не оңға көрсеткі пернесін басыңыз|Жылдыруу үчүн сол же оң жебени басыңыз|Aylantirish uchun chap yoki o‘ng strelkani bosing
+10|Ауыстыру|Которуу|Almashtirish
+11|Келесі мән|Кийинки маани|Keyingi qiymat
+12|Мәнді реттеу|Маанини жөндөө|Qiymatni sozlash
+13|Дайын|Даяр|Tayyor
+14|Жүгірткі мәнін өңдеу|Сыдыргычтын маанисин өзгөртүү|Slayder qiymatini tahrirlash
+15|Өңдеу|Өзгөртүү|Tahrirlash
+16|Жаю|Жаюу|Yoyish
+17|Жию|Жыйноо|Yig‘ish
+18|Қалпына келтіру|Калыбына келтирүү|Tiklash
+19|Болдырмау|Жокко чыгаруу|Bekor qilish
+20|Алдыңғы қойынды|Мурунку өтмөк|Oldingi varaq
+21|Келесі қойынды|Кийинки өтмөк|Keyingi varaq
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Жалпы|Жалпы|Umumiy
+24|Reese's Sodium Options қосу|Reese's Sodium Options иштетүү|Reese's Sodium Options ni yoqish
+25|Sodium баптаулар экранын Reese's Sodium Options экранымен алмастырады. Өшірілгенде Sodium әдепкі экраны көрсетіледі. Осы баптауды қолданғанда экран қайта ашылады.|Sodium жөндөө экранын Reese's Sodium Options экраны менен алмаштырат. Өчүрүлгөндө Sodium демейки экраны көрсөтүлөт. Бул жөндөө колдонулганда экран кайра ачылат.|Sodium sozlamalar ekranini Reese's Sodium Options ekrani bilan almashtiradi. O‘chirilganda Sodium standart ekrani ko‘rsatiladi. Bu sozlamani qo‘llash ekranni qayta ochadi.
+26|Сыртқы көрініс|Сырткы көрүнүш|Ko‘rinish
+27|Әрекет|Жүрүм-турум|Xatti-harakat
+28|Қолдау|Колдоо|Qo‘llab-quvvatlash
+29|Қойынды тақырыптарындағы белгішелер|Өтмөк аталыштарындагы сүрөтчөлөр|Varaq sarlavhalaridagi belgilar
+30|Қойынды тақырыптарында мод белгішелерінің көрсетілуін анықтайды.|Өтмөк аталыштарында мод сүрөтчөлөрү көрсөтүлөрүн аныктайт.|Varaq sarlavhalarida mod belgilari ko‘rsatilishini belgilaydi.
+31|Қойынды тақырыптарындағы нұсқалар|Өтмөк аталыштарындагы версиялар|Varaq sarlavhalaridagi versiya belgilari
+32|Қойынды тақырыптарында мод нұсқаларының көрсетілуін анықтайды.|Өтмөк аталыштарында мод версиялары көрсөтүлөрүн аныктайт.|Varaq sarlavhalarida mod versiyalari ko‘rsatilishini belgilaydi.
+33|Қойынды тақырыптарын жию режимі|Өтмөк аталыштарын жыйноо режими|Varaq sarlavhalarini yig‘ish rejimi
+34|Бүйірлік панельде мод қойындыларының тақырыптары қалай жайылатынын және жиырылатынын анықтайды.|Каптал тилкеде мод өтмөктөрүнүн аталыштары кантип жайылып, жыйыларын аныктайт.|Yon panelda mod varaqlarining sarlavhalari qanday yoyilishi va yig‘ilishini belgilaydi.
+35|Таңдалған топ|Тандалган топ|Tanlangan guruh
+36|Барлығы жайылған|Баары жайылган|Hammasi yoyilgan
+37|Қолмен|Кол менен|Qo‘lda
+38|Қойынды тақырыптары|Өтмөк аталыштары|Varaq sarlavhalari
+39|Жию режимі Барлығы жайылған күйіне қойылса, мод тақырыптарының жолдарын көрсетеді.|Жыйноо режими Баары жайылган болуп коюлганда мод аталыштарынын саптарын көрсөтөт.|Yig‘ish rejimi Hammasi yoyilgan holatiga o‘rnatilganda mod sarlavhalari qatorlarini ko‘rsatadi.
+40|Бір беттік топтарды жию|Бир беттүү топторду жыйноо|Bir sahifali guruhlarni yig‘ish
+41|Бір беті бар модтар үшін қосымша бет қойындысының орнына тек тақырыпты көрсетеді.|Бир бети бар моддор үчүн кошумча бет өтмөгүнүн ордуна аталышын гана көрсөтөт.|Bir sahifali modlarda qo‘shimcha sahifa varag‘i o‘rniga faqat sarlavhani ko‘rsatadi.
+42|Жиылатын топтар|Жыйылуучу топтор|Yig‘iladigan guruhlar
+43|Беттегі баптау топтарының тақырыптарын басып, астындағы баптауларды жиюға не жаюға мүмкіндік береді.|Беттеги жөндөө топторунун аталышын басып, астындагы жөндөөлөрдү жыйноого же жаюуга мүмкүндүк берет.|Sahifadagi sozlama guruhlari sarlavhasini bosib, ostidagi sozlamalarni yig‘ish yoki yoyish imkonini beradi.
+44|Қалқымалы кеңес кідірісі|Калкыма кеңештин кечигүүсү|Qalqib chiquvchi izoh kechikishi
+45|Қалқымалы кеңес көрсетілмес бұрын меңзер баптау үстінде қанша уақыт тұруы керегін анықтайды.|Калкыма кеңеш көрсөтүлгөнгө чейин көрсөткүч жөндөөнүн үстүндө канча убакыт турушу керектигин аныктайт.|Qalqib chiquvchi izoh ko‘rsatilishidan oldin ko‘rsatkich sozlama ustida qancha turishini belgilaydi.
+46|Қалқымалы кеңестердегі баптау идентификаторлары|Калкыма кеңештердеги жөндөө идентификаторлору|Qalqib chiquvchi izohlardagi sozlama identifikatorlari
+47|Баптау идентификаторларын қалқымалы кеңестердің жоғарғы жағында көрсетеді.|Жөндөө идентификаторлорун калкыма кеңештердин жогору жагында көрсөтөт.|Sozlama identifikatorlarini izohlarning yuqori qismida ko‘rsatadi.
+48|Түс тақырыптары|Түс темалары|Rang mavzulari
+49|Қойынды батырмалары, баптау басқару элементтері және кеңес жиектері әр модтың түс тақырыбын пайдаланатынын анықтайды.|Өтмөк баскычтары, жөндөө башкаргычтары жана кеңеш алкактары ар бир моддун түс темасын колдонорун аныктайт.|Varaq tugmalari, sozlama boshqaruvlari va izoh chegaralari har bir mod rang mavzusidan foydalanishini belgilaydi.
+50|Тақырып түсіндегі атаулар мен белгілер|Тема түсүндөгү аталыштар жана энбелгилер|Mavzuga mos sarlavha va yorliqlar
+51|Әр модтың түс тақырыбын қойынды тақырыптарына, белгішелерге және баптау топтарының белгілеріне қолданады.|Ар бир моддун түс темасын өтмөк аталыштарына, сүрөтчөлөрүнө жана жөндөө топторунун энбелгилерине колдонот.|Har bir mod rang mavzusini varaq sarlavhalari, mod belgilari va sozlama guruhlari yorliqlariga qo‘llaydi.
+52|Тақырып түсіндегі кеңес жиектері|Тема түсүндөгү кеңеш алкактары|Mavzuga mos izoh chegaralari
+53|Әр модтың түс тақырыбын оның баптауларының кеңес жиектеріне қолданады.|Ар бир моддун түс темасын анын жөндөөлөрүнүн калкыма кеңеш алкактарына колдонот.|Har bir mod rang mavzusini uning sozlamalari izohlarining chegaralariga qo‘llaydi.
+54|Қозғалысты азайту|Кыймылды азайтуу|Harakatni kamaytirish
+55|Қойынды тақырыптарындағы мәтіннің анимациялық айналуын және меңзердің біртіндеп жоғалуын өшіреді.|Өтмөк аталыштарындагы тексттин анимациялуу жылышын жана курсордун акырындап жоголушун өчүрөт.|Varaq sarlavhasi matnining animatsiyali aylanishini va kursorning asta yo‘qolishini o‘chiradi.
+56|Мәндерді кері ретпен ауыстыру|Маанилерди тескери тартипте которуу|Qiymatlarni teskari tartibda almashtirish
+57|Циклдік басқару элементтерін тінтуірдің оң жақ батырмасымен басып, алдыңғы мәнге қайтуға мүмкіндік береді.|Циклдүү башкаргычтарды чычкандын оң баскычы менен басып, мурунку мааниге кайтууга мүмкүндүк берет.|Davriy boshqaruvlarni o‘ng tugma bilan bosib, oldingi qiymatlarga qaytish imkonini beradi.
+58|Shift және айналдыру арқылы жүгірткіні реттеу|Shift жана жылдыруу менен сыдыргычты жөндөө|Shift va aylantirish orqali slayderni sozlash
+59|Shift пернесін басып тұрып, жүгірткі үстінде тінтуір дөңгелегін айналдыру арқылы мәнін реттеуге мүмкіндік береді.|Shift баскычын кармап туруп сыдыргычтын үстүндө чычкан дөңгөлөгүн айлантып, маанисин жөндөөгө мүмкүндүк берет.|Shift ni bosib turgan holda slayder ustida sichqoncha g‘ildiragini aylantirib qiymatini sozlash imkonini beradi.
+60|Іздеу нәтижелерінің шегі|Издөө жыйынтыктарынын чеги|Qidiruv natijalari chegarasi
+61|Іздеу қайтаратын сәйкес баптаулардың ең көп санын анықтайды.|Издөө кайтарган дал келген жөндөөлөрдүн эң көп санын аныктайт.|Qidiruv qaytaradigan mos sozlamalarning maksimal sonini belgilaydi.
+62|Сәйкес емес баптауларды жасыру|Дал келбеген жөндөөлөрдү жашыруу|Mos kelmaydigan sozlamalarni yashirish
+63|Ағымдағы іздеуге сәйкес келмейтін баптауларды жасырады.|Учурдагы издөөгө дал келбеген жөндөөлөрдү жашырат.|Joriy qidiruvga mos kelmaydigan sozlamalarni yashiradi.
+64|Сәйкес емес қойындыларды жасыру|Дал келбеген өтмөктөрдү жашыруу|Mos kelmaydigan varaqlarni yashirish
+65|Ағымдағы іздеуге сәйкес баптаулары жоқ қойындыларды жасырады.|Учурдагы издөөгө дал келген жөндөөлөрү жок өтмөктөрдү жашырат.|Joriy qidiruvga mos sozlamalari bo‘lmagan varaqlarni yashiradi.
+66|Өшірілген баптаулардың көрінуі|Өчүрүлгөн жөндөөлөрдүн көрүнүшү|O‘chirilgan sozlamalar ko‘rinishi
+67|Өшірілген баптаулардың тізімде көрінуін не жасырылуын анықтайды.|Өчүрүлгөн жөндөөлөр тизмеде көрүнүп турарын же жашырыларын аныктайт.|O‘chirilgan sozlamalar ro‘yxatda ko‘rinishi yoki yashirilishini belgilaydi.
+68|Көрсетілген|Көрсөтүлгөн|Ko‘rsatilgan
+69|Жасырылған|Жашырылган|Yashirilgan
+70|Фокус жиегінің режимі|Фокус алкагынын режими|Fokus chegarasi rejimi
+71|Фокустағы басқару элементтерінің айналасында пернетақта фокусының жиегі қашан сызылатынын анықтайды.|Фокустагы башкаргычтардын айланасына клавиатура фокусунун алкагы качан чийилерин аныктайт.|Fokusdagi boshqaruvlar atrofida klaviatura fokus chegarasi qachon chizilishini belgilaydi.
+72|Тек пернетақта|Клавиатура гана|Faqat klaviatura
+73|Әрқашан|Ар дайым|Har doim
+74|Ешқашан|Эч качан|Hech qachon
+75|Ойын контроллерінің нұсқаулары|Оюн башкаргычынын кеңештери|O‘yin kontrolleri ko‘rsatmalari
+76|Ойын контроллері қолданылғанда жағдайға сай батырма кеңестерін көрсетеді.|Оюн башкаргычы колдонулганда жагдайга ылайык баскыч кеңештерин көрсөтөт.|O‘yin kontrolleridan foydalanilganda vaziyatga mos tugma ko‘rsatmalarini ko‘rsatadi.
+77|Үстіңгі қалпына келтіру батырмасы|Үстүнө коюлган калыбына келтирүү баскычы|Ustki tiklash tugmasi
+78|Ағымдағы мәні әдепкі мәннен өзгеше баптауларға қалпына келтіру батырмасын көрсетеді.|Учурдагы мааниси демейки мааниден айырмаланган жөндөөлөрдө калыбына келтирүү баскычын көрсөтөт.|Joriy qiymati standart qiymatdan farq qiladigan sozlamalarda tiklash tugmasini ko‘rsatadi.
+79|Үстіңгі болдырмау батырмасы|Үстүнө коюлган жокко чыгаруу баскычы|Ustki bekor qilish tugmasi
+80|Өзгертілген баптауларға қолданылған мәнін қайтару үшін болдырмау батырмасын көрсетеді.|Өзгөртүлгөн жөндөөлөрдө колдонулган маанини кайтаруу үчүн жокко чыгаруу баскычын көрсөтөт.|O‘zgartirilgan sozlamalarda qo‘llangan qiymatni qaytarish uchun bekor qilish tugmasini ko‘rsatadi.
+81|Әрекет батырмаларын әрқашан көрсету|Аракет баскычтарын ар дайым көрсөтүү|Amal tugmalarini har doim ko‘rsatish
+82|Үстіңгі батырмалар қосылғанда қалпына келтіру және болдырмау батырмаларын көрінетін күйде ұстап, қолжетімсіз әрекеттерді өшірілген күйде көрсетеді.|Үстүңкү катмар иштетилгенде калыбына келтирүү жана жокко чыгаруу баскычтарын көрүнүктүү кармайт, жеткиликсиз аракеттерди өчүрүлгөн түрдө көрсөтөт.|Ustki qatlam yoqilganda tiklash va bekor qilish tugmalarini ko‘rinadigan saqlaydi, mavjud bo‘lmagan amallarni o‘chirilgan holda ko‘rsatadi.
+83|Жобаны Ko-fi арқылы қолдау|Долбоорду Ko-fi аркылуу колдоо|Loyihani Ko-fi orqali qo‘llab-quvvatlash
+84|Браузеріңізде FlashyReese Ko-fi бетін ашады.|Браузериңизде FlashyReese Ko-fi барагын ачат.|Brauzeringizda FlashyReese ning Ko-fi sahifasini ochadi.
+85|Басқа жобаларымды қарау|Башка долбоорлорумду көрүү|Boshqa loyihalarimni ko‘rish
+86|Браузеріңізде https://flashyreese.me/projects мекенжайын ашады.|Браузериңизде https://flashyreese.me/projects дарегин ачат.|Brauzeringizda https://flashyreese.me/projects manzilini ochadi.
+87|%s мс|%s мс|%s ms
+88|Нәтижелер: %s|Жыйынтыктар: %s|Natijalar: %s
+89|Sodium баптаулар экранын алмастырады|Sodium жөндөө экранын алмаштырат|Sodium sozlamalar ekranini almashtiradi
+90|Пайдаланушы тәжірибесін жақсарту үшін Sodium баптаулар экранын алмастырады.|Колдонуучу тажрыйбасын жакшыртуу үчүн Sodium жөндөө экранын алмаштырат.|Foydalanuvchi tajribasini yaxshilash uchun Sodium sozlamalar ekranini almashtiradi.
