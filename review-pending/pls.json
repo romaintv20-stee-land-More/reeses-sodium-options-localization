@@ -152,8 +152,8 @@
   {
     "key": "rso.options.enabled.tooltip",
     "english": "Replaces Sodium's options screen with Reese's Sodium Options. When disabled, Sodium's default screen is shown instead. Applying this option reopens the screen.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga pantaaya juadinchieꞌe Sodium kuníxin Reese's Sodium Options. Ja danga juadinchieꞌe jíꞌì, xraagu pantaaya ndásé Sodium. Áre sinchegunda ni juadinchieꞌe jíꞌì, danthjeꞌe inaá pantaaya.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.appearance",
@@ -170,8 +170,8 @@
   {
     "key": "rso.options.group.support",
     "english": "Support",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Juadakolta",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.name",
@@ -182,8 +182,8 @@
   {
     "key": "rso.options.tab_header_icons.tooltip",
     "english": "Controls whether mod icons are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda ja iikono mod rùxraagu ngaìn enkabesaado pestaaña o naꞌí.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.name",
@@ -194,8 +194,8 @@
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
     "english": "Controls whether mod version labels are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda ja etiikeeta bersioon mod rùxraagu ngaìn enkabesaado pestaaña o naꞌí.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.name",
@@ -206,14 +206,14 @@
   {
     "key": "rso.options.tab_header_collapse_mode.tooltip",
     "english": "Controls how mod tab headers expand and collapse in the sidebar.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchedueꞌe kexreen danthjeꞌe kù tsejee enkabesaado pestaaña mod ngaìn paneel ngandeꞌe pantaaya.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Gruupo binchieꞌe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
@@ -224,8 +224,8 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
     "english": "Manual",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kuníxin na",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.name",
@@ -236,32 +236,32 @@
   {
     "key": "rso.options.tab_headers.tooltip",
     "english": "Shows mod tab header rows when Tab Header Collapse Mode is set to All Expanded.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu fiila enkabesaado mod áre moodo tsejee enkabesaado xraagu ínchin Kaín jíxrangee.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.name",
     "english": "Collapse Single-Page Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsejee gruupo kuníxin naá paajina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.tooltip",
     "english": "Shows single-page mods as only their tab header instead of also showing a page tab.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ja mod chúnda naá paajina, jeꞌu tjaagu enkabesaado pestaaña, naꞌí inaá pestaaña íxin paajina.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.name",
     "english": "Collapsible Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Gruupo kè nchaú tsejee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.tooltip",
     "english": "Makes option group headers within a page clickable to collapse or expand the options beneath them.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda kè sincheꞌe ni klik ngaìn enkabesaado gruupo juadinchieꞌe ngaìn paajina íxin tsejee o danthjeꞌe juadinchieꞌe kè jíi nùnthè.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.name",
@@ -272,20 +272,20 @@
   {
     "key": "rso.options.tooltip_delay.tooltip",
     "english": "Controls how long an option must be hovered before its tooltip is shown.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchedueꞌe jaꞌin tieempo rúchúnda kè kursoo jíi ngataꞌá juadinchieꞌe, bathu de kè juakolta rùxraagu.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.name",
     "english": "Tooltip Option Identifiers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Identifikaado juadinchieꞌe ngaìn juakolta",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu identifikaado juadinchieꞌe nuí ngaìn juakolta.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
@@ -296,8 +296,8 @@
   {
     "key": "rso.options.color_themes.tooltip",
     "english": "Controls whether tab buttons, option controls, and tooltip borders use each mod's color theme.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda ja boton pestaaña, juanchendueꞌe juadinchieꞌe kù chjenthéè juakolta sinchegunda teema naꞌu íxin kaín mod o naꞌí.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.name",
@@ -308,8 +308,8 @@
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
     "english": "Applies each mod's color theme to tab headers, mod icons, and option group labels.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchegunda teema naꞌu íxin kaín mod ngaìn enkabesaado pestaaña, iikono mod kù etiikeeta gruupo juadinchieꞌe.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.name",
@@ -320,8 +320,8 @@
   {
     "key": "rso.options.themed_tooltip_borders.tooltip",
     "english": "Applies each mod's color theme to option tooltip borders.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchegunda teema naꞌu íxin kaín mod ngaìn chjenthéè juakolta íxin juadinchieꞌe mée.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.name",
@@ -332,20 +332,20 @@
   {
     "key": "rso.options.reduced_motion.tooltip",
     "english": "Disables animated tab header text scrolling and cursor fading.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ncheganga juadathu teeksto animaado enkabesaado pestaaña kù juaditjaan kursoo xuchjiꞌan.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.name",
     "english": "Reverse Cycling Controls",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Dasengixin juadithe kè bathu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.tooltip",
     "english": "Allows right-clicking cycling controls to move backward through values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda kè ni sincheꞌe klik jíanxín ngaìn boton siikolo íxin thexiꞌín juadithe kè bathu.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
@@ -362,14 +362,14 @@
   {
     "key": "rso.options.search_result_limit.name",
     "english": "Search Result Limit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Liimite resultado juathjee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.tooltip",
     "english": "Controls the maximum number of matching options returned by search.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchedueꞌe kekaa juadinchieꞌe kè tuyaꞌi nchaú rùxraagu ngaìn resultado juathjee.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.name",
@@ -404,8 +404,8 @@
   {
     "key": "rso.options.disabled_option_visibility.tooltip",
     "english": "Controls whether disabled options stay visible or are hidden from option lists.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tanchrjanda ja juadinchieꞌe kè danga xraagu o dema ngaìn liista juadinchieꞌe.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
@@ -428,8 +428,8 @@
   {
     "key": "rso.options.focus_border_mode.tooltip",
     "english": "Controls when keyboard focus borders are drawn around focused controls.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchedueꞌe áre rùxraagu chjenthéè enfooke teekala ngaandeꞌe juanchendueꞌe kè binchieꞌe.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
@@ -440,8 +440,8 @@
   {
     "key": "rso.options.focus_border_mode.value.always",
     "english": "Always",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kaín tieempo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.never",
@@ -458,8 +458,8 @@
   {
     "key": "rso.options.controller_guides.tooltip",
     "english": "Shows contextual button hints when using a controller.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu juakolta boton kè tuyaꞌi áre sinchegunda ni kontoroole juatsuntaun.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.name",
@@ -470,8 +470,8 @@
   {
     "key": "rso.options.reset_button_overlay.tooltip",
     "english": "Shows the reset-to-default button on options whose current value differs from the default.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu boton thexiꞌín juadithe ndásé ngaìn juadinchieꞌe kè chúnda juadithe jee de ndásé.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.name",
@@ -482,26 +482,26 @@
   {
     "key": "rso.options.undo_button_overlay.tooltip",
     "english": "Shows an undo button on changed options to restore their applied value.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu boton thexiꞌín juakjamanga ngaìn juadinchieꞌe kè bakjamanga íxin thexiꞌín juadithe kè binchegunda ni.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.name",
     "english": "Always Show Action Buttons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu boton aksioon kaín tieempo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.tooltip",
     "english": "Keeps reset and undo buttons visible when their overlay is enabled, drawing unavailable actions as disabled.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsuenau boton thexiꞌín juadithe kù thexiꞌín juakjamanga kè rùxraagu áre dakaun superposioon. Tjaagu aksioon kè chruꞌa sinchegunda ínchin NAꞋÍ.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.name",
     "english": "Support the project via Ko-fi",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekolta proyecto kuníxin Ko-fi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.tooltip",
@@ -530,8 +530,8 @@
   {
     "key": "rso.options.value.results",
     "english": "%s results",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s resultado",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",

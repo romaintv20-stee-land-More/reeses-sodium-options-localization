@@ -55,3 +55,7 @@ References for lexical research:
 - https://repository.si.edu/items/a70be555-6352-4213-8f43-d0587d012c91
 - https://airushimmadaga.wordpress.com/dictionary-english-gothic/
 The Gothic dictionary marks reconstructed forms, including the modern word for screen. These lexical sources are not sentence-level validation. The Tzotzil dictionary records a specific variety; the Minecraft locale's dialect and terminology must be reviewed separately. No third-party dictionary files are copied into runtime assets.
+
+## Review pass 48
+All six review queues now contain candidates for all 91 keys. The final Ngigua candidates are extremely provisional, use Spanish technical borrowings and may contain semantic or grammatical errors. They are NOT approved for runtime distribution. The complete candidate set is not proof of linguistic accuracy. No English filler was used for the missing entries.
+References consulted: https://www.popoloca-tlacoyalco.com/es/diccionario and https://www.popoloca-tlacoyalco.com/sites/www.popoloca-tlacoyalco.com/files/uploads/Dicionario%20Popoloca.pdf (partial draft dictionary; lexical reference only). Minecraft 26.4 vanilla Ngigua terminology was inspected locally. A native speaker of the matching variety should revise the full set, not just the final 33 entries.
