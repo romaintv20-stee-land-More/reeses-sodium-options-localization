@@ -21,6 +21,7 @@ historical=json.loads((P/'historical-translations.json').read_text(encoding='utf
 for key,item in historical.items():
  assert en[key]==item['english']
  for loc,v in item['translations'].items():full.setdefault(loc,{})[key]=v
+variants=json.loads((P/'historical-variants.json').read_text(encoding='utf-8'))
 def fmt(s):return sorted(re.findall(r'%(?:\d+\$)?[sdf]|%%',s))
 def fetch(url,sha=None):
  b=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'RTV20/compatibility-audit'}),timeout=45).read()
@@ -107,6 +108,10 @@ def build(r):
  for loc in sorted(set(g['locales'])-{'en_us'}-excluded):
   base=old.get(loc,{})
   valid={k:full.get(loc,{}).get(k) for k in sorted(match-set(base))}
+  for k,v in src.items():
+   if k not in base and k in variants and variants[k]['english']==v:
+    candidate=variants[k]['translations'].get(loc)
+    if candidate is not None:valid[k]=candidate
   valid={k:v for k,v in valid.items() if isinstance(v,str) and v.strip() and fmt(v)==fmt(src[k])}
   assert not set(valid)&set(base)
   missing=set(src)-set(base)-set(valid);unfilled+=len(missing);missing_by_key.update(missing)
@@ -129,7 +134,7 @@ def build(r):
   upstream=json.loads(data['metadata']['fabric.mod.json'])
   # Quilt officially lists this upstream artifact; its Fabric compatibility remains to be runtime tested.
   assert upstream['id']=='reeses-sodium-options' and upstream.get('license')=='MIT'
-  mod={'schemaVersion':1,'id':'reeses-sodium-options-localization','version':version,'name':name,'description':'AI-assisted translation preview; incomplete keys use upstream English fallback.','environment':'client','license':'MIT','authors':['Romain Collonge'],'contact':{'sources':repo},'depends':{'minecraft':'='+mc,'java':'>='+str(g['java']),upstream['id']:'='+upstream['version']}}
+  mod={'schemaVersion':1,'id':'reeses-sodium-options-localization','version':version,'name':name,'description':'AI-assisted translation preview; incomplete keys use upstream English fallback.','environment':'client','license':'MIT','authors':['Romain Collonge'],'contact':{'sources':repo},'depends':{'minecraft':upstream['depends']['minecraft'] if mc=='26.4-rc-2' else '='+mc,'java':'>='+str(g['java']),upstream['id']:'='+upstream['version']}}
   entries['fabric.mod.json']=json.dumps(mod,indent=2).encode()
   info['upstream_mod_version']=upstream['version']
   info['quilt_uses_fabric_metadata']=l=='quilt'
@@ -171,7 +176,7 @@ side="CLIENT"
   assert z.testzip() is None and set(z.namelist())==set(entries)
   assert all(z.read(k)==v for k,v in entries.items())
  return {**info,'status':'archive_validated_runtime_not_tested','output':f.name,'sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'size':f.stat().st_size}
-for r in matrix['stable']:
+for r in matrix['stable']+matrix['snapshots']:
  if r['mc'] not in games:continue
  try:
   r.update(build(r));r.pop('error',None)

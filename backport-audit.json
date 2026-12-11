@@ -515,5 +515,23 @@
   {
     "id": "2ZjwMMUs",
     "error": "'en_us'"
+  },
+  {
+    "id": "eo1dIPVD",
+    "keys": 91,
+    "exact_matches": 91,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-fabric-2.2.7-beta.1+mc26.4-rc-2.jar",
+    "game_versions": [
+      "26.4-rc-2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "sha512": "6aa64a6c0f446175e6b2f566bfa3958f8ed4e4417b4999dc1c6434baedb4e2e892ce8df78791960dd8b235e245a85ac32514dabfb20889e43b794cd309f46842"
+  },
+  {
+    "id": "Iusxhlyd",
+    "error": "'en_us'"
   }
 ]

@@ -27,7 +27,7 @@ def run(vid):
    (cache/(vid+'.json')).write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
    return {k:data[k] for k in ('id','keys','exact_matches','unmatched','filename','game_versions','loaders','sha512')}
  except Exception as e:return {'id':vid,'error':str(e)}
-ids=list(dict.fromkeys(r['id'] for r in matrix['stable']))
+ids=list(dict.fromkeys(r['id'] for r in matrix['stable']+matrix['snapshots']))
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
  results=list(pool.map(run,ids))
 (P/'backport-audit.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
