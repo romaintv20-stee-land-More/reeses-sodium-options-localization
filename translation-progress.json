@@ -3,18 +3,17 @@
   "rso_version": "2.2.9",
   "target_locale_codes": 145,
   "english_baseline": 1,
-  "complete_non_en_us_codes": 137,
-  "completed_including_english": 138,
+  "complete_non_en_us_codes": 138,
+  "completed_including_english": 139,
   "remaining": [
     "got_de",
     "nah",
-    "ovd",
     "pls",
     "qya_aa",
     "tzo_mx",
     "vp_vl"
   ],
-  "missing_entries_supplied": 12155,
+  "missing_entries_supplied": 12246,
   "validation": "exact key sets, nonempty strings, placeholders, preserved URLs, UTF-8, no upstream override; no in-game or native-speaker review yet",
   "locales": {
     "af_za": {
@@ -701,6 +700,13 @@
       "addon_keys": 91,
       "merged_keys": 91,
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "ovd": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full experimental Övdalian draft; Minecraft terminology and Elfdalian dictionary references consulted; Swedish-influenced technical terms require native review",
       "native_review": false
     },
     "pl_pl": {
