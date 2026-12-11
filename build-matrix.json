@@ -2,7 +2,7 @@
   "stable_combinations": 68,
   "snapshot_combinations": 8,
   "archive_validated": 65,
-  "runtime_validated": 2,
+  "runtime_validated": 8,
   "pending_stable": 0,
   "stable": [
     {
@@ -72,7 +72,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-fabric.jar",
       "sha256": "4531f569edecff549613c4c1ef46af0283637c21ccd509b01e86e7b378154e11",
-      "size": 336706
+      "size": 336706,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "4531f569edecff549613c4c1ef46af0283637c21ccd509b01e86e7b378154e11"
+      }
     },
     {
       "mc": "26.3",
@@ -102,7 +110,15 @@
       "fml_compile_version": "12.0.17",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-neoforge.jar",
       "sha256": "6dc3a5a840e9b308b5416d9ac72d5fc100b0c3fc68db64e2bd858b817270df39",
-      "size": 337313
+      "size": 337313,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "6dc3a5a840e9b308b5416d9ac72d5fc100b0c3fc68db64e2bd858b817270df39"
+      }
     },
     {
       "mc": "26.2",
@@ -131,7 +147,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-fabric.jar",
       "sha256": "770e6cfef716f52c63a0ede26e13b67fa2cd367fb77af9e2a33e8da829f64e3c",
-      "size": 336705
+      "size": 336705,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "770e6cfef716f52c63a0ede26e13b67fa2cd367fb77af9e2a33e8da829f64e3c"
+      }
     },
     {
       "mc": "26.2",
@@ -161,7 +185,15 @@
       "fml_compile_version": "11.0.16",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-neoforge.jar",
       "sha256": "f306d14e9072c069e9034689877da30f5967ed705be18c9d6a465fb995697557",
-      "size": 337312
+      "size": 337312,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "f306d14e9072c069e9034689877da30f5967ed705be18c9d6a465fb995697557"
+      }
     },
     {
       "mc": "26.1.2",
@@ -190,7 +222,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-fabric.jar",
       "sha256": "6bcfcaae3ee1ce5ca18890582e28e6d352bf47fa46d2fcbee25ed72968f7bdcf",
-      "size": 336707
+      "size": 336707,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "6bcfcaae3ee1ce5ca18890582e28e6d352bf47fa46d2fcbee25ed72968f7bdcf"
+      }
     },
     {
       "mc": "26.1.2",
@@ -220,7 +260,15 @@
       "fml_compile_version": "11.0.15",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-neoforge.jar",
       "sha256": "fff4f4b3d515cc7fbc3705a7bf8ebe078e28f6409ba4c7de112cd4180a9eb856",
-      "size": 337315
+      "size": 337315,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-modern.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "fff4f4b3d515cc7fbc3705a7bf8ebe078e28f6409ba4c7de112cd4180a9eb856"
+      }
     },
     {
       "mc": "1.21.11",
@@ -1981,7 +2029,7 @@
       "reason": "All 12 listed alternative releases were checked; no language resources or matching RSO search-key/literal indicators found. No empty add-on generated."
     }
   ],
-  "note": "All 76 inventoried combinations assessed. 66 local preview JARs archive-validated; ten combinations have no upstream language resources. Both 26.4 loaders passed live language-loader sweep and GUI rendering. Remaining 64 archives await runtime testing. Six experimental linguistic review dictionaries excluded; no public distribution.",
+  "note": "All 76 inventoried combinations assessed. 66 local preview JARs archive-validated; ten combinations have no upstream language resources. 8 archives passed live language-loader sweep and GUI rendering; 58 await runtime validation. Six experimental linguistic review dictionaries excluded; no public distribution.",
   "without_language_resources": 3,
   "archive_complete_except_review_codes": 65,
   "archive_partial_historical_keys": 0,
