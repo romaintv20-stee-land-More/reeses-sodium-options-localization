@@ -8,8 +8,8 @@ The goal is to complete the languages offered by Minecraft, while preserving all
 
 - Minecraft 26.4; upstream Reese's Sodium Options 2.2.9, Fabric and NeoForge (exact upstream file hashes in `targets.json`).
 - 145 Minecraft locale codes inventoried, including en_us.
-- The first batch completes the key sets of 31 locale codes; en_us is supplied by upstream.
-- 2,521 entries fill gaps in upstream language files. See `translation-progress.json` for the detailed locale-level progress.
+- The current batches complete the key sets of 43 locale codes; en_us is supplied by upstream.
+- 3,607 entries fill gaps in upstream language files. See `translation-progress.json` for the detailed locale-level progress.
 - Earlier Minecraft versions and loaders will be audited and backported separately.
 - No downloadable mod release yet.
 

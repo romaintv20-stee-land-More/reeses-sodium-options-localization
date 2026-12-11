@@ -1,0 +1,91 @@
+0|Sök efter alternativ…|Søg efter indstillinger…|Søk etter innstillinger…
+1|minimerad|foldet sammen|slått sammen
+2|utfälld|foldet ud|utvidet
+3|Det här alternativet är inte tillgängligt|Denne indstilling er ikke tilgængelig|Denne innstillingen er ikke tilgjengelig
+4|Återställ %s till standardvärdet|Nulstil %s til standardværdien|Tilbakestill %s til standardverdien
+5|Ångra ändringar av %s|Fortryd ændringer af %s|Angre endringer av %s
+6|Lodrät rullningslist|Lodret rullepanel|Loddrett rullefelt
+7|Vågrät rullningslist|Vandret rullepanel|Vannrett rullefelt
+8|Tryck på uppåt- eller nedåtpilen för att rulla|Tryk på pil op eller pil ned for at rulle|Trykk pil opp eller pil ned for å rulle
+9|Tryck på vänster- eller högerpilen för att rulla|Tryk på venstre eller højre pil for at rulle|Trykk pil venstre eller pil høyre for å rulle
+10|Växla|Skift|Veksle
+11|Nästa värde|Næste værdi|Neste verdi
+12|Justera värde|Juster værdi|Juster verdi
+13|Klar|Færdig|Ferdig
+14|Redigera skjutreglagets värde|Rediger skyderens værdi|Rediger glidebryterens verdi
+15|Redigera|Rediger|Rediger
+16|Fäll ut|Fold ud|Utvid
+17|Fäll ihop|Fold sammen|Slå sammen
+18|Återställ|Nulstil|Tilbakestill
+19|Ångra|Fortryd|Angre
+20|Föregående flik|Forrige fane|Forrige fane
+21|Nästa flik|Næste fane|Neste fane
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Allmänt|Generelt|Generelt
+24|Aktivera Reese's Sodium Options|Aktivér Reese's Sodium Options|Aktiver Reese's Sodium Options
+25|Ersätter Sodiums inställningsskärm med Reese's Sodium Options. När alternativet är avstängt visas Sodiums standardskärm. När ändringen tillämpas öppnas skärmen på nytt.|Erstatter Sodiums indstillingsskærm med Reese's Sodium Options. Når indstillingen er deaktiveret, vises Sodiums standardskærm. Skærmen åbnes igen, når ændringen anvendes.|Erstatter innstillingsskjermen til Sodium med Reese's Sodium Options. Når innstillingen er deaktivert, vises standardskjermen til Sodium. Skjermen åpnes på nytt når endringen tas i bruk.
+26|Utseende|Udseende|Utseende
+27|Beteende|Adfærd|Atferd
+28|Stöd|Støtte|Støtte
+29|Ikoner i flikrubriker|Ikoner i faneoverskrifter|Ikoner i faneoverskrifter
+30|Styr om moddikoner visas i flikrubrikerna.|Styrer, om modikoner vises i faneoverskrifterne.|Bestemmer om modifikasjonsikoner vises i faneoverskriftene.
+31|Versionsetiketter i flikrubriker|Versionsetiketter i faneoverskrifter|Versjonsetiketter i faneoverskrifter
+32|Styr om moddarnas versioner visas i flikrubrikerna.|Styrer, om mods' versioner vises i faneoverskrifterne.|Bestemmer om modifikasjonenes versjoner vises i faneoverskriftene.
+33|Hopfällningsläge för flikrubriker|Sammenfoldning af faneoverskrifter|Sammenfoldingsmodus for faneoverskrifter
+34|Styr hur moddarnas flikrubriker fälls ut och ihop i sidofältet.|Styrer, hvordan mods' faneoverskrifter foldes ud og sammen i sidepanelet.|Bestemmer hvordan modifikasjonenes faneoverskrifter utvides og slås sammen i sidepanelet.
+35|Vald grupp|Valgt gruppe|Valgt gruppe
+36|Alla utfällda|Alle foldet ud|Alle utvidet
+37|Manuellt|Manuelt|Manuelt
+38|Flikrubriker|Faneoverskrifter|Faneoverskrifter
+39|Visar moddarnas rubrikrader när hopfällningsläget är inställt på Alla utfällda.|Viser mods' overskriftsrækker, når sammenfoldningen er indstillet til Alle foldet ud.|Viser modifikasjonenes overskriftsrader når sammenfoldingsmodus er satt til Alle utvidet.
+40|Fäll ihop grupper med en enda sida|Fold grupper med én side sammen|Slå sammen grupper med én side
+41|Visar endast flikrubriken för moddar med en enda sida i stället för att även visa en sidflik.|Viser kun faneoverskriften for mods med én side i stedet for også at vise en sidefane.|Viser bare faneoverskriften for modifikasjoner med én side i stedet for å vise en egen sidefane i tillegg.
+42|Hopfällbara grupper|Grupper, der kan foldes sammen|Sammenleggbare grupper
+43|Gör grupprubrikerna på en sida klickbara så att alternativen under dem kan fällas ihop eller ut.|Gør indstillingsgruppernes overskrifter på en side klikbare, så indstillingerne under dem kan foldes sammen eller ud.|Gjør gruppeoverskriftene på en side klikkbare, slik at innstillingene under dem kan slås sammen eller utvides.
+44|Fördröjning för verktygstips|Forsinkelse for værktøjstip|Forsinkelse for verktøytips
+45|Styr hur länge pekaren måste hållas över ett alternativ innan dess verktygstips visas.|Styrer, hvor længe markøren skal holdes over en indstilling, før dens værktøjstip vises.|Bestemmer hvor lenge pekeren må holdes over en innstilling før verktøytipset vises.
+46|Alternativ-ID:n i verktygstips|Indstillings-ID'er i værktøjstip|Innstillings-ID-er i verktøytips
+47|Visar alternativens identifierare överst i deras verktygstips.|Viser indstillingernes identifikatorer øverst i deres værktøjstip.|Viser innstillingenes identifikatorer øverst i verktøytipsene.
+48|Färgteman|Farvetemaer|Fargetemaer
+49|Styr om flikknappar, alternativkontroller och ramar för verktygstips använder respektive modds färgtema.|Styrer, om faneknapper, indstillingskontroller og værktøjstippenes rammer bruger hver mods farvetema.|Bestemmer om faneknapper, innstillingskontroller og verktøytipsrammer bruker fargetemaet til hver modifikasjon.
+50|Temaanpassade rubriker och etiketter|Temaoverskrifter og -etiketter|Tematilpassede overskrifter og etiketter
+51|Tillämpar varje modds färgtema på flikrubriker, moddikoner och alternativgruppernas etiketter.|Anvender hver mods farvetema på faneoverskrifter, modikoner og indstillingsgruppernes etiketter.|Bruker hver modifikasjons fargetema på faneoverskrifter, ikoner og etiketter for innstillingsgrupper.
+52|Temaanpassade ramar för verktygstips|Temarammer for værktøjstip|Tematilpassede verktøytipsrammer
+53|Tillämpar varje modds färgtema på ramarna kring dess alternativs verktygstips.|Anvender hver mods farvetema på rammerne omkring dens indstillingers værktøjstip.|Bruker hver modifikasjons fargetema på rammene rundt verktøytipsene for dens innstillinger.
+54|Minskad rörelse|Reduceret bevægelse|Redusert bevegelse
+55|Inaktiverar animerad textrullning i flikrubriker och markörens toning.|Deaktiverer animeret tekstrulning i faneoverskrifter og markørens ind- og udtoning.|Deaktiverer animert tekstrulling i faneoverskrifter og markørens inn- og uttoning.
+56|Växla värden i omvänd ordning|Skift værdier i omvendt rækkefølge|Veksle verdier i omvendt rekkefølge
+57|Gör det möjligt att högerklicka på cykliska kontroller för att gå bakåt bland värdena.|Gør det muligt at højreklikke på cykliske kontroller for at gå tilbage gennem værdierne.|Gjør det mulig å høyreklikke på sykliske kontroller for å gå bakover gjennom verdiene.
+58|Justera skjutreglage med Skift och rullning|Juster skydere med Skift og rulning|Juster glidebrytere med Shift og rulling
+59|Gör det möjligt att rulla över skjutreglage medan Skift hålls ned för att justera deras värden.|Gør det muligt at rulle over skydere, mens Skift holdes nede, for at justere deres værdier.|Gjør det mulig å rulle over glidebrytere mens Shift holdes inne for å justere verdiene.
+60|Gräns för sökresultat|Grænse for søgeresultater|Grense for søkeresultater
+61|Styr det högsta antalet matchande alternativ som sökningen returnerar.|Styrer det maksimale antal matchende indstillinger, som søgningen returnerer.|Bestemmer det maksimale antallet samsvarende innstillinger søket returnerer.
+62|Dölj alternativ som inte matchar|Skjul indstillinger, der ikke matcher|Skjul innstillinger som ikke samsvarer
+63|Döljer alternativ som inte matchar den aktuella sökfrågan.|Skjuler indstillinger, der ikke matcher den aktuelle søgning.|Skjuler innstillinger som ikke samsvarer med det aktive søket.
+64|Dölj flikar som inte matchar|Skjul faner, der ikke matcher|Skjul faner som ikke samsvarer
+65|Döljer flikar som inte innehåller några alternativ som matchar den aktuella sökfrågan.|Skjuler faner, der ikke indeholder indstillinger, som matcher den aktuelle søgning.|Skjuler faner som ikke inneholder innstillinger som samsvarer med det aktive søket.
+66|Synlighet för inaktiverade alternativ|Synlighed af deaktiverede indstillinger|Synlighet for deaktiverte innstillinger
+67|Styr om inaktiverade alternativ förblir synliga eller döljs i alternativlistorna.|Styrer, om deaktiverede indstillinger forbliver synlige eller skjules i indstillingslisterne.|Bestemmer om deaktiverte innstillinger forblir synlige eller skjules i innstillingslistene.
+68|Visas|Vist|Vises
+69|Döljs|Skjult|Skjult
+70|Läge för fokusram|Tilstand for fokusramme|Fokusrammemodus
+71|Styr när tangentbordets fokusram ritas runt kontroller som har fokus.|Styrer, hvornår tastaturets fokusramme tegnes omkring kontroller med fokus.|Bestemmer når tastaturets fokusramme tegnes rundt kontroller som har fokus.
+72|Endast tangentbord|Kun tastatur|Bare tastatur
+73|Alltid|Altid|Alltid
+74|Aldrig|Aldrig|Aldri
+75|Handkontrollstips|Controllervejledning|Kontrollerveiledning
+76|Visar situationsanpassade knappanvisningar när en handkontroll används.|Viser kontekstafhængige knaphenvisninger, når der bruges en controller.|Viser kontekstavhengige knappetips når en kontroller brukes.
+77|Överlagrad återställningsknapp|Overlejret nulstillingsknap|Overliggende tilbakestillingsknapp
+78|Visar knappen för återställning till standardvärdet vid alternativ vars aktuella värde skiljer sig från standardvärdet.|Viser knappen til nulstilling af standardværdien ved indstillinger, hvis aktuelle værdi afviger fra standarden.|Viser knappen for å tilbakestille standardverdien ved innstillinger der gjeldende verdi avviker fra standardverdien.
+79|Överlagrad ångraknapp|Overlejret fortrydknap|Overliggende angreknapp
+80|Visar en ångraknapp vid ändrade alternativ så att det tillämpade värdet kan återställas.|Viser en fortrydknap ved ændrede indstillinger, så deres anvendte værdi kan gendannes.|Viser en angreknapp ved endrede innstillinger for å gjenopprette verdien som er tatt i bruk.
+81|Visa alltid åtgärdsknappar|Vis altid handlingsknapper|Vis alltid handlingsknapper
+82|Håller återställnings- och ångraknapparna synliga när överlagringen är aktiverad och visar otillgängliga åtgärder som inaktiverade.|Holder nulstillings- og fortrydknapper synlige, når overlejringen er aktiveret, og viser utilgængelige handlinger som deaktiverede.|Holder tilbakestillings- og angreknappene synlige når overlegget er aktivert, og viser utilgjengelige handlinger som deaktivert.
+83|Stöd projektet via Ko-fi|Støt projektet via Ko-fi|Støtt prosjektet via Ko-fi
+84|Öppnar FlashyReeses Ko-fi-sida i webbläsaren.|Åbner FlashyReeses Ko-fi-side i din browser.|Åpner FlashyReeses Ko-fi-side i nettleseren.
+85|Kolla in mina andra projekt|Se mine andre projekter|Se mine andre prosjekter
+86|Öppnar https://flashyreese.me/projects i webbläsaren.|Åbner https://flashyreese.me/projects i din browser.|Åpner https://flashyreese.me/projects i nettleseren.
+87|%s ms|%s ms|%s ms
+88|%s resultat|%s resultater|%s resultater
+89|Ersätter Sodiums inställningsskärm|Erstatter Sodiums indstillingsskærm|Erstatter innstillingsskjermen til Sodium
+90|Ersätter Sodiums inställningsskärm för att förbättra användarupplevelsen.|Erstatter Sodiums indstillingsskærm for at forbedre brugeroplevelsen.|Erstatter innstillingsskjermen til Sodium for å forbedre brukeropplevelsen.

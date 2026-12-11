@@ -1,0 +1,91 @@
+0|Cari opsi…|Cari pilihan…|Tìm tùy chọn…
+1|diciutkan|dilipat|đã thu gọn
+2|diperluas|dikembangkan|đã mở rộng
+3|Opsi ini tidak tersedia|Pilihan ini tidak tersedia|Tùy chọn này không khả dụng
+4|Kembalikan %s ke nilai bawaan|Tetapkan semula %s kepada nilai lalai|Đặt lại %s về mặc định
+5|Urungkan perubahan pada %s|Buat asal perubahan pada %s|Hoàn tác thay đổi của %s
+6|Bilah gulir vertikal|Bar tatal menegak|Thanh cuộn dọc
+7|Bilah gulir horizontal|Bar tatal mendatar|Thanh cuộn ngang
+8|Tekan Atas atau Bawah untuk menggulir|Tekan Atas atau Bawah untuk menatal|Nhấn phím Lên hoặc Xuống để cuộn
+9|Tekan Kiri atau Kanan untuk menggulir|Tekan Kiri atau Kanan untuk menatal|Nhấn phím Trái hoặc Phải để cuộn
+10|Alihkan|Tukar|Bật/tắt
+11|Nilai berikutnya|Nilai seterusnya|Giá trị tiếp theo
+12|Sesuaikan nilai|Laraskan nilai|Điều chỉnh giá trị
+13|Selesai|Selesai|Xong
+14|Edit nilai penggeser|Sunting nilai peluncur|Sửa giá trị thanh trượt
+15|Edit|Sunting|Sửa
+16|Perluas|Kembangkan|Mở rộng
+17|Ciutkan|Lipat|Thu gọn
+18|Atur ulang|Tetapkan semula|Đặt lại
+19|Urungkan|Buat asal|Hoàn tác
+20|Tab sebelumnya|Tab sebelumnya|Thẻ trước
+21|Tab berikutnya|Tab seterusnya|Thẻ tiếp theo
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Umum|Umum|Chung
+24|Aktifkan Reese's Sodium Options|Dayakan Reese's Sodium Options|Bật Reese's Sodium Options
+25|Mengganti layar opsi Sodium dengan Reese's Sodium Options. Jika dinonaktifkan, layar bawaan Sodium ditampilkan. Menerapkan opsi ini akan membuka kembali layar.|Menggantikan skrin pilihan Sodium dengan Reese's Sodium Options. Apabila dinyahdayakan, skrin lalai Sodium dipaparkan. Menggunakan pilihan ini membuka semula skrin.|Thay thế màn hình tùy chọn của Sodium bằng Reese's Sodium Options. Khi tắt, màn hình mặc định của Sodium sẽ được hiển thị. Áp dụng tùy chọn này sẽ mở lại màn hình.
+26|Tampilan|Penampilan|Giao diện
+27|Perilaku|Tingkah laku|Hành vi
+28|Dukungan|Sokongan|Ủng hộ
+29|Ikon pada judul tab|Ikon pengepala tab|Biểu tượng tiêu đề thẻ
+30|Menentukan apakah ikon mod ditampilkan pada judul tab.|Mengawal sama ada ikon mod dipaparkan pada pengepala tab.|Điều khiển việc hiển thị biểu tượng mod trong tiêu đề thẻ.
+31|Versi pada judul tab|Label versi pengepala tab|Nhãn phiên bản trên tiêu đề thẻ
+32|Menentukan apakah versi mod ditampilkan pada judul tab.|Mengawal sama ada label versi mod dipaparkan pada pengepala tab.|Điều khiển việc hiển thị nhãn phiên bản mod trong tiêu đề thẻ.
+33|Mode penciutan judul tab|Mod lipatan pengepala tab|Chế độ thu gọn tiêu đề thẻ
+34|Mengatur cara judul tab mod diperluas dan diciutkan di bilah samping.|Mengawal cara pengepala tab mod dikembangkan dan dilipat pada bar sisi.|Điều khiển cách tiêu đề thẻ của mod mở rộng và thu gọn trong thanh bên.
+35|Grup terpilih|Kumpulan dipilih|Nhóm đã chọn
+36|Semua diperluas|Semua dikembangkan|Mở rộng tất cả
+37|Manual|Manual|Thủ công
+38|Judul tab|Pengepala tab|Tiêu đề thẻ
+39|Menampilkan baris judul mod ketika mode penciutan diatur ke Semua diperluas.|Memaparkan baris pengepala mod apabila mod lipatan ditetapkan kepada Semua dikembangkan.|Hiển thị các hàng tiêu đề mod khi chế độ thu gọn được đặt thành Mở rộng tất cả.
+40|Ciutkan grup satu halaman|Lipat kumpulan satu halaman|Thu gọn nhóm một trang
+41|Untuk mod dengan satu halaman, hanya menampilkan judul tab tanpa tab halaman tambahan.|Memaparkan pengepala tab sahaja bagi mod satu halaman, tanpa tab halaman tambahan.|Chỉ hiển thị tiêu đề thẻ của mod có một trang, thay vì hiển thị thêm một thẻ trang.
+42|Grup yang dapat diciutkan|Kumpulan boleh dilipat|Nhóm có thể thu gọn
+43|Memungkinkan judul grup opsi pada halaman diklik untuk menciutkan atau memperluas opsi di bawahnya.|Membolehkan pengepala kumpulan pilihan pada halaman diklik untuk melipat atau mengembangkan pilihan di bawahnya.|Cho phép nhấp vào tiêu đề nhóm tùy chọn trên một trang để thu gọn hoặc mở rộng các tùy chọn bên dưới.
+44|Jeda keterangan alat|Lengah petua alat|Độ trễ chú giải
+45|Mengatur lamanya penunjuk berada di atas opsi sebelum keterangan alat ditampilkan.|Mengawal tempoh penuding perlu berada di atas pilihan sebelum petua alat dipaparkan.|Điều khiển thời gian cần di chuột trên tùy chọn trước khi chú giải xuất hiện.
+46|ID opsi pada keterangan alat|Pengenal pilihan dalam petua alat|Mã định danh tùy chọn trong chú giải
+47|Menampilkan pengenal opsi di bagian atas keterangan alatnya.|Memaparkan pengenal pilihan di bahagian atas petua alatnya.|Hiển thị mã định danh tùy chọn ở đầu chú giải tương ứng.
+48|Tema warna|Tema warna|Chủ đề màu
+49|Menentukan apakah tombol tab, kontrol opsi, dan bingkai keterangan alat menggunakan tema warna tiap mod.|Mengawal sama ada butang tab, kawalan pilihan dan sempadan petua alat menggunakan tema warna setiap mod.|Điều khiển việc sử dụng chủ đề màu của từng mod cho nút thẻ, điều khiển tùy chọn và viền chú giải.
+50|Judul dan label bertema|Pengepala dan label bertema|Tiêu đề và nhãn theo chủ đề
+51|Menerapkan tema warna setiap mod pada judul tab, ikon mod, dan label grup opsi.|Menggunakan tema warna setiap mod pada pengepala tab, ikon mod dan label kumpulan pilihan.|Áp dụng chủ đề màu của từng mod cho tiêu đề thẻ, biểu tượng mod và nhãn nhóm tùy chọn.
+52|Bingkai keterangan alat bertema|Sempadan petua alat bertema|Viền chú giải theo chủ đề
+53|Menerapkan tema warna setiap mod pada bingkai keterangan alat opsinya.|Menggunakan tema warna setiap mod pada sempadan petua alat pilihannya.|Áp dụng chủ đề màu của từng mod cho viền chú giải tùy chọn của mod đó.
+54|Kurangi gerakan|Kurangkan gerakan|Giảm chuyển động
+55|Menonaktifkan animasi gulir teks judul tab dan efek pemudaran kursor.|Menyahdayakan animasi tatal teks pengepala tab dan kesan pudar kursor.|Tắt hiệu ứng cuộn chữ động trên tiêu đề thẻ và hiệu ứng mờ dần của con trỏ.
+56|Balik urutan pergantian nilai|Songsangkan kitaran nilai|Đảo chiều chuyển đổi giá trị
+57|Memungkinkan klik kanan pada kontrol siklik untuk kembali ke nilai sebelumnya.|Membolehkan klik kanan pada kawalan berkitar untuk kembali kepada nilai sebelumnya.|Cho phép nhấp chuột phải vào điều khiển tuần hoàn để chuyển về giá trị trước đó.
+58|Sesuaikan penggeser dengan Shift dan gulir|Laraskan peluncur dengan Shift dan tatal|Điều chỉnh thanh trượt bằng Shift và cuộn
+59|Memungkinkan pengguliran di atas penggeser sambil menahan Shift untuk menyesuaikan nilainya.|Membolehkan tatal di atas peluncur sambil menahan Shift untuk melaraskan nilainya.|Cho phép cuộn chuột trên thanh trượt khi giữ Shift để điều chỉnh giá trị.
+60|Batas hasil pencarian|Had hasil carian|Giới hạn kết quả tìm kiếm
+61|Mengatur jumlah maksimum opsi cocok yang dikembalikan oleh pencarian.|Mengawal bilangan maksimum pilihan sepadan yang dikembalikan oleh carian.|Điều khiển số lượng tối đa tùy chọn phù hợp được trả về khi tìm kiếm.
+62|Sembunyikan opsi yang tidak cocok|Sembunyikan pilihan yang tidak sepadan|Ẩn tùy chọn không khớp
+63|Menyembunyikan opsi yang tidak cocok dengan kueri pencarian aktif.|Menyembunyikan pilihan yang tidak sepadan dengan carian semasa.|Ẩn các tùy chọn không khớp với truy vấn tìm kiếm hiện tại.
+64|Sembunyikan tab yang tidak cocok|Sembunyikan tab yang tidak sepadan|Ẩn thẻ không khớp
+65|Menyembunyikan tab yang tidak memuat opsi yang cocok dengan kueri pencarian aktif.|Menyembunyikan tab yang tidak mengandungi pilihan yang sepadan dengan carian semasa.|Ẩn các thẻ không chứa tùy chọn nào khớp với truy vấn tìm kiếm hiện tại.
+66|Visibilitas opsi yang dinonaktifkan|Keterlihatan pilihan dinyahdayakan|Hiển thị tùy chọn bị vô hiệu hóa
+67|Mengatur apakah opsi yang dinonaktifkan tetap terlihat atau disembunyikan dari daftar opsi.|Mengawal sama ada pilihan yang dinyahdayakan kekal kelihatan atau disembunyikan daripada senarai pilihan.|Điều khiển việc giữ hiển thị hoặc ẩn các tùy chọn bị vô hiệu hóa trong danh sách.
+68|Ditampilkan|Dipaparkan|Hiển thị
+69|Disembunyikan|Disembunyikan|Ẩn
+70|Mode bingkai fokus|Mod sempadan fokus|Chế độ viền tiêu điểm
+71|Mengatur kapan bingkai fokus papan ketik digambar mengelilingi kontrol yang sedang difokuskan.|Mengawal bila sempadan fokus papan kekunci dilukis di sekeliling kawalan yang difokuskan.|Điều khiển thời điểm vẽ viền tiêu điểm bàn phím quanh các điều khiển đang được lấy nét.
+72|Hanya papan ketik|Papan kekunci sahaja|Chỉ bàn phím
+73|Selalu|Sentiasa|Luôn luôn
+74|Tidak pernah|Tidak pernah|Không bao giờ
+75|Panduan pengontrol|Panduan pengawal permainan|Hướng dẫn tay cầm
+76|Menampilkan petunjuk tombol sesuai konteks saat menggunakan pengontrol.|Memaparkan petunjuk butang mengikut konteks semasa menggunakan pengawal permainan.|Hiển thị gợi ý nút theo ngữ cảnh khi sử dụng tay cầm.
+77|Tombol atur ulang bertumpuk|Butang tetap semula bertindih|Nút đặt lại phủ lên
+78|Menampilkan tombol pengembalian nilai bawaan pada opsi yang nilai saat ini berbeda dari nilai bawaannya.|Memaparkan butang penetapan semula nilai lalai pada pilihan yang nilai semasanya berbeza daripada nilai lalai.|Hiển thị nút đặt lại mặc định trên các tùy chọn có giá trị hiện tại khác giá trị mặc định.
+79|Tombol urungkan bertumpuk|Butang buat asal bertindih|Nút hoàn tác phủ lên
+80|Menampilkan tombol urungkan pada opsi yang diubah untuk mengembalikan nilai yang sudah diterapkan.|Memaparkan butang buat asal pada pilihan yang diubah untuk memulihkan nilai yang telah digunakan.|Hiển thị nút hoàn tác trên các tùy chọn đã thay đổi để khôi phục giá trị đã áp dụng.
+81|Selalu tampilkan tombol tindakan|Sentiasa papar butang tindakan|Luôn hiển thị nút thao tác
+82|Menjaga tombol atur ulang dan urungkan tetap terlihat saat lapisannya diaktifkan, serta menampilkan tindakan yang tidak tersedia sebagai nonaktif.|Mengekalkan butang tetap semula dan buat asal supaya kelihatan apabila tindihan didayakan, serta memaparkan tindakan tidak tersedia sebagai dinyahdayakan.|Giữ nút đặt lại và hoàn tác luôn hiển thị khi lớp phủ được bật, đồng thời hiển thị các thao tác không khả dụng ở trạng thái vô hiệu hóa.
+83|Dukung proyek melalui Ko-fi|Sokong projek melalui Ko-fi|Ủng hộ dự án qua Ko-fi
+84|Membuka halaman Ko-fi FlashyReese di peramban.|Membuka halaman Ko-fi FlashyReese dalam pelayar.|Mở trang Ko-fi của FlashyReese trong trình duyệt.
+85|Lihat proyek saya lainnya|Lihat projek saya yang lain|Xem các dự án khác của tôi
+86|Membuka https://flashyreese.me/projects di peramban.|Membuka https://flashyreese.me/projects dalam pelayar.|Mở https://flashyreese.me/projects trong trình duyệt.
+87|%s ms|%s ms|%s ms
+88|%s hasil|%s hasil|%s kết quả
+89|Mengganti layar opsi Sodium|Menggantikan skrin pilihan Sodium|Thay thế màn hình tùy chọn của Sodium
+90|Mengganti layar opsi Sodium untuk meningkatkan pengalaman pengguna.|Menggantikan skrin pilihan Sodium untuk menambah baik pengalaman pengguna.|Thay thế màn hình tùy chọn của Sodium nhằm cải thiện trải nghiệm người dùng.

@@ -1,0 +1,91 @@
+0|Etsi asetuksia…|Beállítások keresése…|Caută opțiuni…
+1|tiivistetty|összecsukva|restrâns
+2|laajennettu|kinyitva|extins
+3|Tämä asetus ei ole käytettävissä|Ez a beállítás nem érhető el|Această opțiune nu este disponibilă
+4|Palauta asetuksen %s oletusarvo|%s visszaállítása alapértékre|Restabilește valoarea implicită pentru %s
+5|Kumoa asetuksen %s muutokset|%s módosításainak visszavonása|Anulează modificările pentru %s
+6|Pystysuuntainen vierityspalkki|Függőleges görgetősáv|Bară de derulare verticală
+7|Vaakasuuntainen vierityspalkki|Vízszintes görgetősáv|Bară de derulare orizontală
+8|Vieritä ylä- tai alanuolinäppäimellä|Görgetés a fel vagy le nyílbillentyűvel|Apasă săgeata sus sau jos pentru a derula
+9|Vieritä vasemmalla tai oikealla nuolinäppäimellä|Görgetés a bal vagy jobb nyílbillentyűvel|Apasă săgeata stânga sau dreapta pentru a derula
+10|Vaihda tilaa|Átváltás|Comută
+11|Seuraava arvo|Következő érték|Valoarea următoare
+12|Säädä arvoa|Érték módosítása|Ajustează valoarea
+13|Valmis|Kész|Gata
+14|Muokkaa liukusäätimen arvoa|Csúszka értékének szerkesztése|Editează valoarea glisorului
+15|Muokkaa|Szerkesztés|Editează
+16|Laajenna|Kinyitás|Extinde
+17|Tiivistä|Összecsukás|Restrânge
+18|Palauta oletus|Visszaállítás|Restabilește
+19|Kumoa|Visszavonás|Anulează
+20|Edellinen välilehti|Előző lap|Fila anterioară
+21|Seuraava välilehti|Következő lap|Fila următoare
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Yleiset|Általános|General
+24|Ota Reese's Sodium Options käyttöön|Reese's Sodium Options engedélyezése|Activează Reese's Sodium Options
+25|Korvaa Sodiumin asetusnäytön Reese's Sodium Optionsin näytöllä. Kun asetus on pois käytöstä, näytetään Sodiumin oletusnäyttö. Asetuksen käyttäminen avaa näytön uudelleen.|A Sodium beállítási képernyőjét a Reese's Sodium Options képernyőjére cseréli. Kikapcsoláskor a Sodium alapértelmezett képernyője jelenik meg. A beállítás alkalmazása újranyitja a képernyőt.|Înlocuiește ecranul de opțiuni Sodium cu Reese's Sodium Options. Când este dezactivată, apare ecranul implicit Sodium. Aplicarea acestei opțiuni redeschide ecranul.
+26|Ulkoasu|Megjelenés|Aspect
+27|Toiminta|Viselkedés|Comportament
+28|Tuki|Támogatás|Susținere
+29|Välilehtiotsikoiden kuvakkeet|Ikonok a lapfejlécekben|Pictograme în anteturile filelor
+30|Määrittää, näytetäänkö modien kuvakkeet välilehtiotsikoissa.|Meghatározza, hogy a modok ikonjai megjelenjenek-e a lapfejlécekben.|Controlează dacă pictogramele modurilor apar în anteturile filelor.
+31|Versiot välilehtiotsikoissa|Verziók a lapfejlécekben|Versiuni în anteturile filelor
+32|Määrittää, näytetäänkö modien versiot välilehtiotsikoissa.|Meghatározza, hogy a modok verziói megjelenjenek-e a lapfejlécekben.|Controlează dacă versiunile modurilor apar în anteturile filelor.
+33|Välilehtiotsikoiden tiivistystila|Lapfejlécek összecsukási módja|Modul de restrângere a anteturilor
+34|Määrittää, miten modien välilehtiotsikot laajennetaan ja tiivistetään sivupalkissa.|Szabályozza, hogyan nyílnak ki és csukódnak össze a modok lapfejlécei az oldalsávon.|Controlează modul în care anteturile filelor modurilor se extind și se restrâng în bara laterală.
+35|Valittu ryhmä|Kijelölt csoport|Grupul selectat
+36|Kaikki laajennettu|Mind kinyitva|Toate extinse
+37|Manuaalinen|Kézi|Manual
+38|Välilehtiotsikot|Lapfejlécek|Anteturile filelor
+39|Näyttää modien otsikkorivit, kun tiivistystilaksi on valittu Kaikki laajennettu.|Megjeleníti a modok fejléceit, ha az összecsukási mód beállítása Mind kinyitva.|Afișează rândurile de antet ale modurilor când modul de restrângere este Toate extinse.
+40|Tiivistä yksisivuiset ryhmät|Egylapos csoportok összecsukása|Restrânge grupurile cu o singură pagină
+41|Näyttää yksisivuisista modeista vain välilehtiotsikon ilman erillistä sivuvälilehteä.|Az egyetlen oldallal rendelkező modoknál csak a lapfejlécet jeleníti meg, külön oldallap nélkül.|Afișează pentru modurile cu o singură pagină doar antetul, fără o filă separată a paginii.
+42|Tiivistettävät ryhmät|Összecsukható csoportok|Grupuri care pot fi restrânse
+43|Mahdollistaa sivun asetusryhmien tiivistämisen tai laajentamisen niiden otsikoita napsauttamalla.|Kattinthatóvá teszi az oldalon található beállításcsoportok fejléceit, így az alattuk lévő beállítások összecsukhatók vagy kinyithatók.|Permite apăsarea anteturilor grupurilor de opțiuni de pe o pagină pentru a restrânge sau extinde opțiunile de sub ele.
+44|Työkaluvihjeen viive|Elemleírás késleltetése|Întârzierea indiciilor
+45|Määrittää, kuinka kauan osoitinta pidetään asetuksen päällä ennen työkaluvihjeen näyttämistä.|Meghatározza, mennyi ideig kell a mutatót egy beállítás fölött tartani az elemleírás megjelenéséhez.|Controlează cât timp trebuie ținut cursorul peste o opțiune înainte de afișarea indiciului său.
+46|Asetusten tunnisteet työkaluvihjeissä|Beállításazonosítók az elemleírásokban|Identificatorii opțiunilor în indicii
+47|Näyttää asetusten tunnisteet työkaluvihjeiden yläreunassa.|Megjeleníti a beállítások azonosítóit az elemleírások tetején.|Afișează identificatorii opțiunilor în partea de sus a indiciilor.
+48|Väriteemat|Színtémák|Teme de culori
+49|Määrittää, käyttävätkö välilehtipainikkeet, asetussäätimet ja työkaluvihjeiden reunukset kunkin modin väriteemaa.|Meghatározza, hogy a lapgombok, vezérlők és elemleíráskeretek használják-e az adott mod színtémáját.|Controlează dacă butoanele filelor, comenzile opțiunilor și marginile indiciilor folosesc tema de culori a fiecărui mod.
+50|Teeman mukaiset otsikot ja tunnisteet|Témához igazított fejlécek és címkék|Anteturi și etichete tematice
+51|Käyttää kunkin modin väriteemaa välilehtiotsikoissa, modikuvakkeissa ja asetusryhmien tunnisteissa.|Az egyes modok színtémáját alkalmazza a lapfejlécekre, modikonokra és beállításcsoportok címkéire.|Aplică tema de culori a fiecărui mod anteturilor filelor, pictogramelor modurilor și etichetelor grupurilor de opțiuni.
+52|Teeman mukaiset työkaluvihjeiden reunukset|Témához igazított elemleíráskeretek|Margini tematice ale indiciilor
+53|Käyttää kunkin modin väriteemaa sen asetusten työkaluvihjeiden reunuksissa.|Az adott mod színtémáját alkalmazza a beállításaihoz tartozó elemleírások keretére.|Aplică tema de culori a fiecărui mod marginilor indiciilor opțiunilor sale.
+54|Vähennetty liike|Csökkentett mozgás|Mișcare redusă
+55|Poistaa käytöstä välilehtiotsikoiden tekstin vieritysanimaation ja osoittimen häivytyksen.|Kikapcsolja a lapfejlécek animált szöveggörgetését és a kurzor elhalványulását.|Dezactivează derularea animată a textului anteturilor și estomparea cursorului.
+56|Arvojen käänteinen selaus|Értékek fordított léptetése|Parcurgere inversă a valorilor
+57|Mahdollistaa edelliseen arvoon siirtymisen napsauttamalla kiertävää säädintä hiiren oikealla painikkeella.|Lehetővé teszi az előző értékre lépést a ciklikus vezérlők jobb egérgombbal történő kattintásával.|Permite clicul dreapta pe comenzile ciclice pentru a parcurge valorile în sens invers.
+58|Liukusäätimien säätö Shiftillä ja vierityksellä|Csúszkák állítása Shift és görgetés segítségével|Ajustarea glisoarelor cu Shift și derulare
+59|Mahdollistaa liukusäätimen arvon muuttamisen vierittämällä Shift-näppäin painettuna.|Lehetővé teszi a csúszka értékének módosítását görgetéssel, miközben a Shift billentyű le van nyomva.|Permite derularea deasupra glisoarelor cu tasta Shift apăsată pentru a le ajusta valorile.
+60|Hakutulosten enimmäismäärä|Keresési találatok korlátja|Limita rezultatelor căutării
+61|Määrittää haun palauttamien vastaavien asetusten enimmäismäärän.|Meghatározza a keresés által visszaadott egyező beállítások maximális számát.|Controlează numărul maxim de opțiuni potrivite returnate de căutare.
+62|Piilota hakua vastaamattomat asetukset|Nem egyező beállítások elrejtése|Ascunde opțiunile care nu corespund
+63|Piilottaa asetukset, jotka eivät vastaa nykyistä hakua.|Elrejti az aktív keresésnek nem megfelelő beállításokat.|Ascunde opțiunile care nu corespund căutării curente.
+64|Piilota hakua vastaamattomat välilehdet|Nem egyező lapok elrejtése|Ascunde filele care nu corespund
+65|Piilottaa välilehdet, joissa ei ole nykyistä hakua vastaavia asetuksia.|Elrejti azokat a lapokat, amelyeken nincs az aktív keresésnek megfelelő beállítás.|Ascunde filele care nu conțin nicio opțiune potrivită căutării curente.
+66|Käytöstä poistettujen asetusten näkyvyys|Letiltott beállítások láthatósága|Vizibilitatea opțiunilor dezactivate
+67|Määrittää, pysyvätkö käytöstä poistetut asetukset näkyvissä vai piilotetaanko ne asetusluetteloista.|Meghatározza, hogy a letiltott beállítások láthatók maradjanak-e vagy eltűnjenek a beállításlistákból.|Controlează dacă opțiunile dezactivate rămân vizibile sau sunt ascunse din listele de opțiuni.
+68|Näkyvissä|Látható|Afișate
+69|Piilotettu|Rejtett|Ascunse
+70|Kohdistusreunuksen tila|Fókuszkeret módja|Modul conturului de focalizare
+71|Määrittää, milloin näppäimistökohdistuksen reunus piirretään kohdistettujen säätimien ympärille.|Meghatározza, mikor jelenjen meg a billentyűzetfókusz kerete a fókuszban lévő vezérlők körül.|Controlează când este desenat conturul de focalizare prin tastatură în jurul comenzilor focalizate.
+72|Vain näppäimistö|Csak billentyűzet|Doar tastatură
+73|Aina|Mindig|Întotdeauna
+74|Ei koskaan|Soha|Niciodată
+75|Peliohjaimen painikevihjeet|Kontrollerútmutató|Ghiduri pentru controler
+76|Näyttää tilanteeseen sopivia painikevihjeitä peliohjainta käytettäessä.|Helyzetfüggő gombtippeket jelenít meg kontroller használatakor.|Afișează indicații contextuale pentru butoane când se folosește un controler.
+77|Päällekkäinen palautuspainike|Átfedő visszaállítógomb|Buton de restabilire suprapus
+78|Näyttää oletusarvon palautuspainikkeen asetuksissa, joiden nykyinen arvo eroaa oletusarvosta.|Megjeleníti az alapérték visszaállítására szolgáló gombot azoknál a beállításoknál, amelyek aktuális értéke eltér az alapértéktől.|Afișează butonul de restabilire a valorii implicite la opțiunile a căror valoare curentă diferă de cea implicită.
+79|Päällekkäinen kumoamispainike|Átfedő visszavonásgomb|Buton de anulare suprapus
+80|Näyttää muutetuissa asetuksissa kumoamispainikkeen, jolla voi palauttaa käyttöön otetun arvon.|A módosított beállításoknál visszavonásgombot jelenít meg az alkalmazott érték helyreállításához.|Afișează un buton de anulare pentru opțiunile modificate, pentru a restabili valoarea aplicată.
+81|Näytä toimintopainikkeet aina|Műveletgombok állandó megjelenítése|Afișează mereu butoanele de acțiune
+82|Pitää palautus- ja kumoamispainikkeet näkyvissä, kun niiden päällekkäisnäyttö on käytössä, ja näyttää toimimattomat painikkeet käytöstä poistettuina.|Az átfedés engedélyezésekor láthatóan tartja a visszaállítási és visszavonási gombokat, az elérhetetlen műveleteket pedig letiltva jeleníti meg.|Menține vizibile butoanele de restabilire și anulare când suprapunerea este activată, afișând acțiunile indisponibile ca dezactivate.
+83|Tue projektia Ko-fi-palvelussa|A projekt támogatása Ko-fin keresztül|Susține proiectul prin Ko-fi
+84|Avaa FlashyReesen Ko-fi-sivun selaimessa.|Megnyitja FlashyReese Ko-fi-oldalát a böngészőben.|Deschide pagina Ko-fi a lui FlashyReese în browser.
+85|Tutustu muihin projekteihini|További projektjeim megtekintése|Vezi celelalte proiecte ale mele
+86|Avaa selaimessa osoitteen https://flashyreese.me/projects.|Megnyitja a https://flashyreese.me/projects oldalt a böngészőben.|Deschide https://flashyreese.me/projects în browser.
+87|%s ms|%s ms|%s ms
+88|%s tulosta|%s találat|Rezultate: %s
+89|Korvaa Sodiumin asetusnäytön|Lecseréli a Sodium beállítási képernyőjét|Înlocuiește ecranul de opțiuni Sodium
+90|Korvaa Sodiumin asetusnäytön käyttökokemuksen parantamiseksi.|A felhasználói élmény javítása érdekében lecseréli a Sodium beállítási képernyőjét.|Înlocuiește ecranul de opțiuni Sodium pentru a îmbunătăți experiența utilizatorului.

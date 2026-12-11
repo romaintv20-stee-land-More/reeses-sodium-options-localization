@@ -3,8 +3,8 @@
   "rso_version": "2.2.9",
   "target_locale_codes": 145,
   "english_baseline": 1,
-  "complete_non_en_us_codes": 31,
-  "completed_including_english": 32,
+  "complete_non_en_us_codes": 43,
+  "completed_including_english": 44,
   "remaining": [
     "af_za",
     "ar_sa",
@@ -20,10 +20,8 @@
     "bs_ba",
     "ca_es",
     "cbk_zam",
-    "cs_cz",
     "cv_cu",
     "cy_gb",
-    "da_dk",
     "el_gr",
     "en_pt",
     "en_ud",
@@ -34,7 +32,6 @@
     "et_ee",
     "eu_es",
     "fa_ir",
-    "fi_fi",
     "fil_ph",
     "fo_fo",
     "fra_de",
@@ -50,10 +47,7 @@
     "he_il",
     "hi_in",
     "hn_no",
-    "hr_hr",
-    "hu_hu",
     "hy_am",
-    "id_id",
     "ig_ng",
     "io_en",
     "is_is",
@@ -77,30 +71,25 @@
     "lzh",
     "mk_mk",
     "mn_mn",
-    "ms_my",
     "mt_mt",
     "nah",
     "nds_de",
     "nn_no",
-    "no_no",
     "oc_fr",
     "ovd",
     "pls",
     "qcb_es",
     "qid",
     "qya_aa",
-    "ro_ro",
     "rpr",
     "ry_ua",
     "sah_sah",
     "se_no",
-    "sk_sk",
     "sl_si",
     "so_so",
     "sq_al",
     "sr_cs",
     "sr_sp",
-    "sv_se",
     "sxu",
     "szl",
     "ta_in",
@@ -113,16 +102,29 @@
     "uz_uz",
     "val_es",
     "vec_it",
-    "vi_vn",
     "vp_vl",
     "vro",
     "yi_de",
     "yo_ng",
     "zlm_arab"
   ],
-  "missing_entries_supplied": 2521,
+  "missing_entries_supplied": 3607,
   "validation": "exact key sets, nonempty strings, placeholders, preserved URLs, UTF-8, no upstream override; no in-game or native-speaker review yet",
   "locales": {
+    "cs_cz": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "da_dk": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
     "de_at": {
       "official_keys": 0,
       "addon_keys": 91,
@@ -221,6 +223,13 @@
       "source": "MIT upstream Argentine Spanish adapted regionally by ChatGPT; upstream locale-specific keys preserved",
       "native_review": false
     },
+    "fi_fi": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
     "fr_ca": {
       "official_keys": 0,
       "addon_keys": 91,
@@ -238,6 +247,27 @@
     "fr_fr": {
       "official_keys": 3,
       "addon_keys": 88,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "hr_hr": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "hu_hu": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "id_id": {
+      "official_keys": 0,
+      "addon_keys": 91,
       "merged_keys": 91,
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
@@ -263,6 +293,13 @@
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
     },
+    "ms_my": {
+      "official_keys": 3,
+      "addon_keys": 88,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
     "nl_be": {
       "official_keys": 0,
       "addon_keys": 91,
@@ -273,6 +310,13 @@
     "nl_nl": {
       "official_keys": 3,
       "addon_keys": 88,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "no_no": {
+      "official_keys": 0,
+      "addon_keys": 91,
       "merged_keys": 91,
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
@@ -298,9 +342,30 @@
       "source": "Regional adaptation of a ChatGPT-authored dictionary; native review pending",
       "native_review": false
     },
+    "ro_ro": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
     "ru_ru": {
       "official_keys": 3,
       "addon_keys": 88,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "sk_sk": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
+      "native_review": false
+    },
+    "sv_se": {
+      "official_keys": 0,
+      "addon_keys": 91,
       "merged_keys": 91,
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
@@ -317,6 +382,13 @@
       "addon_keys": 2,
       "merged_keys": 91,
       "source": "Official upstream dictionary plus two ChatGPT-authored missing strings",
+      "native_review": false
+    },
+    "vi_vn": {
+      "official_keys": 3,
+      "addon_keys": 88,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
     },
     "zh_cn": {

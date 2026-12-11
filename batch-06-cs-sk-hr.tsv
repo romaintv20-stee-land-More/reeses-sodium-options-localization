@@ -1,0 +1,91 @@
+0|Hledat nastavení…|Hľadať nastavenia…|Pretraži postavke…
+1|sbaleno|zbalené|sažeto
+2|rozbaleno|rozbalené|prošireno
+3|Tato možnost není dostupná|Táto možnosť nie je dostupná|Ova mogućnost nije dostupna
+4|Obnovit výchozí hodnotu %s|Obnoviť predvolenú hodnotu %s|Vrati zadanu vrijednost za %s
+5|Vrátit změny %s|Vrátiť zmeny %s|Poništi promjene za %s
+6|Svislý posuvník|Zvislý posuvník|Okomita traka za pomicanje
+7|Vodorovný posuvník|Vodorovný posuvník|Vodoravna traka za pomicanje
+8|Posouvejte šipkou nahoru nebo dolů|Posúvajte šípkou nahor alebo nadol|Pritisni strelicu gore ili dolje za pomicanje
+9|Posouvejte šipkou doleva nebo doprava|Posúvajte šípkou doľava alebo doprava|Pritisni strelicu lijevo ili desno za pomicanje
+10|Přepnout|Prepnúť|Prebaci
+11|Další hodnota|Ďalšia hodnota|Sljedeća vrijednost
+12|Upravit hodnotu|Upraviť hodnotu|Prilagodi vrijednost
+13|Hotovo|Hotovo|Gotovo
+14|Upravit hodnotu posuvníku|Upraviť hodnotu posuvníka|Uredi vrijednost klizača
+15|Upravit|Upraviť|Uredi
+16|Rozbalit|Rozbaliť|Proširi
+17|Sbalit|Zbaliť|Sažmi
+18|Obnovit výchozí|Obnoviť predvolené|Vrati zadano
+19|Vrátit změnu|Vrátiť zmenu|Poništi
+20|Předchozí karta|Predchádzajúca karta|Prethodna kartica
+21|Další karta|Ďalšia karta|Sljedeća kartica
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Obecné|Všeobecné|Općenito
+24|Zapnout Reese's Sodium Options|Zapnúť Reese's Sodium Options|Omogući Reese's Sodium Options
+25|Nahradí obrazovku nastavení Sodium obrazovkou Reese's Sodium Options. Po vypnutí se zobrazí výchozí obrazovka Sodium. Použitím této možnosti se obrazovka znovu otevře.|Nahradí obrazovku nastavení Sodium obrazovkou Reese's Sodium Options. Po vypnutí sa zobrazí predvolená obrazovka Sodium. Použitím tejto možnosti sa obrazovka znova otvorí.|Zamjenjuje zaslon postavki Sodiuma zaslonom Reese's Sodium Options. Kad je isključeno, prikazuje se zadani zaslon Sodiuma. Primjenom ove postavke zaslon se ponovno otvara.
+26|Vzhled|Vzhľad|Izgled
+27|Chování|Správanie|Ponašanje
+28|Podpora|Podpora|Podrška
+29|Ikony v záhlaví karet|Ikony v hlavičkách kariet|Ikone u zaglavljima kartica
+30|Určuje, zda se v záhlaví karet zobrazují ikony modů.|Určuje, či sa v hlavičkách kariet zobrazujú ikony modov.|Određuje prikazuju li se ikone modova u zaglavljima kartica.
+31|Verze v záhlaví karet|Verzie v hlavičkách kariet|Verzije u zaglavljima kartica
+32|Určuje, zda se v záhlaví karet zobrazují verze modů.|Určuje, či sa v hlavičkách kariet zobrazujú verzie modov.|Određuje prikazuju li se verzije modova u zaglavljima kartica.
+33|Režim sbalování záhlaví karet|Režim zbaľovania hlavičiek kariet|Način sažimanja zaglavlja kartica
+34|Určuje, jak se záhlaví karet modů rozbalují a sbalují v postranním panelu.|Určuje, ako sa hlavičky kariet modov rozbaľujú a zbaľujú v bočnom paneli.|Određuje kako se zaglavlja kartica modova proširuju i sažimaju na bočnoj traci.
+35|Vybraná skupina|Vybraná skupina|Odabrana grupa
+36|Vše rozbaleno|Všetko rozbalené|Sve prošireno
+37|Ručně|Ručne|Ručno
+38|Záhlaví karet|Hlavičky kariet|Zaglavlja kartica
+39|Zobrazuje řádky záhlaví modů, pokud je režim sbalování nastaven na Vše rozbaleno.|Zobrazuje riadky hlavičiek modov, ak je režim zbaľovania nastavený na Všetko rozbalené.|Prikazuje retke zaglavlja modova kada je način sažimanja postavljen na Sve prošireno.
+40|Sbalit jednostránkové skupiny|Zbaliť jednostránkové skupiny|Sažmi grupe s jednom stranicom
+41|U modů s jedinou stránkou zobrazuje pouze záhlaví karty namísto další karty stránky.|Pri modoch s jedinou stránkou zobrazuje iba hlavičku karty bez ďalšej karty stránky.|Za modove s jednom stranicom prikazuje samo zaglavlje bez dodatne kartice stranice.
+42|Sbalitelné skupiny|Zbaliteľné skupiny|Sažimljive grupe
+43|Umožňuje kliknutím na záhlaví skupin nastavení na stránce sbalit nebo rozbalit nastavení pod nimi.|Umožňuje kliknutím na hlavičky skupín nastavení na stránke zbaliť alebo rozbaliť nastavenia pod nimi.|Omogućuje klik na zaglavlja grupa postavki na stranici radi sažimanja ili proširivanja postavki ispod njih.
+44|Prodleva popisku|Oneskorenie popisu|Odgoda opisa
+45|Určuje, jak dlouho musí ukazatel zůstat nad možností, než se zobrazí její popisek.|Určuje, ako dlho musí ukazovateľ zostať nad možnosťou, kým sa zobrazí jej popis.|Određuje koliko dugo pokazivač mora biti iznad postavke prije prikaza njezina opisa.
+46|Identifikátory možností v popiscích|Identifikátory možností v popisoch|Identifikatori postavki u opisima
+47|Zobrazuje identifikátory možností v horní části jejich popisků.|Zobrazuje identifikátory možností v hornej časti ich popisov.|Prikazuje identifikatore postavki na vrhu njihovih opisa.
+48|Barevné motivy|Farebné motívy|Teme boja
+49|Určuje, zda tlačítka karet, ovládací prvky možností a rámečky popisků používají barevný motiv příslušného modu.|Určuje, či tlačidlá kariet, ovládacie prvky možností a rámčeky popisov používajú farebný motív príslušného modu.|Određuje koriste li gumbi kartica, kontrole postavki i obrubi opisa temu boja svakog moda.
+50|Záhlaví a štítky podle motivu|Hlavičky a štítky podľa motívu|Zaglavlja i oznake u boji teme
+51|Použije barevný motiv každého modu na záhlaví karet, ikony modů a štítky skupin možností.|Použije farebný motív každého modu na hlavičky kariet, ikony modov a štítky skupín možností.|Primjenjuje temu boja svakog moda na zaglavlja kartica, ikone modova i oznake grupa postavki.
+52|Rámečky popisků podle motivu|Rámčeky popisov podľa motívu|Obrubi opisa u boji teme
+53|Použije barevný motiv každého modu na rámečky popisků jeho možností.|Použije farebný motív každého modu na rámčeky popisov jeho možností.|Primjenjuje temu boja svakog moda na obrube opisa njegovih postavki.
+54|Omezení pohybu|Obmedzenie pohybu|Smanjeno kretanje
+55|Vypíná animované posouvání textu v záhlaví karet a pozvolné mizení kurzoru.|Vypína animované posúvanie textu v hlavičkách kariet a postupné miznutie kurzora.|Isključuje animirano pomicanje teksta zaglavlja kartica i postupno nestajanje pokazivača.
+56|Opačný směr přepínání hodnot|Opačný smer prepínania hodnôt|Obrnuto kruženje vrijednosti
+57|Umožňuje pravým tlačítkem myši přepínat cyklické ovládací prvky na předchozí hodnoty.|Umožňuje pravým tlačidlom myši prepínať cyklické ovládacie prvky na predchádzajúce hodnoty.|Omogućuje desnim klikom na kružne kontrole prelazak na prethodne vrijednosti.
+58|Úprava posuvníků pomocí Shift a kolečka|Úprava posuvníkov pomocou Shift a kolieska|Prilagodba klizača tipkom Shift i kotačićem
+59|Umožňuje měnit hodnoty posuvníků kolečkem myši při podržení klávesy Shift.|Umožňuje meniť hodnoty posuvníkov kolieskom myši pri podržaní klávesu Shift.|Omogućuje prilagodbu vrijednosti klizača kotačićem miša dok se drži Shift.
+60|Limit výsledků hledání|Limit výsledkov hľadania|Ograničenje rezultata pretraživanja
+61|Určuje maximální počet odpovídajících možností vrácených vyhledáváním.|Určuje maximálny počet zodpovedajúcich možností vrátených vyhľadávaním.|Određuje najveći broj odgovarajućih postavki koje pretraga vraća.
+62|Skrýt neodpovídající možnosti|Skryť nezodpovedajúce možnosti|Sakrij nepodudarne postavke
+63|Skryje možnosti, které neodpovídají aktuálnímu hledanému výrazu.|Skryje možnosti, ktoré nezodpovedajú aktuálnemu hľadanému výrazu.|Skriva postavke koje ne odgovaraju trenutnom upitu.
+64|Skrýt neodpovídající karty|Skryť nezodpovedajúce karty|Sakrij nepodudarne kartice
+65|Skryje karty, které neobsahují žádné možnosti odpovídající aktuálnímu hledání.|Skryje karty, ktoré neobsahujú žiadne možnosti zodpovedajúce aktuálnemu hľadaniu.|Skriva kartice koje ne sadrže nijednu postavku koja odgovara trenutnom upitu.
+66|Viditelnost vypnutých možností|Viditeľnosť vypnutých možností|Vidljivost onemogućenih postavki
+67|Určuje, zda vypnuté možnosti zůstanou viditelné, nebo budou v seznamech možností skryté.|Určuje, či vypnuté možnosti zostanú viditeľné alebo budú v zoznamoch možností skryté.|Određuje ostaju li onemogućene postavke vidljive ili se skrivaju na popisima postavki.
+68|Zobrazené|Zobrazené|Prikazane
+69|Skryté|Skryté|Skrivene
+70|Režim rámečku zaměření|Režim rámčeka zamerania|Način obruba fokusa
+71|Určuje, kdy se kolem zaměřených ovládacích prvků vykresluje rámeček zaměření klávesnicí.|Určuje, kedy sa okolo zameraných ovládacích prvkov vykresľuje rámček zamerania klávesnicou.|Određuje kada se obrub fokusa tipkovnice iscrtava oko kontrola u fokusu.
+72|Pouze klávesnice|Iba klávesnica|Samo tipkovnica
+73|Vždy|Vždy|Uvijek
+74|Nikdy|Nikdy|Nikada
+75|Nápověda pro ovladač|Pomocník pre ovládač|Upute za kontroler
+76|Zobrazuje kontextovou nápovědu k tlačítkům při použití herního ovladače.|Zobrazuje kontextovú pomoc k tlačidlám pri použití herného ovládača.|Prikazuje kontekstualne upute za gumbe pri korištenju kontrolera.
+77|Překryvné tlačítko obnovení|Prekryvné tlačidlo obnovenia|Preklopni gumb za vraćanje zadanog
+78|Zobrazuje tlačítko obnovení výchozí hodnoty u možností, jejichž aktuální hodnota se liší od výchozí.|Zobrazuje tlačidlo obnovenia predvolenej hodnoty pri možnostiach, ktorých aktuálna hodnota sa líši od predvolenej.|Prikazuje gumb za vraćanje zadane vrijednosti kod postavki čija se trenutačna vrijednost razlikuje od zadane.
+79|Překryvné tlačítko vrácení změn|Prekryvné tlačidlo vrátenia zmien|Preklopni gumb za poništavanje
+80|U změněných možností zobrazuje tlačítko pro obnovení naposledy použité hodnoty.|Pri zmenených možnostiach zobrazuje tlačidlo na obnovenie naposledy použitej hodnoty.|Prikazuje gumb za poništavanje kod izmijenjenih postavki radi vraćanja primijenjene vrijednosti.
+81|Vždy zobrazovat akční tlačítka|Vždy zobrazovať akčné tlačidlá|Uvijek prikaži gumbe radnji
+82|Při zapnutém překryvu ponechává tlačítka obnovení a vrácení změn viditelná a nedostupné akce zobrazuje jako vypnuté.|Pri zapnutom prekrytí ponecháva tlačidlá obnovenia a vrátenia zmien viditeľné a nedostupné akcie zobrazuje ako vypnuté.|Zadržava gumbe za vraćanje zadanog i poništavanje vidljivima kada je njihov preklop omogućen te nedostupne radnje prikazuje kao onemogućene.
+83|Podpořit projekt přes Ko-fi|Podporiť projekt cez Ko-fi|Podrži projekt putem Ko-fi
+84|Otevře stránku FlashyReese na Ko-fi v prohlížeči.|Otvorí stránku FlashyReese na Ko-fi v prehliadači.|Otvara stranicu FlashyReesea na Ko-fi u pregledniku.
+85|Prohlédnout si mé další projekty|Pozrieť si moje ďalšie projekty|Pogledaj moje ostale projekte
+86|Otevře https://flashyreese.me/projects v prohlížeči.|Otvorí https://flashyreese.me/projects v prehliadači.|Otvara https://flashyreese.me/projects u pregledniku.
+87|%s ms|%s ms|%s ms
+88|Počet výsledků: %s|Počet výsledkov: %s|Rezultata: %s
+89|Nahrazuje obrazovku nastavení Sodium|Nahrádza obrazovku nastavení Sodium|Zamjenjuje zaslon postavki Sodiuma
+90|Nahrazuje obrazovku nastavení Sodium s cílem zlepšit uživatelské prostředí.|Nahrádza obrazovku nastavení Sodium s cieľom zlepšiť používateľské prostredie.|Zamjenjuje zaslon postavki Sodiuma radi poboljšanja korisničkog iskustva.
