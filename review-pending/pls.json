@@ -20,44 +20,44 @@
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Chruꞌa sinchegunda juadinchieꞌe jíꞌì",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thexiꞌín %s ngaìn juadithe ndásé",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thexiꞌín juakjamanga kè ncheꞌe ngaìn %s",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
     "english": "Vertical scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Baaṟa íxin juadathu nuí kù nùnthè",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.horizontal",
     "english": "Horizontal scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Baaṟa íxin juadathu kjun kù jían",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchentheedu chijnu nuí o nùnthè íxin juadathu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchentheedu chijnu kjun o jían íxin juadathu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.toggle",
@@ -98,14 +98,14 @@
   {
     "key": "rso.controller.guide.expand",
     "english": "Expand",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Danthjeꞌe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.collapse",
     "english": "Collapse",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsejee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.reset",
@@ -116,19 +116,19 @@
   {
     "key": "rso.controller.guide.undo",
     "english": "Undo",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thexiꞌín juakjamanga",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "Paajina kè bathu",
+    "candidate": "Pestaaña kè bathu",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "Paajina kè thìì",
+    "candidate": "Pestaaña kè thìì",
     "status": "unreviewed_draft"
   },
   {
@@ -146,8 +146,8 @@
   {
     "key": "rso.options.enabled.name",
     "english": "Enable Reese's Sodium Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekaun Reese's Sodium Options",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.tooltip",
@@ -158,14 +158,14 @@
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kexreen xraagu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.behavior",
     "english": "Behavior",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kexreen ncheꞌe xra",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.support",
@@ -176,8 +176,8 @@
   {
     "key": "rso.options.tab_header_icons.name",
     "english": "Tab Header Icons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Iikono mod ngaìn enkabesaado pestaaña",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.tooltip",
@@ -188,8 +188,8 @@
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Etiikeeta bersioon mod ngaìn enkabesaado pestaaña",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
@@ -200,8 +200,8 @@
   {
     "key": "rso.options.tab_header_collapse_mode.name",
     "english": "Tab Header Collapse Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Moodo íxin tsejee enkabesaado pestaaña",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.tooltip",
@@ -230,8 +230,8 @@
   {
     "key": "rso.options.tab_headers.name",
     "english": "Tab Headers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Enkabesaado pestaaña",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.tooltip",
@@ -266,8 +266,8 @@
   {
     "key": "rso.options.tooltip_delay.name",
     "english": "Tooltip Delay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tieempo íxin tsjaagu juakolta",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.tooltip",
@@ -290,7 +290,7 @@
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "Naꞌu",
+    "candidate": "Teema naꞌu",
     "status": "unreviewed_draft"
   },
   {
@@ -302,8 +302,8 @@
   {
     "key": "rso.options.themed_headers_and_labels.name",
     "english": "Themed Headers and Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Enkabesaado kù etiikeeta kuníxin naꞌu teema",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
@@ -314,8 +314,8 @@
   {
     "key": "rso.options.themed_tooltip_borders.name",
     "english": "Themed Tooltip Borders",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Chjenthéè juakolta kuníxin naꞌu teema",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.tooltip",
@@ -326,8 +326,8 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchenchiín juakjamanga thí xraagu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.tooltip",
@@ -350,14 +350,14 @@
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
     "english": "Shift-Scroll Slider Adjustments",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga thí xrantjaxin kuníxin Shift kù juadathu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.tooltip",
     "english": "Allows scrolling over sliders while holding Shift to adjust their values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchentheedu Shift kù nchegathu juadathu ngataꞌá thí xrantjaxin íxin sinchekjamanga juadithéè.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.name",
@@ -374,32 +374,32 @@
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thema juadinchieꞌe kè naꞌí tuyaꞌi thí thjee ni",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.tooltip",
     "english": "Hides options that do not match the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thema juadinchieꞌe kè naꞌí tuyaꞌi thí thjee ni tàꞌà.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thema pestaaña kè naꞌí tuyaꞌi thí thjee ni",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
     "english": "Hides tabs that do not contain options matching the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thema pestaaña kè chúndaꞌa juadinchieꞌe kè tuyaꞌi thí thjee ni tàꞌà.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.name",
     "english": "Disabled Option Visibility",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kexreen xraagu juadinchieꞌe kè danga",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.tooltip",
@@ -422,8 +422,8 @@
   {
     "key": "rso.options.focus_border_mode.name",
     "english": "Focus Border Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Moodo chjenthéè enfooke",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.tooltip",
@@ -434,8 +434,8 @@
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
     "english": "Keyboard Only",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jeꞌu teekala",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.always",
@@ -446,14 +446,14 @@
   {
     "key": "rso.options.focus_border_mode.value.never",
     "english": "Never",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Naꞌa",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.name",
     "english": "Controller Guides",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Juanchendueꞌe íxin kontoroole juatsuntaun",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.tooltip",
@@ -464,8 +464,8 @@
   {
     "key": "rso.options.reset_button_overlay.name",
     "english": "Reset Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Boton thexiꞌín juadithe ngataꞌá juadinchieꞌe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.tooltip",
@@ -476,8 +476,8 @@
   {
     "key": "rso.options.undo_button_overlay.name",
     "english": "Undo Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Boton thexiꞌín juakjamanga ngataꞌá juadinchieꞌe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.tooltip",
@@ -506,20 +506,20 @@
   {
     "key": "rso.options.support_project.tooltip",
     "english": "Opens FlashyReese's Ko-fi page in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Danthjeꞌe paajina Ko-fi íxin FlashyReese ngaìn nabegaado internet diꞌan.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.name",
     "english": "Check out my other projects",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tjaagu jejee proyecto íxin án",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.tooltip",
     "english": "Opens https://flashyreese.me/projects in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Danthjeꞌe https://flashyreese.me/projects ngaìn nabegaado internet diꞌan.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.value.milliseconds",
@@ -536,13 +536,13 @@
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga pantaaya juadinchieꞌe Sodium",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.descriptionTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen with intention of improving UX",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga pantaaya juadinchieꞌe Sodium íxin íchá jían sinchegunda ni.",
+    "status": "unreviewed_draft"
   }
 ]

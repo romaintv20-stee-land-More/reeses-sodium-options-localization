@@ -20,8 +20,8 @@
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌸𐍉 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽 𐌽𐌹 𐌼𐌰𐌲𐌰𐌽 𐌱𐍂𐌿𐌺𐌾𐌰𐌽",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.reset_to_default",
@@ -38,26 +38,26 @@
   {
     "key": "rso.narration.scrollbar.vertical",
     "english": "Vertical scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌻𐌿𐍀𐌾𐌰𐌽𐌳𐍃 𐍃𐍄𐌰𐍆𐍃 𐌹𐌿𐍀 𐌾𐌰𐌷 𐌳𐌰𐌻𐌰𐌸",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.horizontal",
     "english": "Horizontal scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌻𐌿𐍀𐌾𐌰𐌽𐌳𐍃 𐍃𐍄𐌰𐍆𐍃 𐌷𐌻𐌴𐌹𐌳𐌿𐌼𐍉 𐌾𐌰𐌷 𐍄𐌰𐌹𐌷𐍃𐍅𐍉",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍂𐍈𐌰𐌶𐌽𐌰 𐌹𐌿𐍀 𐌰𐌹𐌸𐌸𐌰𐌿 𐌳𐌰𐌻𐌰𐌸 𐍀𐍂𐌰𐌲𐌲𐌰𐌽 𐌳𐌿 𐍅𐌰𐌽𐌳𐌾𐌰𐌽 𐌻𐌰𐌿𐌱",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍂𐍈𐌰𐌶𐌽𐌰 𐌷𐌻𐌴𐌹𐌳𐌿𐌼𐍉 𐌰𐌹𐌸𐌸𐌰𐌿 𐍄𐌰𐌹𐌷𐍃𐍅𐍉 𐍀𐍂𐌰𐌲𐌲𐌰𐌽 𐌳𐌿 𐍅𐌰𐌽𐌳𐌾𐌰𐌽 𐌻𐌰𐌿𐌱",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.toggle",
@@ -140,8 +140,8 @@
   {
     "key": "rso.options.group.general",
     "english": "General",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐌻𐌻𐌰𐌹 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐍉𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.name",
@@ -152,8 +152,8 @@
   {
     "key": "rso.options.enabled.tooltip",
     "english": "Replaces Sodium's options screen with Reese's Sodium Options. When disabled, Sodium's default screen is shown instead. Applying this option reopens the screen.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Reese's Sodium Options 𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌹𐌸 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐍃𐌺𐌰𐌹𐍂𐌼 Sodium. 𐌾𐌰𐌱𐌰𐌹 𐌽𐌹 𐌱𐍂𐌿𐌺𐌾𐌰𐌳𐌰, 𐌱𐌹𐌿𐌷𐍄𐍃 𐍃𐌺𐌰𐌹𐍂𐌼𐍃 Sodium 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌳𐌰. 𐌸𐌹𐌶𐍉𐍃 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹𐍃 𐌱𐍂𐌿𐌺𐌾𐌰𐌽 𐌿𐍃𐌻𐌿𐌺𐌹𐌸 𐍃𐌺𐌰𐌹𐍂𐌼 𐌰𐍆𐍄𐍂𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.appearance",
@@ -164,56 +164,56 @@
   {
     "key": "rso.options.group.behavior",
     "english": "Behavior",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌲𐌰𐌳𐌴𐌸𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.support",
     "english": "Support",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌷𐌹𐌻𐍀𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.name",
     "english": "Tab Header Icons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍄𐌰𐌹𐌺𐌽𐍃 𐌹𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰𐌼",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.tooltip",
     "english": "Controls whether mod icons are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐌸𐌰𐌿 𐌼𐍉𐌳𐌹𐍃 𐍄𐌰𐌹𐌺𐌽𐌰 𐌹𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰𐌼 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌽𐌳𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌰𐌹𐍃 𐍄𐌰𐌹𐌺𐌽𐌰 𐌹𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰𐌼",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
     "english": "Controls whether mod version labels are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐌸𐌰𐌿 𐌼𐍉𐌳𐌹𐍃 𐌿𐍃𐌼𐌴𐍂𐌴𐌹𐌽𐌰𐌹𐍃 𐍄𐌰𐌹𐌺𐌽𐌰 𐌹𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰𐌼 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌽𐌳𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.name",
     "english": "Tab Header Collapse Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌴 𐌲𐌰𐌻𐌿𐌺𐌴𐌹𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.tooltip",
     "english": "Controls how mod tab headers expand and collapse in the sidebar.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐍈𐌰𐌹𐍅𐌰 𐌼𐍉𐌳𐌴 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰 𐌿𐍃𐌻𐌿𐌺𐌰𐌽𐌳𐌰 𐌾𐌰𐌷 𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐌳𐌰 𐌱𐌹 𐍃𐌺𐌰𐌹𐍂𐌼𐌹𐍃 𐌼𐌰𐍂𐌺𐌰𐌹.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌲𐌰𐍅𐌰𐌻𐌹𐌸 𐌺𐌿𐌽𐌹",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
@@ -230,98 +230,98 @@
   {
     "key": "rso.options.tab_headers.name",
     "english": "Tab Headers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.tooltip",
     "english": "Shows mod tab header rows when Tab Header Collapse Mode is set to All Expanded.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌼𐍉𐌳𐌴 𐌽𐌰𐌼𐌽𐌰 𐌸𐌰𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌴 𐌲𐌰𐌻𐌿𐌺𐌴𐌹𐌽𐍃 𐌲𐌰𐍃𐌰𐍄𐌹𐌳𐌰 𐌹𐍃𐍄 𐌳𐌿 𐌰𐌻𐌻 𐌿𐍃𐌻𐌿𐌺𐌰𐌽.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.name",
     "english": "Collapse Single-Page Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌲𐌰𐌻𐌿𐌺𐌰𐌽 𐌺𐌿𐌽𐌾𐌰 𐌰𐌹𐌽𐌹𐍃 𐌻𐌰𐌿𐌱𐌹𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.tooltip",
     "english": "Shows single-page mods as only their tab header instead of also showing a page tab.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌼𐍉𐌳𐌰𐌼 𐌰𐌹𐌽𐌹𐍃 𐌻𐌰𐌿𐌱𐌹𐍃 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌳𐌰 𐌸𐌰𐍄𐌰 𐌽𐌰𐌼𐍉 𐌻𐌰𐌿𐌱𐌹𐍃 𐌸𐌰𐍄𐌰𐌹𐌽𐌴𐌹, 𐌽𐌹 𐌰𐌽𐌸𐌰𐍂 𐌻𐌰𐌿𐍆𐍃.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.name",
     "english": "Collapsible Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌺𐌿𐌽𐌾𐌰 𐌸𐍉𐌴𐌹 𐌼𐌰𐌲𐌿𐌽 𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐌳𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapsible_groups.tooltip",
     "english": "Makes option group headers within a page clickable to collapse or expand the options beneath them.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌻𐌰𐌹𐍄𐌴𐌹 𐍀𐍂𐌰𐌲𐌲𐌰𐌽 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌺𐌿𐌽𐌾𐌴 𐌽𐌰𐌼𐌽𐌰 𐌰𐌽𐌰 𐌻𐌰𐌿𐌱𐌰 𐌳𐌿 𐌲𐌰𐌻𐌿𐌺𐌰𐌽 𐌰𐌹𐌸𐌸𐌰𐌿 𐌿𐍃𐌻𐌿𐌺𐌰𐌽 𐌸𐍉𐍃 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌽𐍃 𐌿𐌽𐌳𐌰𐍂 𐌹𐌼.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.name",
     "english": "Tooltip Delay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌱𐌴𐌹𐌳𐌴𐌹𐌽𐍃 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌹𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.tooltip",
     "english": "Controls how long an option must be hovered before its tooltip is shown.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐍈𐌰𐌽 𐌻𐌰𐌲𐌲𐌰 𐌼𐌴𐌻𐌰 𐍄𐌰𐌹𐌺𐌽𐍃 𐍃𐌺𐌰𐌻 𐍅𐌹𐍃𐌰𐌽 𐌿𐍆𐌰𐍂 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹 𐍆𐌰𐌿𐍂 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌳𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.name",
     "english": "Tooltip Option Identifiers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌽𐌰𐌼𐌽𐌰 𐌹𐌽 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌰𐌼",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌽𐌰𐌼𐌽𐌰 𐌿𐍆𐌰𐍂 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌰𐌼 𐌹𐌶𐌴.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃",
+    "candidate": "𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐌴 𐍆𐍂𐌰𐌿𐌾𐌹𐌽𐌰𐍃𐍃𐌿𐍃",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
     "english": "Controls whether tab buttons, option controls, and tooltip borders use each mod's color theme.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐌸𐌰𐌿 𐌻𐌰𐌿𐌱𐌴 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐍃 𐌾𐌰𐌷 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐍃𐍄𐌹𐌿𐍂𐌹 𐌾𐌰𐌷 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌴 𐌼𐌰𐍂𐌺𐍉𐍃 𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃 𐍈𐌹𐌶𐌿𐌷 𐌼𐍉𐌳𐌹𐍃 𐌱𐍂𐌿𐌺𐌾𐌰𐌽𐌳.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.name",
     "english": "Themed Headers and Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌽𐌰𐌼𐌽𐌰 𐌾𐌰𐌷 𐍄𐌰𐌹𐌺𐌽𐌰 𐌹𐌽 𐌼𐍉𐌳𐌹𐍃 𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
     "english": "Applies each mod's color theme to tab headers, mod icons, and option group labels.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌱𐍂𐌿𐌺𐌹𐌸 𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃 𐍈𐌹𐌶𐌿𐌷 𐌼𐍉𐌳𐌹𐍃 𐌳𐌿 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌰𐌼 𐌾𐌰𐌷 𐌼𐍉𐌳𐌹𐍃 𐍄𐌰𐌹𐌺𐌽𐌰𐌼 𐌾𐌰𐌷 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌺𐌿𐌽𐌾𐌴 𐌽𐌰𐌼𐌽𐌰𐌼.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.name",
     "english": "Themed Tooltip Borders",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌴 𐌼𐌰𐍂𐌺𐍉𐍃 𐌹𐌽 𐌼𐍉𐌳𐌹𐍃 𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_tooltip_borders.tooltip",
     "english": "Applies each mod's color theme to option tooltip borders.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌱𐍂𐌿𐌺𐌹𐌸 𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃 𐍈𐌹𐌶𐌿𐌷 𐌼𐍉𐌳𐌹𐍃 𐌳𐌿 𐌼𐌰𐍂𐌺𐍉𐌼 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌴 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌹𐍃.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.name",
@@ -332,80 +332,80 @@
   {
     "key": "rso.options.reduced_motion.tooltip",
     "english": "Disables animated tab header text scrolling and cursor fading.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐌻𐌰𐌲𐌾𐌹𐌸 𐍅𐌰𐌲𐌾𐌰𐌽 𐌻𐌰𐌿𐌱𐌴 𐌽𐌰𐌼𐌽𐌴 𐌱𐍉𐌺𐍉 𐌾𐌰𐌷 𐍄𐌰𐌹𐌺𐌽𐌹𐍃 𐌻𐌴𐌹𐍄𐌹𐌻 𐌻𐌴𐌹𐍄𐌹𐌻 𐍆𐍂𐌰𐌵𐌹𐍃𐍄𐌽𐌰𐌽.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.name",
     "english": "Reverse Cycling Controls",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌹𐍂𐌸𐌰 𐍅𐌰𐌽𐌳𐌾𐌰𐌽 𐌰𐍆𐍄𐍂𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.tooltip",
     "english": "Allows right-clicking cycling controls to move backward through values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍀𐍂𐌰𐌲𐌲 𐍄𐌰𐌹𐌷𐍃𐍅𐌰𐌽 𐌺𐌽𐌰𐍀𐍀𐌰𐌽 𐌼𐌿𐍃𐌹𐍃 𐌰𐌽𐌰 𐍅𐌰𐌹𐍂𐌸𐍅𐌰𐌽𐌳𐌾𐌰𐌽𐌳𐍃 𐍃𐍄𐌹𐌿𐍂𐌹 𐌳𐌿 𐍆𐌰𐌹𐍂𐌽𐌰𐌽𐌰 𐍅𐌰𐌹𐍂𐌸𐌰 𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌾𐌰𐌽.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
     "english": "Shift-Scroll Slider Adjustments",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌰𐌽 𐍃𐌻𐌿𐍀𐌾𐌰𐌽𐌳𐌹𐌽𐍃 𐍅𐌰𐌹𐍂𐌸𐌰 𐌼𐌹𐌸 Shift 𐌾𐌰𐌷 𐌼𐌿𐍃𐌹𐍃 𐍈𐌰𐌹𐌻𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.tooltip",
     "english": "Allows scrolling over sliders while holding Shift to adjust their values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌾𐌰𐌱𐌰𐌹 𐌱𐌰𐌹𐍂𐌹𐍃 Shift, 𐌼𐌰𐌲𐍄 𐌼𐌿𐍃𐌹𐍃 𐍈𐌰𐌹𐌻𐌰 𐍅𐌰𐌽𐌳𐌾𐌰𐌽 𐌿𐍆𐌰𐍂 𐍃𐌻𐌿𐍀𐌾𐌰𐌽𐌳 𐌳𐌿 𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌰𐌽 𐍅𐌰𐌹𐍂𐌸 𐌹𐍃.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.name",
     "english": "Search Result Limit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌼𐌰𐍂𐌺𐌰 𐍃𐍉𐌺𐌴𐌹𐌽𐌰𐌹𐍃 𐍆𐌿𐌽𐌳𐌰𐌽𐌰𐌼𐌼𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.tooltip",
     "english": "Controls the maximum number of matching options returned by search.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐌷𐍅𐍉 𐌼𐌰𐌽𐌰𐌲𐌰 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐍉𐍃 𐌸𐍉𐌴𐌹 𐍃𐍉𐌺𐌴𐌹𐌽𐌰𐌹 𐌲𐌰𐌻𐌴𐌹𐌺𐍉𐍃 𐍃𐌹𐌽𐌳 𐌼𐌰𐌲𐌿𐌽 𐍆𐌿𐌽𐌳𐌰𐌽𐌰𐌹 𐍅𐌹𐍃𐌰𐌽.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍆𐌹𐌻𐌷𐌰𐌽 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌽𐍃 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌲𐌰𐌻𐌴𐌹𐌺𐍉𐍃 𐍃𐌹𐌽𐌳",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.tooltip",
     "english": "Hides options that do not match the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍆𐌹𐌻𐌷𐌹𐌸 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌽𐍃 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌲𐌰𐌻𐌴𐌹𐌺𐍉𐍃 𐍃𐌹𐌽𐌳 𐌷𐌹𐌼𐌼𐌰 𐍃𐍉𐌺𐌴𐌹𐌽𐌰𐌹.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍆𐌹𐌻𐌷𐌰𐌽 𐌻𐌰𐌿𐌱𐌰 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌲𐌰𐌻𐌴𐌹𐌺𐌰 𐍃𐌹𐌽𐌳",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
     "english": "Hides tabs that do not contain options matching the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍆𐌹𐌻𐌷𐌹𐌸 𐌻𐌰𐌿𐌱𐌰 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌷𐌰𐌱𐌰𐌽𐌳 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌽𐍃 𐌲𐌰𐌻𐌴𐌹𐌺𐍉𐍃 𐌷𐌹𐌼𐌼𐌰 𐍃𐍉𐌺𐌴𐌹𐌽𐌰𐌹.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.name",
     "english": "Disabled Option Visibility",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌹𐌿𐌽𐍃 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌴 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌼𐌰𐌲𐌿𐌽 𐌱𐍂𐌿𐌺𐌰𐌽𐌳𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.tooltip",
     "english": "Controls whether disabled options stay visible or are hidden from option lists.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐌸𐌰𐌿 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐍉𐍃 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌼𐌰𐌲𐌿𐌽 𐌱𐍂𐌿𐌺𐌰𐌽𐌳𐌰 𐍃𐌰𐌹𐌷𐍅𐌰𐌽𐌳𐌰𐌹 𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽𐌳 𐌰𐌹𐌸𐌸𐌰𐌿 𐌰𐍆𐍆𐌿𐌻𐌷𐌰𐌽𐌰𐌹 𐍃𐌹𐌽𐌳.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
@@ -422,14 +422,14 @@
   {
     "key": "rso.options.focus_border_mode.name",
     "english": "Focus Border Mode",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌼𐌰𐍂𐌺𐌰 𐌲𐌰𐍅𐌰𐌻𐌹𐌳𐌹𐍃 𐍃𐍄𐌹𐌿𐍂𐌹𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.tooltip",
     "english": "Controls when keyboard focus borders are drawn around focused controls.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍅𐌰𐌻𐌴𐌹 𐍈𐌰𐌽 𐌼𐌰𐍂𐌺𐌰 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌳𐌰 𐌱𐌹 𐍃𐍄𐌹𐌿𐍂𐌾𐌰𐌼 𐌸𐍉𐌴𐌹 𐌼𐌹𐌸 𐌱𐍉𐌺𐌰𐌱𐌰𐌿𐍂𐌳𐌰 𐌲𐌰𐍅𐌰𐌻𐌹𐌸𐌰 𐍃𐌹𐌽𐌳.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
@@ -452,74 +452,74 @@
   {
     "key": "rso.options.controller_guides.name",
     "english": "Controller Guides",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌰 𐌻𐌴𐌹𐌺𐍃𐍄𐌹𐌿𐍂𐌹𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.tooltip",
     "english": "Shows contextual button hints when using a controller.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐌴 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌰 𐌱𐌹 𐌲𐌰𐌳𐌴𐌳𐌴 𐌸𐌰𐌽 𐌻𐌴𐌹𐌺𐍃𐍄𐌹𐌿𐍂𐌹 𐌱𐍂𐌿𐌺𐌹𐍃.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.name",
     "english": "Reset Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰 𐌿𐍆𐌰𐍂 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.tooltip",
     "english": "Shows the reset-to-default button on options whose current value differs from the default.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰𐌽 𐌹𐌽 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌼 𐌸𐍉𐌶𐌴𐌹 𐍅𐌰𐌹𐍂𐌸𐍃 𐌽𐌹 𐌲𐌰𐌻𐌴𐌹𐌺𐍃 𐌱𐌹𐌿𐌷𐍄𐌰𐌼𐌼𐌰 𐍅𐌰𐌹𐍂𐌸𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.name",
     "english": "Undo Button Overlay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰 𐌿𐍆𐌰𐍂 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.undo_button_overlay.tooltip",
     "english": "Shows an undo button on changed options to restore their applied value.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰𐌽 𐌹𐌽 𐌹𐌽𐌼𐌰𐌹𐌳𐌹𐌳𐌰𐌹𐌼 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌼 𐌳𐌿 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌾𐌰𐌽 𐌱𐍂𐌿𐌺𐌹𐌳𐌰𐌽𐌰 𐍅𐌰𐌹𐍂𐌸.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.name",
     "english": "Always Show Action Buttons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌹𐌽 𐍄𐌴𐌹𐌽𐍉 𐌰𐍄𐌰𐌿𐌲𐌾𐌰𐌽 𐌲𐌰𐌳𐌴𐌸𐌴 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.tooltip",
     "english": "Keeps reset and undo buttons visible when their overlay is enabled, drawing unavailable actions as disabled.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌻𐌴𐍄𐌹𐌸 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹𐍃 𐌾𐌰𐌷 𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐍃 𐌰𐍄𐌰𐌿𐌲𐌹𐌳𐌰𐌽𐍃 𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽 𐌸𐌰𐌽 𐌿𐍆𐌰𐍂𐍅𐌹𐍃𐌰𐌽 𐌹𐌶𐌴 𐌱𐍂𐌿𐌺𐌾𐌰𐌳𐌰. 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐍃 𐌸𐍉𐌴𐌹 𐌽𐌹 𐌼𐌰𐌲𐌿𐌽 𐌱𐍂𐌿𐌺𐌰𐌽𐌳𐌰 𐌰𐍄𐌰𐌿𐌲𐌾𐌹𐌸 𐍃𐍅𐌴 𐌽𐌹 𐌱𐍂𐌿𐌺𐌹𐌳𐌰𐌽𐍃.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.name",
     "english": "Support the project via Ko-fi",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌷𐌹𐌻𐍀𐌰𐌽 𐌸𐌰𐌼𐌼𐌰 𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰 𐌸𐌰𐌹𐍂𐌷 Ko-fi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.tooltip",
     "english": "Opens FlashyReese's Ko-fi page in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌿𐍃𐌻𐌿𐌺𐌹𐌸 FlashyReese 𐌹𐍃 Ko-fi 𐌻𐌰𐌿𐌱 𐌹𐌽 𐌸𐌴𐌹𐌽𐌰𐌼𐌼𐌰 𐍅𐌴𐌱𐍃𐌺𐌰𐌹𐍂𐌼𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.name",
     "english": "Check out my other projects",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌰𐌹𐌷𐍅𐌰𐌽 𐌰𐌽𐌸𐌰𐍂𐌰 𐌼𐌴𐌹𐌽𐌰 𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.tooltip",
     "english": "Opens https://flashyreese.me/projects in your browser.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌿𐍃𐌻𐌿𐌺𐌹𐌸 https://flashyreese.me/projects 𐌹𐌽 𐌸𐌴𐌹𐌽𐌰𐌼𐌼𐌰 𐍅𐌴𐌱𐍃𐌺𐌰𐌹𐍂𐌼𐌰.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.value.milliseconds",
@@ -530,19 +530,19 @@
   {
     "key": "rso.options.value.results",
     "english": "%s results",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s 𐍆𐌿𐌽𐌳𐌰𐌽𐌰",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌹𐌸 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐍃𐌺𐌰𐌹𐍂𐌼 Sodium",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.descriptionTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen with intention of improving UX",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌹𐌸 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐍃𐌺𐌰𐌹𐍂𐌼 Sodium 𐌳𐌿 𐌰𐌶𐌴𐍄𐌹𐌶𐌰𐌱𐌰 𐌱𐍂𐌿𐌺𐌾𐌰𐌽.",
+    "status": "unreviewed_draft"
   }
 ]

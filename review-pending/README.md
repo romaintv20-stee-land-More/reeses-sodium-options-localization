@@ -47,3 +47,11 @@ References:
 - https://eldamo.org/content/vocabulary-indexes/vocabulary-words-nq.html
 - https://www.eldamo.org/content/neologism-indexes/neologisms-nq.html
 Only individual lexical meanings were consulted; neither source establishes correctness of the full sentences.
+
+## Review pass 47
+Tzotzil and Neo-Gothic now have candidate coverage of all 91 keys, not linguistically verified. The Ngigua/Popoloca candidate set has been expanded using the respective verified Minecraft 26.4 locale for interface vocabulary. Tzotzil contains tentative Spanish technical borrowings and grammatical constructions; Neo-Gothic contains reconstructed technical terminology and potentially incorrect inflections. Neither should be presented as a faithful translation without specialist review. Ngigua remains incomplete, and blank entries are intentional. All six review queues remain separate from the distributable assets.
+References for lexical research:
+- https://repository.si.edu/items/318b5c11-94f8-46c6-a6ae-767cf580d5a5
+- https://repository.si.edu/items/a70be555-6352-4213-8f43-d0587d012c91
+- https://airushimmadaga.wordpress.com/dictionary-english-gothic/
+The Gothic dictionary marks reconstructed forms, including the modern word for screen. These lexical sources are not sentence-level validation. The Tzotzil dictionary records a specific variety; the Minecraft locale's dialect and terminology must be reviewed separately. No third-party dictionary files are copied into runtime assets.
