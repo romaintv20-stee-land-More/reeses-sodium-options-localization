@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.jar
+*.zip
+upstream/neoforge-languages.json
+.github-sync/
+build/
+run/
+.gradle/

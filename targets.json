@@ -1,0 +1,24 @@
+[
+  {
+    "mc": "26.4",
+    "loader": "fabric",
+    "version": "mc26.4-2.2.9+fabric",
+    "id": "Yswi3f0r",
+    "type": "release",
+    "filename": "reeses-sodium-options-fabric-2.2.9+mc26.4.jar",
+    "sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df",
+    "keys": 91,
+    "official_locales": 18
+  },
+  {
+    "mc": "26.4",
+    "loader": "neoforge",
+    "version": "mc26.4-2.2.9+neoforge",
+    "id": "jLDjAA5K",
+    "type": "release",
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc26.4.jar",
+    "sha512": "d360ff64dd869fc142bd58b2aecb7e3390d8c088f3863b6deff26ed817ecd9852bda5669f0d9c7dc9ab486ff275df4316df7aaf63b7400d3903f86ce1d71efcc",
+    "keys": 91,
+    "official_locales": 18
+  }
+]

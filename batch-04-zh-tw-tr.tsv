@@ -1,0 +1,91 @@
+0|搜尋選項……|Seçenekleri ara…
+1|已收合|daraltılmış
+2|已展開|genişletilmiş
+3|此選項無法使用|Bu seçenek kullanılamıyor
+4|將 %s 重設為預設值|%s varsayılan değerine sıfırla
+5|復原對 %s 的變更|%s değişikliklerini geri al
+6|垂直捲動軸|Dikey kaydırma çubuğu
+7|水平捲動軸|Yatay kaydırma çubuğu
+8|按上或下方向鍵捲動|Kaydırmak için Yukarı veya Aşağı tuşuna bas
+9|按左或右方向鍵捲動|Kaydırmak için Sol veya Sağ tuşuna bas
+10|切換|Değiştir
+11|下一個值|Sonraki değer
+12|調整數值|Değeri ayarla
+13|完成|Bitti
+14|編輯滑桿數值|Kaydırıcı değerini düzenle
+15|編輯|Düzenle
+16|展開|Genişlet
+17|收合|Daralt
+18|重設|Sıfırla
+19|復原|Geri al
+20|上一個分頁|Önceki sekme
+21|下一個分頁|Sonraki sekme
+22|Reese's Sodium Options|Reese's Sodium Options
+23|一般|Genel
+24|啟用 Reese's Sodium Options|Reese's Sodium Options'ı etkinleştir
+25|將 Sodium 的選項畫面替換為 Reese's Sodium Options。停用時會顯示 Sodium 預設的畫面。套用此選項後會重新開啟畫面。|Sodium'un seçenek ekranını Reese's Sodium Options ile değiştirir. Devre dışı bırakıldığında Sodium'un varsayılan ekranı gösterilir. Bu seçeneği uygulamak ekranı yeniden açar.
+26|外觀|Görünüm
+27|行為|Davranış
+28|贊助|Destek
+29|分頁標題圖示|Sekme başlığı simgeleri
+30|控制分頁標題是否顯示模組圖示。|Mod simgelerinin sekme başlıklarında gösterilip gösterilmeyeceğini belirler.
+31|分頁標題版本標籤|Sekme başlığı sürüm etiketleri
+32|控制分頁標題是否顯示模組版本。|Mod sürüm etiketlerinin sekme başlıklarında gösterilip gösterilmeyeceğini belirler.
+33|分頁標題收合模式|Sekme başlığı daraltma modu
+34|控制側邊欄中的模組分頁標題如何展開及收合。|Kenar çubuğundaki mod sekme başlıklarının nasıl genişletilip daraltılacağını belirler.
+35|選取的群組|Seçili grup
+36|全部展開|Tümü genişletilmiş
+37|手動|Elle
+38|分頁標題|Sekme başlıkları
+39|分頁標題收合模式設為「全部展開」時，顯示模組分頁標題列。|Daraltma modu Tümü genişletilmiş olarak ayarlandığında mod sekme başlığı satırlarını gösterir.
+40|收合單頁群組|Tek sayfalı grupları daralt
+41|單頁模組只顯示其分頁標題，而不另外顯示頁面分頁。|Tek sayfalı modları ek bir sayfa sekmesi yerine yalnızca sekme başlığıyla gösterir.
+42|可收合群組|Daraltılabilir gruplar
+43|允許點擊頁面內的選項群組標題，以收合或展開下方的選項。|Sayfadaki seçenek grubu başlıklarına tıklayarak altlarındaki seçeneklerin daraltılıp genişletilmesini sağlar.
+44|提示框延遲|Araç ipucu gecikmesi
+45|控制游標停留在選項上多久才會顯示提示框。|Bir seçeneğin araç ipucu gösterilmeden önce imlecin üzerinde ne kadar kalması gerektiğini belirler.
+46|提示框顯示選項識別碼|Araç ipuçlarında seçenek kimlikleri
+47|在選項提示框頂端顯示選項識別碼。|Seçenek kimliklerini araç ipuçlarının üst kısmında gösterir.
+48|色彩主題|Renk temaları
+49|控制分頁按鈕、選項控制項和提示框邊框是否使用各模組的色彩主題。|Sekme düğmelerinin, seçenek denetimlerinin ve araç ipucu kenarlıklarının her modun renk temasını kullanıp kullanmayacağını belirler.
+50|套用主題的標題和標籤|Temalı başlıklar ve etiketler
+51|將各模組的色彩主題套用至分頁標題、模組圖示和選項群組標籤。|Her modun renk temasını sekme başlıklarına, mod simgelerine ve seçenek grubu etiketlerine uygular.
+52|套用主題的提示框邊框|Temalı araç ipucu kenarlıkları
+53|將各模組的色彩主題套用至其選項提示框邊框。|Her modun renk temasını kendi seçeneklerinin araç ipucu kenarlıklarına uygular.
+54|減少動態效果|Azaltılmış hareket
+55|停用分頁標題文字的捲動動畫及游標淡入淡出效果。|Sekme başlığı metninin hareketli kaymasını ve imlecin solma efektini devre dışı bırakır.
+56|反向循環切換選項值|Değerleri ters yönde döndür
+57|允許在循環切換控制項上按右鍵，以切換至前一個值。|Döngüsel denetimlere sağ tıklayarak değerler arasında geriye doğru ilerlemeyi sağlar.
+58|Shift 加滾輪調整滑桿|Shift ve kaydırma ile kaydırıcı ayarı
+59|允許按住 Shift 並在滑桿上滾動滑鼠滾輪來調整數值。|Shift basılıyken kaydırıcı üzerinde fare tekerleğini döndürerek değerini ayarlamayı sağlar.
+60|搜尋結果上限|Arama sonucu sınırı
+61|控制搜尋傳回的相符選項數量上限。|Aramanın döndürebileceği en fazla eşleşen seçenek sayısını belirler.
+62|隱藏不相符的選項|Eşleşmeyen seçenekleri gizle
+63|隱藏與目前搜尋條件不相符的選項。|Geçerli arama sorgusuyla eşleşmeyen seçenekleri gizler.
+64|隱藏不相符的分頁|Eşleşmeyen sekmeleri gizle
+65|隱藏不含任何與目前搜尋條件相符選項的分頁。|Geçerli arama sorgusuyla eşleşen seçenek içermeyen sekmeleri gizler.
+66|停用選項的可見性|Devre dışı seçeneklerin görünürlüğü
+67|控制停用的選項是否保留在選項清單中，或從清單隱藏。|Devre dışı seçeneklerin seçenek listelerinde görünür kalmasını veya gizlenmesini belirler.
+68|顯示|Göster
+69|隱藏|Gizle
+70|焦點邊框模式|Odak kenarlığı modu
+71|控制何時在取得焦點的控制項周圍繪製鍵盤焦點邊框。|Odaklanan denetimlerin çevresine klavye odak kenarlığının ne zaman çizileceğini belirler.
+72|僅使用鍵盤時|Yalnızca klavye
+73|一律|Her zaman
+74|永不|Hiçbir zaman
+75|控制器按鍵提示|Kontrolcü kılavuzları
+76|使用控制器時，顯示與目前情境相關的按鍵提示。|Kontrolcü kullanılırken bağlama göre düğme ipuçları gösterir.
+77|疊加重設按鈕|Sıfırlama düğmesi katmanı
+78|在目前值與預設值不同的選項上，顯示重設為預設值的按鈕。|Geçerli değeri varsayılan değerden farklı olan seçeneklerde varsayılana sıfırlama düğmesini gösterir.
+79|疊加復原按鈕|Geri alma düğmesi katmanı
+80|在已變更的選項上顯示復原按鈕，以還原已套用的值。|Değiştirilen seçeneklerde uygulanan değeri geri yüklemek için geri alma düğmesini gösterir.
+81|一律顯示操作按鈕|İşlem düğmelerini her zaman göster
+82|啟用疊加按鈕時，一律顯示重設和復原按鈕，並將不可使用的操作顯示為停用狀態。|Katman etkinleştirildiğinde sıfırlama ve geri alma düğmelerini görünür tutar, kullanılamayan işlemleri devre dışı olarak gösterir.
+83|透過 Ko-fi 贊助此專案|Projeyi Ko-fi üzerinden destekle
+84|在瀏覽器中開啟 FlashyReese 的 Ko-fi 頁面。|Tarayıcıda FlashyReese'in Ko-fi sayfasını açar.
+85|看看我的其他專案|Diğer projelerime göz at
+86|在瀏覽器中開啟 https://flashyreese.me/projects。|Tarayıcıda https://flashyreese.me/projects adresini açar.
+87|%s 毫秒|%s ms
+88|%s 個結果|%s sonuç
+89|取代 Sodium 的選項畫面|Sodium'un seçenek ekranını değiştirir
+90|取代 Sodium 的選項畫面，旨在改善使用者體驗。|Kullanıcı deneyimini iyileştirmek amacıyla Sodium'un seçenek ekranını değiştirir.

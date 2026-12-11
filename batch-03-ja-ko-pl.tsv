@@ -1,0 +1,91 @@
+0|設定を検索…|설정 검색…|Szukaj opcji…
+1|折りたたみ済み|접힘|zwinięte
+2|展開済み|펼쳐짐|rozwinięte
+3|この設定は利用できません|이 설정은 사용할 수 없습니다|Ta opcja jest niedostępna
+4|%sを既定値に戻す|%s을(를) 기본값으로 되돌리기|Przywróć domyślną wartość %s
+5|%sの変更を取り消す|%s 변경 사항 실행 취소|Cofnij zmiany opcji %s
+6|縦スクロールバー|세로 스크롤 막대|Pionowy pasek przewijania
+7|横スクロールバー|가로 스크롤 막대|Poziomy pasek przewijania
+8|上または下キーでスクロール|위쪽 또는 아래쪽 화살표 키로 스크롤|Naciśnij strzałkę w górę lub w dół, aby przewinąć
+9|左または右キーでスクロール|왼쪽 또는 오른쪽 화살표 키로 스크롤|Naciśnij strzałkę w lewo lub w prawo, aby przewinąć
+10|切り替え|전환|Przełącz
+11|次の値|다음 값|Następna wartość
+12|値を調整|값 조정|Dostosuj wartość
+13|完了|완료|Gotowe
+14|スライダーの値を編集|슬라이더 값 편집|Edytuj wartość suwaka
+15|編集|편집|Edytuj
+16|展開|펼치기|Rozwiń
+17|折りたたむ|접기|Zwiń
+18|リセット|초기화|Resetuj
+19|元に戻す|실행 취소|Cofnij
+20|前のタブ|이전 탭|Poprzednia karta
+21|次のタブ|다음 탭|Następna karta
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|一般|일반|Ogólne
+24|Reese's Sodium Optionsを有効化|Reese's Sodium Options 활성화|Włącz Reese's Sodium Options
+25|Sodiumの設定画面をReese's Sodium Optionsに置き換えます。無効にするとSodiumの既定の画面が表示されます。この設定を適用すると画面が開き直されます。|Sodium의 설정 화면을 Reese's Sodium Options로 대체합니다. 비활성화하면 Sodium의 기본 화면이 표시됩니다. 이 설정을 적용하면 화면을 다시 엽니다.|Zastępuje ekran opcji Sodium ekranem Reese's Sodium Options. Po wyłączeniu wyświetlany jest domyślny ekran Sodium. Zastosowanie tej opcji powoduje ponowne otwarcie ekranu.
+26|外観|모양|Wygląd
+27|動作|동작|Zachowanie
+28|支援|후원|Wsparcie
+29|タブ見出しのアイコン|탭 머리글 아이콘|Ikony w nagłówkach kart
+30|タブ見出しにModのアイコンを表示するかどうかを設定します。|탭 머리글에 모드 아이콘을 표시할지 설정합니다.|Określa, czy ikony modów są wyświetlane w nagłówkach kart.
+31|タブ見出しのバージョン表示|탭 머리글 버전 표시|Wersje w nagłówkach kart
+32|タブ見出しにModのバージョンを表示するかどうかを設定します。|탭 머리글에 모드 버전을 표시할지 설정합니다.|Określa, czy wersje modów są wyświetlane w nagłówkach kart.
+33|タブ見出しの折りたたみモード|탭 머리글 접기 모드|Tryb zwijania nagłówków kart
+34|サイドバーでModのタブ見出しを展開・折りたたむ方法を設定します。|사이드바에서 모드 탭 머리글을 펼치고 접는 방식을 설정합니다.|Określa sposób rozwijania i zwijania nagłówków kart modów na pasku bocznym.
+35|選択中のグループ|선택한 그룹|Wybrana grupa
+36|すべて展開|모두 펼치기|Wszystkie rozwinięte
+37|手動|수동|Ręcznie
+38|タブ見出し|탭 머리글|Nagłówki kart
+39|折りたたみモードが「すべて展開」の場合にModのタブ見出し行を表示します。|접기 모드가 모두 펼치기로 설정된 경우 모드 탭 머리글 행을 표시합니다.|Wyświetla wiersze nagłówków modów, gdy tryb zwijania jest ustawiony na Wszystkie rozwinięte.
+40|1ページのグループを折りたたむ|단일 페이지 그룹 접기|Zwijaj grupy jednostronicowe
+41|ページが1つだけのModは、ページタブを追加せず、タブ見出しのみを表示します。|페이지가 하나뿐인 모드는 페이지 탭을 추가로 표시하지 않고 탭 머리글만 표시합니다.|W przypadku modów z jedną stroną wyświetla tylko ich nagłówek zamiast dodatkowej karty strony.
+42|折りたたみ可能なグループ|접을 수 있는 그룹|Zwijane grupy
+43|ページ内の設定グループの見出しをクリックして、下にある設定を折りたたんだり展開したりできるようにします。|페이지 내 설정 그룹의 머리글을 클릭하여 아래 설정을 접거나 펼칠 수 있게 합니다.|Umożliwia klikanie nagłówków grup opcji na stronie, aby zwijać lub rozwijać znajdujące się pod nimi opcje.
+44|ツールチップの表示遅延|툴팁 지연 시간|Opóźnienie podpowiedzi
+45|設定にカーソルを合わせてからツールチップが表示されるまでの時間を設定します。|설정에 마우스를 올린 후 툴팁이 표시되기까지 걸리는 시간을 설정합니다.|Określa czas, przez jaki kursor musi znajdować się nad opcją, zanim pojawi się jej podpowiedź.
+46|ツールチップに設定IDを表示|툴팁에 설정 식별자 표시|Identyfikatory opcji w podpowiedziach
+47|設定のツールチップ上部に設定IDを表示します。|설정 툴팁 상단에 설정 식별자를 표시합니다.|Wyświetla identyfikatory opcji w górnej części ich podpowiedzi.
+48|カラーテーマ|색상 테마|Motywy kolorystyczne
+49|タブボタン、設定の操作部品、ツールチップの枠に各Modのカラーテーマを使用するかどうかを設定します。|탭 버튼, 설정 조작 요소 및 툴팁 테두리에 각 모드의 색상 테마를 사용할지 설정합니다.|Określa, czy przyciski kart, elementy sterujące i obramowania podpowiedzi korzystają z motywu kolorystycznego danego moda.
+50|テーマ付きの見出しとラベル|테마가 적용된 머리글 및 라벨|Nagłówki i etykiety w kolorze motywu
+51|各Modのカラーテーマをタブ見出し、Modアイコン、設定グループのラベルに適用します。|각 모드의 색상 테마를 탭 머리글, 모드 아이콘 및 설정 그룹 라벨에 적용합니다.|Stosuje motyw kolorystyczny każdego moda do nagłówków kart, ikon modów i etykiet grup opcji.
+52|テーマ付きのツールチップ枠|테마가 적용된 툴팁 테두리|Obramowania podpowiedzi w kolorze motywu
+53|各Modのカラーテーマをその設定のツールチップ枠に適用します。|각 모드의 색상 테마를 해당 설정의 툴팁 테두리에 적용합니다.|Stosuje motyw kolorystyczny każdego moda do obramowań podpowiedzi jego opcji.
+54|動きを減らす|동작 줄이기|Ograniczony ruch
+55|タブ見出しの文字スクロールアニメーションとカーソルのフェードを無効にします。|탭 머리글 텍스트의 스크롤 애니메이션과 커서의 페이드 효과를 비활성화합니다.|Wyłącza animowane przewijanie tekstu nagłówków kart oraz zanikanie kursora.
+56|選択肢を逆順に切り替える|값 순환 방향 반전|Odwrócone przełączanie wartości
+57|値を順番に切り替える操作部品を右クリックして、前の値に戻れるようにします。|순환형 조작 요소를 마우스 오른쪽 버튼으로 클릭하여 이전 값으로 돌아갈 수 있게 합니다.|Umożliwia kliknięcie prawym przyciskiem myszy elementów cyklicznych, aby przełączać wartości w odwrotnej kolejności.
+58|Shift＋スクロールでスライダー調整|Shift와 스크롤로 슬라이더 조정|Regulacja suwaków za pomocą Shift i przewijania
+59|Shiftキーを押しながらスライダー上でスクロールして値を調整できるようにします。|Shift 키를 누른 채 슬라이더 위에서 스크롤하여 값을 조정할 수 있게 합니다.|Umożliwia zmianę wartości suwaków kółkiem myszy przy przytrzymanym klawiszu Shift.
+60|検索結果の上限|검색 결과 제한|Limit wyników wyszukiwania
+61|検索で返される一致した設定の最大数を設定します。|검색 결과로 반환되는 일치하는 설정의 최대 개수를 설정합니다.|Określa maksymalną liczbę pasujących opcji zwracanych przez wyszukiwanie.
+62|一致しない設定を非表示|일치하지 않는 설정 숨기기|Ukryj niepasujące opcje
+63|現在の検索条件に一致しない設定を非表示にします。|현재 검색어와 일치하지 않는 설정을 숨깁니다.|Ukrywa opcje, które nie pasują do bieżącego zapytania.
+64|一致しないタブを非表示|일치하지 않는 탭 숨기기|Ukryj niepasujące karty
+65|現在の検索条件に一致する設定を含まないタブを非表示にします。|현재 검색어와 일치하는 설정이 없는 탭을 숨깁니다.|Ukrywa karty, które nie zawierają opcji pasujących do bieżącego zapytania.
+66|無効な設定の表示|비활성화된 설정의 표시 여부|Widoczność wyłączonych opcji
+67|無効な設定を設定一覧に表示したままにするか、非表示にするかを設定します。|비활성화된 설정을 목록에 계속 표시할지 숨길지 설정합니다.|Określa, czy wyłączone opcje pozostają widoczne, czy są ukrywane na listach opcji.
+68|表示|표시|Widoczne
+69|非表示|숨김|Ukryte
+70|フォーカス枠の表示モード|포커스 테두리 모드|Tryb obramowania fokusu
+71|フォーカスされた操作部品の周囲にキーボードフォーカス枠を描画する条件を設定します。|포커스된 조작 요소 주위에 키보드 포커스 테두리를 표시할 조건을 설정합니다.|Określa, kiedy wokół aktywnych elementów sterujących rysowane jest obramowanie fokusu klawiatury.
+72|キーボード使用時のみ|키보드 사용 시에만|Tylko klawiatura
+73|常に|항상|Zawsze
+74|表示しない|표시 안 함|Nigdy
+75|コントローラーガイド|컨트롤러 안내|Podpowiedzi kontrolera
+76|コントローラーの使用中に状況に応じたボタンの案内を表示します。|컨트롤러를 사용할 때 상황에 맞는 버튼 안내를 표시합니다.|Wyświetla kontekstowe podpowiedzi przycisków podczas korzystania z kontrolera.
+77|リセットボタンのオーバーレイ|초기화 버튼 오버레이|Nakładka przycisku resetowania
+78|現在の値が既定値と異なる設定に、既定値へ戻すボタンを表示します。|현재 값이 기본값과 다른 설정에 기본값 복원 버튼을 표시합니다.|Wyświetla przycisk przywracania wartości domyślnej przy opcjach, których bieżąca wartość różni się od domyślnej.
+79|取り消しボタンのオーバーレイ|실행 취소 버튼 오버레이|Nakładka przycisku cofania
+80|変更した設定に取り消しボタンを表示し、適用済みの値に戻せるようにします。|변경된 설정에 실행 취소 버튼을 표시하여 적용된 값으로 되돌릴 수 있게 합니다.|Wyświetla przycisk cofania przy zmienionych opcjach, aby przywrócić ich zastosowaną wartość.
+81|操作ボタンを常に表示|작업 버튼 항상 표시|Zawsze pokazuj przyciski akcji
+82|オーバーレイが有効な場合にリセットと取り消しボタンを常に表示し、実行できない操作は無効な状態で表示します。|오버레이가 활성화되어 있으면 초기화 및 실행 취소 버튼을 계속 표시하며, 사용할 수 없는 작업은 비활성화된 상태로 표시합니다.|Utrzymuje widoczność przycisków resetowania i cofania, gdy ich nakładka jest włączona, a niedostępne akcje wyświetla jako nieaktywne.
+83|Ko-fiでプロジェクトを支援|Ko-fi에서 프로젝트 후원|Wesprzyj projekt przez Ko-fi
+84|ブラウザーでFlashyReeseのKo-fiページを開きます。|브라우저에서 FlashyReese의 Ko-fi 페이지를 엽니다.|Otwiera stronę Ko-fi FlashyReese w przeglądarce.
+85|他のプロジェクトを見る|다른 프로젝트 둘러보기|Zobacz moje inne projekty
+86|ブラウザーでhttps://flashyreese.me/projectsを開きます。|브라우저에서 https://flashyreese.me/projects 페이지를 엽니다.|Otwiera https://flashyreese.me/projects w przeglądarce.
+87|%s ms|%s ms|%s ms
+88|%s件の結果|결과 %s개|Liczba wyników: %s
+89|Sodiumの設定画面を置き換えます|Sodium의 설정 화면을 대체합니다|Zastępuje ekran opcji Sodium
+90|ユーザー体験の向上を目的としてSodiumの設定画面を置き換えます。|사용자 경험을 개선하기 위해 Sodium의 설정 화면을 대체합니다.|Zastępuje ekran opcji Sodium, aby poprawić komfort użytkowania.

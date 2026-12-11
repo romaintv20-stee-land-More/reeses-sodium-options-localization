@@ -1,0 +1,91 @@
+0|Pesquisar opções…|Поиск настроек…|Opties zoeken…
+1|recolhido|свёрнуто|ingeklapt
+2|expandido|развёрнуто|uitgeklapt
+3|Esta opção está indisponível|Эта настройка недоступна|Deze optie is niet beschikbaar
+4|Restaurar o valor padrão de %s|Сбросить %s до значения по умолчанию|%s terugzetten naar standaardwaarde
+5|Desfazer alterações em %s|Отменить изменения %s|Wijzigingen aan %s ongedaan maken
+6|Barra de rolagem vertical|Вертикальная полоса прокрутки|Verticale schuifbalk
+7|Barra de rolagem horizontal|Горизонтальная полоса прокрутки|Horizontale schuifbalk
+8|Pressione Cima ou Baixo para rolar|Нажмите стрелку вверх или вниз для прокрутки|Druk op Omhoog of Omlaag om te scrollen
+9|Pressione Esquerda ou Direita para rolar|Нажмите стрелку влево или вправо для прокрутки|Druk op Links of Rechts om te scrollen
+10|Alternar|Переключить|Omschakelen
+11|Próximo valor|Следующее значение|Volgende waarde
+12|Ajustar valor|Настроить значение|Waarde aanpassen
+13|Concluído|Готово|Gereed
+14|Editar valor do controle deslizante|Изменить значение ползунка|Schuifregelaarwaarde bewerken
+15|Editar|Изменить|Bewerken
+16|Expandir|Развернуть|Uitklappen
+17|Recolher|Свернуть|Inklappen
+18|Restaurar|Сбросить|Herstellen
+19|Desfazer|Отменить|Ongedaan maken
+20|Aba anterior|Предыдущая вкладка|Vorig tabblad
+21|Próxima aba|Следующая вкладка|Volgend tabblad
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Geral|Общие|Algemeen
+24|Ativar Reese's Sodium Options|Включить Reese's Sodium Options|Reese's Sodium Options inschakelen
+25|Substitui a tela de opções do Sodium pela do Reese's Sodium Options. Quando desativada, exibe a tela padrão do Sodium. Aplicar esta opção reabre a tela.|Заменяет экран настроек Sodium экраном Reese's Sodium Options. При отключении отображается стандартный экран Sodium. Применение этой настройки повторно открывает экран.|Vervangt het optiescherm van Sodium door Reese's Sodium Options. Wanneer uitgeschakeld, wordt het standaardscherm van Sodium weergegeven. Het toepassen van deze optie opent het scherm opnieuw.
+26|Aparência|Внешний вид|Uiterlijk
+27|Comportamento|Поведение|Gedrag
+28|Apoio|Поддержка|Ondersteuning
+29|Ícones nos cabeçalhos das abas|Значки в заголовках вкладок|Pictogrammen in tabbladkoppen
+30|Controla se os ícones dos mods são exibidos nos cabeçalhos das abas.|Определяет, отображаются ли значки модов в заголовках вкладок.|Bepaalt of modpictogrammen in tabbladkoppen worden weergegeven.
+31|Versões nos cabeçalhos das abas|Версии в заголовках вкладок|Versies in tabbladkoppen
+32|Controla se as versões dos mods são exibidas nos cabeçalhos das abas.|Определяет, отображаются ли версии модов в заголовках вкладок.|Bepaalt of modversies in tabbladkoppen worden weergegeven.
+33|Modo de recolhimento dos cabeçalhos|Режим сворачивания заголовков вкладок|Inklapmodus van tabbladkoppen
+34|Controla como os cabeçalhos das abas dos mods são expandidos e recolhidos na barra lateral.|Определяет, как разворачиваются и сворачиваются заголовки вкладок модов на боковой панели.|Bepaalt hoe tabbladkoppen van mods in de zijbalk worden uit- en ingeklapt.
+35|Grupo selecionado|Выбранная группа|Geselecteerde groep
+36|Todos expandidos|Все развёрнуты|Alles uitgeklapt
+37|Manual|Вручную|Handmatig
+38|Cabeçalhos das abas|Заголовки вкладок|Tabbladkoppen
+39|Exibe as linhas de cabeçalho dos mods quando o modo de recolhimento está definido como Todos expandidos.|Показывает строки заголовков модов, когда установлен режим «Все развёрнуты».|Toont de kopregels van mods wanneer de inklapmodus is ingesteld op Alles uitgeklapt.
+40|Recolher grupos de uma única página|Сворачивать одностраничные группы|Groepen met één pagina inklappen
+41|Para mods com uma única página, exibe apenas o cabeçalho, sem uma aba adicional para a página.|Для модов с одной страницей отображает только их заголовок без отдельной вкладки страницы.|Toont voor mods met één pagina alleen hun tabbladkop in plaats van ook een paginatabblad.
+42|Grupos recolhíveis|Сворачиваемые группы|Inklapbare groepen
+43|Permite clicar nos cabeçalhos dos grupos de opções de uma página para recolher ou expandir as opções abaixo deles.|Позволяет нажимать заголовки групп настроек на странице, чтобы сворачивать и разворачивать расположенные под ними настройки.|Maakt de koppen van optiegroepen op een pagina aanklikbaar om de onderliggende opties in of uit te klappen.
+44|Atraso das dicas|Задержка подсказок|Vertraging van tooltips
+45|Controla por quanto tempo o ponteiro deve permanecer sobre uma opção antes que sua dica seja exibida.|Определяет, сколько времени указатель должен находиться над настройкой до появления подсказки.|Bepaalt hoelang de aanwijzer boven een optie moet blijven voordat de tooltip verschijnt.
+46|Identificadores de opções nas dicas|Идентификаторы настроек в подсказках|Optie-ID's in tooltips
+47|Exibe os identificadores das opções na parte superior de suas dicas.|Показывает идентификаторы настроек в верхней части подсказок.|Toont optie-ID's bovenaan de tooltips.
+48|Temas de cores|Цветовые темы|Kleurthema's
+49|Controla se os botões das abas, os controles de opções e as bordas das dicas usam o tema de cores de cada mod.|Определяет, используют ли кнопки вкладок, элементы управления и рамки подсказок цветовую тему соответствующего мода.|Bepaalt of tabbladknoppen, optiebedieningselementen en tooltipranden het kleurthema van elke mod gebruiken.
+50|Cabeçalhos e rótulos temáticos|Тематические заголовки и подписи|Koppen en labels in themakleur
+51|Aplica o tema de cores de cada mod aos cabeçalhos das abas, ícones dos mods e rótulos dos grupos de opções.|Применяет цветовую тему каждого мода к заголовкам вкладок, значкам модов и подписям групп настроек.|Past het kleurthema van elke mod toe op tabbladkoppen, modpictogrammen en labels van optiegroepen.
+52|Bordas temáticas das dicas|Тематические рамки подсказок|Tooltipranden in themakleur
+53|Aplica o tema de cores de cada mod às bordas das dicas de suas opções.|Применяет цветовую тему каждого мода к рамкам подсказок его настроек.|Past het kleurthema van elke mod toe op de randen van de tooltips van zijn opties.
+54|Movimento reduzido|Уменьшение анимации|Minder beweging
+55|Desativa a rolagem animada do texto dos cabeçalhos das abas e o esmaecimento do cursor.|Отключает анимированную прокрутку текста заголовков вкладок и плавное исчезновение курсора.|Schakelt geanimeerd scrollen van tekst in tabbladkoppen en het vervagen van de cursor uit.
+56|Inverter a alternância de valores|Обратное переключение значений|Waarden in omgekeerde volgorde doorlopen
+57|Permite clicar com o botão direito nos controles cíclicos para percorrer os valores em ordem inversa.|Позволяет щёлкать правой кнопкой мыши по циклическим элементам управления для переключения значений в обратном порядке.|Maakt het mogelijk met de rechtermuisknop op cyclische bedieningselementen te klikken om waarden in omgekeerde volgorde te doorlopen.
+58|Ajustar controles deslizantes com Shift e rolagem|Настройка ползунков с Shift и колёсиком|Schuifregelaars aanpassen met Shift en scrollen
+59|Permite rolar sobre os controles deslizantes enquanto Shift está pressionado para ajustar seus valores.|Позволяет менять значения ползунков колёсиком мыши при удержании Shift.|Maakt het mogelijk boven schuifregelaars te scrollen terwijl Shift ingedrukt is om hun waarden aan te passen.
+60|Limite de resultados da pesquisa|Ограничение результатов поиска|Limiet voor zoekresultaten
+61|Controla o número máximo de opções correspondentes retornadas pela pesquisa.|Определяет максимальное количество подходящих настроек в результатах поиска.|Bepaalt het maximale aantal overeenkomende opties dat de zoekopdracht teruggeeft.
+62|Ocultar opções não correspondentes|Скрывать неподходящие настройки|Niet-overeenkomende opties verbergen
+63|Oculta as opções que não correspondem à pesquisa atual.|Скрывает настройки, которые не соответствуют текущему поисковому запросу.|Verbergt opties die niet overeenkomen met de huidige zoekopdracht.
+64|Ocultar abas não correspondentes|Скрывать неподходящие вкладки|Niet-overeenkomende tabbladen verbergen
+65|Oculta as abas que não contêm opções correspondentes à pesquisa atual.|Скрывает вкладки, в которых нет настроек, соответствующих текущему запросу.|Verbergt tabbladen die geen opties bevatten die overeenkomen met de huidige zoekopdracht.
+66|Visibilidade de opções desativadas|Видимость отключённых настроек|Zichtbaarheid van uitgeschakelde opties
+67|Controla se as opções desativadas permanecem visíveis ou são ocultadas das listas de opções.|Определяет, остаются ли отключённые настройки видимыми или скрываются из списков настроек.|Bepaalt of uitgeschakelde opties zichtbaar blijven of uit optielijsten worden verborgen.
+68|Exibidas|Отображать|Weergegeven
+69|Ocultas|Скрывать|Verborgen
+70|Modo da borda de foco|Режим рамки фокуса|Focusrandmodus
+71|Controla quando as bordas de foco do teclado são desenhadas ao redor dos controles em foco.|Определяет, когда вокруг элементов управления в фокусе отображаются рамки клавиатурного фокуса.|Bepaalt wanneer de toetsenbordfocusrand rond bedieningselementen met focus wordt weergegeven.
+72|Somente teclado|Только клавиатура|Alleen toetsenbord
+73|Sempre|Всегда|Altijd
+74|Nunca|Никогда|Nooit
+75|Guias de controle|Подсказки для контроллера|Controllerhints
+76|Exibe dicas contextuais de botões ao usar um controle.|Показывает контекстные подсказки кнопок при использовании контроллера.|Toont contextafhankelijke knophints bij gebruik van een controller.
+77|Botão de restauração sobreposto|Наложенная кнопка сброса|Overlay met herstelknop
+78|Exibe o botão de restaurar o valor padrão nas opções cujo valor atual difere do padrão.|Показывает кнопку сброса до значения по умолчанию для настроек, текущее значение которых отличается от стандартного.|Toont de knop om de standaardwaarde te herstellen bij opties waarvan de huidige waarde afwijkt van de standaardwaarde.
+79|Botão Desfazer sobreposto|Наложенная кнопка отмены|Overlay met knop Ongedaan maken
+80|Exibe um botão Desfazer nas opções alteradas para restaurar o valor aplicado.|Показывает кнопку отмены у изменённых настроек, чтобы восстановить применённое значение.|Toont een knop Ongedaan maken bij gewijzigde opties om hun toegepaste waarde te herstellen.
+81|Sempre exibir botões de ação|Всегда показывать кнопки действий|Actieknoppen altijd weergeven
+82|Mantém os botões de restaurar e desfazer visíveis quando a sobreposição está ativada, exibindo as ações indisponíveis como desativadas.|Оставляет кнопки сброса и отмены видимыми, когда их наложение включено, отображая недоступные действия неактивными.|Houdt de herstelknop en knop Ongedaan maken zichtbaar wanneer hun overlay is ingeschakeld, waarbij niet-beschikbare acties als uitgeschakeld worden weergegeven.
+83|Apoie o projeto pelo Ko-fi|Поддержать проект на Ko-fi|Steun het project via Ko-fi
+84|Abre a página do FlashyReese no Ko-fi em seu navegador.|Открывает страницу FlashyReese на Ko-fi в браузере.|Opent de Ko-fi-pagina van FlashyReese in je browser.
+85|Confira meus outros projetos|Посмотреть другие мои проекты|Bekijk mijn andere projecten
+86|Abre https://flashyreese.me/projects em seu navegador.|Открывает https://flashyreese.me/projects в браузере.|Opent https://flashyreese.me/projects in je browser.
+87|%s ms|%s мс|%s ms
+88|Resultados: %s|Результатов: %s|%s resultaten
+89|Substitui a tela de opções do Sodium|Заменяет экран настроек Sodium|Vervangt het optiescherm van Sodium
+90|Substitui a tela de opções do Sodium para melhorar a experiência do usuário.|Заменяет экран настроек Sodium для улучшения удобства использования.|Vervangt het optiescherm van Sodium om de gebruikerservaring te verbeteren.

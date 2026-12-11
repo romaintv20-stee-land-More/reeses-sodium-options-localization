@@ -1,0 +1,91 @@
+0|Rechercher des options…|Optionen suchen…|Cerca opzioni…
+1|replié|eingeklappt|compresso
+2|déplié|ausgeklappt|espanso
+3|Cette option est indisponible|Diese Option ist nicht verfügbar|Questa opzione non è disponibile
+4|Rétablir la valeur par défaut de %s|%s auf Standardwert zurücksetzen|Ripristina il valore predefinito di %s
+5|Annuler les modifications de %s|Änderungen an %s rückgängig machen|Annulla le modifiche a %s
+6|Barre de défilement verticale|Vertikale Bildlaufleiste|Barra di scorrimento verticale
+7|Barre de défilement horizontale|Horizontale Bildlaufleiste|Barra di scorrimento orizzontale
+8|Appuyer sur Haut ou Bas pour faire défiler|Zum Scrollen Pfeil nach oben oder unten drücken|Premi Su o Giù per scorrere
+9|Appuyer sur Gauche ou Droite pour faire défiler|Zum Scrollen Pfeil nach links oder rechts drücken|Premi Sinistra o Destra per scorrere
+10|Basculer|Umschalten|Attiva/disattiva
+11|Valeur suivante|Nächster Wert|Valore successivo
+12|Ajuster la valeur|Wert anpassen|Regola valore
+13|Terminé|Fertig|Fatto
+14|Modifier la valeur du curseur|Schiebereglerwert bearbeiten|Modifica valore del cursore
+15|Modifier|Bearbeiten|Modifica
+16|Déplier|Ausklappen|Espandi
+17|Replier|Einklappen|Comprimi
+18|Réinitialiser|Zurücksetzen|Ripristina
+19|Annuler|Rückgängig|Annulla
+20|Onglet précédent|Vorheriger Tab|Scheda precedente
+21|Onglet suivant|Nächster Tab|Scheda successiva
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Général|Allgemein|Generale
+24|Activer Reese's Sodium Options|Reese's Sodium Options aktivieren|Attiva Reese's Sodium Options
+25|Remplace l'écran des options de Sodium par Reese's Sodium Options. Si cette option est désactivée, l'écran par défaut de Sodium est affiché. L'application de ce réglage rouvre l'écran.|Ersetzt den Optionsbildschirm von Sodium durch Reese's Sodium Options. Wenn diese Option deaktiviert ist, wird der Standardbildschirm von Sodium angezeigt. Beim Anwenden dieser Einstellung wird der Bildschirm erneut geöffnet.|Sostituisce la schermata delle opzioni di Sodium con Reese's Sodium Options. Se disattivata, viene mostrata la schermata predefinita di Sodium. Applicando questa opzione si riapre la schermata.
+26|Apparence|Darstellung|Aspetto
+27|Comportement|Verhalten|Comportamento
+28|Soutien|Unterstützung|Supporto
+29|Icônes des en-têtes d'onglets|Symbole in Tab-Überschriften|Icone delle intestazioni delle schede
+30|Détermine si les icônes des mods sont affichées dans les en-têtes d'onglets.|Legt fest, ob Mod-Symbole in Tab-Überschriften angezeigt werden.|Determina se mostrare le icone delle mod nelle intestazioni delle schede.
+31|Versions dans les en-têtes d'onglets|Versionsangaben in Tab-Überschriften|Versioni nelle intestazioni delle schede
+32|Détermine si les versions des mods sont affichées dans les en-têtes d'onglets.|Legt fest, ob Mod-Versionen in Tab-Überschriften angezeigt werden.|Determina se mostrare le versioni delle mod nelle intestazioni delle schede.
+33|Mode de repli des en-têtes d'onglets|Klappmodus der Tab-Überschriften|Modalità di compressione delle intestazioni
+34|Détermine comment les en-têtes d'onglets des mods se déplient et se replient dans la barre latérale.|Legt fest, wie die Tab-Überschriften der Mods in der Seitenleiste aus- und eingeklappt werden.|Determina come le intestazioni delle schede delle mod si espandono e si comprimono nella barra laterale.
+35|Groupe sélectionné|Ausgewählte Gruppe|Gruppo selezionato
+36|Tous dépliés|Alle ausgeklappt|Tutti espansi
+37|Manuel|Manuell|Manuale
+38|En-têtes d'onglets|Tab-Überschriften|Intestazioni delle schede
+39|Affiche les lignes d'en-tête des mods lorsque le mode de repli est réglé sur Tous dépliés.|Zeigt die Überschriftenzeilen der Mods an, wenn der Klappmodus auf Alle ausgeklappt eingestellt ist.|Mostra le righe delle intestazioni delle mod quando la modalità di compressione è impostata su Tutti espansi.
+40|Replier les groupes à page unique|Gruppen mit einer Seite einklappen|Comprimi gruppi con una sola pagina
+41|Pour les mods à page unique, affiche uniquement leur en-tête au lieu d'afficher également un onglet de page.|Zeigt bei Mods mit nur einer Seite ausschließlich die Überschrift an, statt zusätzlich einen Seiten-Tab anzuzeigen.|Per le mod con una sola pagina, mostra soltanto l'intestazione anziché anche una scheda della pagina.
+42|Groupes repliables|Einklappbare Gruppen|Gruppi comprimibili
+43|Permet de cliquer sur les en-têtes des groupes d'options d'une page pour replier ou déplier les options correspondantes.|Ermöglicht das Ein- und Ausklappen der Optionen einer Gruppe durch Anklicken ihrer Überschrift auf einer Seite.|Rende cliccabili le intestazioni dei gruppi di opzioni per comprimere o espandere le opzioni sottostanti.
+44|Délai des infobulles|Tooltip-Verzögerung|Ritardo dei suggerimenti
+45|Détermine combien de temps le pointeur doit rester sur une option avant l'affichage de son infobulle.|Legt fest, wie lange der Mauszeiger über einer Option bleiben muss, bevor ihr Tooltip angezeigt wird.|Determina per quanto tempo il puntatore deve restare su un'opzione prima che venga mostrato il relativo suggerimento.
+46|Identifiants dans les infobulles|Optionskennungen in Tooltips|Identificativi delle opzioni nei suggerimenti
+47|Affiche les identifiants des options en haut de leurs infobulles.|Zeigt Optionskennungen oben in den Tooltips der Optionen an.|Mostra gli identificativi delle opzioni nella parte superiore dei relativi suggerimenti.
+48|Thèmes de couleurs|Farbschemata|Temi di colore
+49|Détermine si les boutons d'onglets, les contrôles d'options et les bordures d'infobulles utilisent le thème de couleurs de chaque mod.|Legt fest, ob Tab-Schaltflächen, Bedienelemente und Tooltip-Rahmen das Farbschema des jeweiligen Mods verwenden.|Determina se i pulsanti delle schede, i controlli delle opzioni e i bordi dei suggerimenti usano il tema di colore di ciascuna mod.
+50|En-têtes et libellés thématiques|Farblich angepasste Überschriften und Beschriftungen|Intestazioni ed etichette a tema
+51|Applique le thème de couleurs de chaque mod aux en-têtes d'onglets, aux icônes des mods et aux libellés des groupes d'options.|Wendet das Farbschema jedes Mods auf Tab-Überschriften, Mod-Symbole und Beschriftungen von Optionsgruppen an.|Applica il tema di colore di ogni mod alle intestazioni delle schede, alle icone delle mod e alle etichette dei gruppi di opzioni.
+52|Bordures d'infobulles thématiques|Farblich angepasste Tooltip-Rahmen|Bordi dei suggerimenti a tema
+53|Applique le thème de couleurs de chaque mod aux bordures des infobulles de ses options.|Wendet das Farbschema jedes Mods auf die Rahmen seiner Options-Tooltips an.|Applica il tema di colore di ogni mod ai bordi dei suggerimenti delle sue opzioni.
+54|Réduction des animations|Reduzierte Bewegung|Movimento ridotto
+55|Désactive le défilement animé du texte des en-têtes d'onglets et les fondus du curseur.|Deaktiviert den animierten Textlauf in Tab-Überschriften und das Ein- und Ausblenden des Cursors.|Disattiva lo scorrimento animato del testo delle intestazioni delle schede e la dissolvenza del cursore.
+56|Inverser le parcours des valeurs|Werte rückwärts durchschalten|Inversione dello scorrimento dei valori
+57|Permet de cliquer avec le bouton droit sur les contrôles à valeurs cycliques pour revenir aux valeurs précédentes.|Ermöglicht das rückwärtige Durchschalten der Werte per Rechtsklick auf zyklische Bedienelemente.|Consente di fare clic destro sui controlli ciclici per scorrere i valori all'indietro.
+58|Ajuster les curseurs avec Maj et la molette|Schieberegler mit Umschalt und Mausrad anpassen|Regolazione dei cursori con Maiusc e rotella
+59|Permet de faire défiler la molette au-dessus des curseurs en maintenant Maj pour ajuster leurs valeurs.|Ermöglicht das Anpassen von Schiebereglerwerten per Mausrad bei gedrückter Umschalttaste.|Consente di usare la rotella del mouse sui cursori tenendo premuto Maiusc per regolarne i valori.
+60|Limite de résultats de recherche|Suchergebnislimit|Limite dei risultati di ricerca
+61|Détermine le nombre maximal d'options correspondantes renvoyées par la recherche.|Legt die maximale Anzahl passender Optionen in den Suchergebnissen fest.|Determina il numero massimo di opzioni corrispondenti restituite dalla ricerca.
+62|Masquer les options non correspondantes|Nicht passende Optionen ausblenden|Nascondi opzioni non corrispondenti
+63|Masque les options qui ne correspondent pas à la recherche en cours.|Blendet Optionen aus, die nicht zur aktuellen Suchanfrage passen.|Nasconde le opzioni che non corrispondono alla ricerca corrente.
+64|Masquer les onglets non correspondants|Nicht passende Tabs ausblenden|Nascondi schede non corrispondenti
+65|Masque les onglets qui ne contiennent aucune option correspondant à la recherche en cours.|Blendet Tabs aus, die keine zur aktuellen Suchanfrage passenden Optionen enthalten.|Nasconde le schede che non contengono opzioni corrispondenti alla ricerca corrente.
+66|Visibilité des options désactivées|Sichtbarkeit deaktivierter Optionen|Visibilità delle opzioni disattivate
+67|Détermine si les options désactivées restent visibles ou sont masquées dans les listes d'options.|Legt fest, ob deaktivierte Optionen sichtbar bleiben oder in den Optionslisten ausgeblendet werden.|Determina se le opzioni disattivate restano visibili o vengono nascoste negli elenchi delle opzioni.
+68|Affichées|Sichtbar|Visibili
+69|Masquées|Ausgeblendet|Nascoste
+70|Mode de bordure de focus|Fokusrahmenmodus|Modalità del bordo di selezione
+71|Détermine quand les bordures de focus clavier sont dessinées autour des contrôles sélectionnés.|Legt fest, wann Tastatur-Fokusrahmen um fokussierte Bedienelemente gezeichnet werden.|Determina quando disegnare i bordi di focus della tastiera attorno ai controlli attivi.
+72|Clavier uniquement|Nur Tastatur|Solo tastiera
+73|Toujours|Immer|Sempre
+74|Jamais|Nie|Mai
+75|Indications de manette|Controller-Hinweise|Indicazioni del controller
+76|Affiche des indications contextuelles de boutons lors de l'utilisation d'une manette.|Zeigt bei der Verwendung eines Controllers kontextabhängige Tastenhinweise an.|Mostra indicazioni contestuali sui pulsanti quando si usa un controller.
+77|Bouton de réinitialisation superposé|Überlagerte Zurücksetzen-Schaltfläche|Pulsante di ripristino sovrapposto
+78|Affiche le bouton de rétablissement de la valeur par défaut sur les options dont la valeur actuelle diffère de celle par défaut.|Zeigt bei Optionen, deren aktueller Wert vom Standardwert abweicht, die Schaltfläche zum Zurücksetzen an.|Mostra il pulsante di ripristino del valore predefinito sulle opzioni il cui valore attuale differisce da quello predefinito.
+79|Bouton d'annulation superposé|Überlagerte Rückgängig-Schaltfläche|Pulsante Annulla sovrapposto
+80|Affiche un bouton d'annulation sur les options modifiées pour rétablir leur valeur appliquée.|Zeigt bei geänderten Optionen eine Rückgängig-Schaltfläche an, um den angewendeten Wert wiederherzustellen.|Mostra un pulsante Annulla sulle opzioni modificate per ripristinarne il valore applicato.
+81|Toujours afficher les boutons d'action|Aktionsschaltflächen immer anzeigen|Mostra sempre i pulsanti di azione
+82|Maintient les boutons de réinitialisation et d'annulation visibles lorsque leur superposition est activée, en grisant les actions indisponibles.|Lässt die Schaltflächen zum Zurücksetzen und Rückgängigmachen sichtbar, wenn ihre Überlagerung aktiviert ist. Nicht verfügbare Aktionen werden deaktiviert dargestellt.|Mantiene visibili i pulsanti di ripristino e annullamento quando la sovrapposizione è attiva, mostrando come disattivate le azioni non disponibili.
+83|Soutenir le projet via Ko-fi|Projekt über Ko-fi unterstützen|Sostieni il progetto su Ko-fi
+84|Ouvre la page Ko-fi de FlashyReese dans ton navigateur.|Öffnet FlashyReeses Ko-fi-Seite im Browser.|Apre la pagina Ko-fi di FlashyReese nel browser.
+85|Découvrir mes autres projets|Meine anderen Projekte ansehen|Scopri i miei altri progetti
+86|Ouvre https://flashyreese.me/projects dans ton navigateur.|Öffnet https://flashyreese.me/projects im Browser.|Apre https://flashyreese.me/projects nel browser.
+87|%s ms|%s ms|%s ms
+88|%s résultats|%s Ergebnisse|%s risultati
+89|Remplace l'écran des options de Sodium|Ersetzt den Optionsbildschirm von Sodium|Sostituisce la schermata delle opzioni di Sodium
+90|Remplace l'écran des options de Sodium pour améliorer l'expérience utilisateur.|Ersetzt den Optionsbildschirm von Sodium, um die Benutzererfahrung zu verbessern.|Sostituisce la schermata delle opzioni di Sodium per migliorare l'esperienza utente.
