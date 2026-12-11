@@ -1,0 +1,91 @@
+0|Raadi xulashooyinka…|Goleki pilihan…|ຊອກຫາຕົວເລືອກ…
+1|la laabay|dilipet|ຫຍໍ້ແລ້ວ
+2|la ballaariyey|dibukak|ຂະຫຍາຍແລ້ວ
+3|Xulashadan lama heli karo|Pilihan iki ora kasedhiya|ຕົວເລືອກນີ້ບໍ່ພ້ອມໃຊ້ງານ
+4|Ku celi %s qiimihiisa caadiga ah|Balekna %s menyang nilai gawan|ຕັ້ງ %s ຄືນເປັນຄ່າເລີ່ມຕົ້ນ
+5|Ka noqo isbeddellada %s|Batalna owah-owahan ing %s|ຍົກເລີກການປ່ຽນແປງຂອງ %s
+6|Barta rogista taagan|Garis gulung vertikal|ແຖບເລື່ອນແນວຕັ້ງ
+7|Barta rogista jiifta|Garis gulung horizontal|ແຖບເລື່ອນແນວນອນ
+8|Riix fallaaraha kore ama hoose si aad u rogto|Pencet panah munggah utawa mudhun kanggo nggulung|ກົດປຸ່ມລູກສອນຂຶ້ນ ຫຼື ລົງເພື່ອເລື່ອນ
+9|Riix fallaaraha bidix ama midig si aad u rogto|Pencet panah kiwa utawa tengen kanggo nggulung|ກົດປຸ່ມລູກສອນຊ້າຍ ຫຼື ຂວາເພື່ອເລື່ອນ
+10|Beddel xaaladda|Ganti status|ສະຫຼັບ
+11|Qiimaha xiga|Nilai sabanjure|ຄ່າຖັດໄປ
+12|Hagaaji qiimaha|Setel nilai|ປັບຄ່າ
+13|Dhammaystiran|Rampung|ສຳເລັດ
+14|Wax ka beddel qiimaha jiidaha|Sunting nilai panggeser|ແກ້ໄຂຄ່າແຖບປັບ
+15|Wax ka beddel|Sunting|ແກ້ໄຂ
+16|Ballaari|Bukak|ຂະຫຍາຍ
+17|Laab|Lipet|ຫຍໍ້
+18|Dib u deji|Setel ulang|ຕັ້ງຄ່າຄືນ
+19|Ka noqo|Batalna|ຍົກເລີກ
+20|Tabkii hore|Tab sadurunge|ແຖບກ່ອນໜ້າ
+21|Tabka xiga|Tab sabanjure|ແຖບຖັດໄປ
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Guud|Umum|ທົ່ວໄປ
+24|Daar Reese's Sodium Options|Uripna Reese's Sodium Options|ເປີດໃຊ້ Reese's Sodium Options
+25|Waxay shaashadda xulashooyinka Sodium ku beddeshaa Reese's Sodium Options. Marka la damiyo, shaashadda caadiga ah ee Sodium ayaa la muujiyaa. Adeegsiga xulashadan wuxuu dib u furayaa shaashadda.|Ngganti layar pilihan Sodium nganggo Reese's Sodium Options. Yen dipateni, layar gawan Sodium ditampilake. Nerapake pilihan iki bakal mbukak layar maneh.|ແທນທີ່ໜ້າຈໍຕົວເລືອກຂອງ Sodium ດ້ວຍ Reese's Sodium Options. ເມື່ອປິດໃຊ້ງານ ຈະສະແດງໜ້າຈໍເລີ່ມຕົ້ນຂອງ Sodium. ການນຳໃຊ້ຕົວເລືອກນີ້ຈະເປີດໜ້າຈໍຄືນໃໝ່.
+26|Muuqaalka|Tampilan|ຮູບລັກສະນະ
+27|Hab-dhaqanka|Prilaku|ພຶດຕິກຳ
+28|Taageero|Dhukungan|ການສະໜັບສະໜູນ
+29|Astaamaha cinwaannada tabka|Ikon ing judhul tab|ໄອຄອນໃນຫົວແຖບ
+30|Waxay go'aamisaa in astaamaha mod-yada lagu muujiyo cinwaannada tabka.|Ngatur apa ikon mod ditampilake ing judhul tab.|ຄວບຄຸມວ່າຈະສະແດງໄອຄອນຂອງມອດໃນຫົວແຖບຫຼືບໍ່.
+31|Calaamadaha nooca ee cinwaannada tabka|Label versi ing judhul tab|ປ້າຍເວີຊັນໃນຫົວແຖບ
+32|Waxay go'aamisaa in calaamadaha noocyada mod-yada lagu muujiyo cinwaannada tabka.|Ngatur apa label versi mod ditampilake ing judhul tab.|ຄວບຄຸມວ່າຈະສະແດງປ້າຍເວີຊັນຂອງມອດໃນຫົວແຖບຫຼືບໍ່.
+33|Habka laabidda cinwaannada tabka|Mode nglipet judhul tab|ໂໝດຫຍໍ້ຫົວແຖບ
+34|Waxay go'aamisaa sida cinwaannada tabka mod-yada loogu ballaariyo ama loogu laabo barta dhinaca.|Ngatur cara judhul tab mod dibukak lan dilipet ing panel sisih.|ຄວບຄຸມວິທີຂະຫຍາຍ ແລະ ຫຍໍ້ຫົວແຖບຂອງມອດໃນແຖບດ້ານຂ້າງ.
+35|Kooxda la doortay|Klompok sing dipilih|ກຸ່ມທີ່ເລືອກ
+36|Dhammaan waa la ballaariyey|Kabeh dibukak|ຂະຫຍາຍທັງໝົດ
+37|Gacanta|Manual|ດ້ວຍຕົນເອງ
+38|Cinwaannada tabka|Judhul tab|ຫົວແຖບ
+39|Waxay muujisaa safafka cinwaannada mod-yada marka habka laabiddu yahay Dhammaan waa la ballaariyey.|Nampilake larik judhul mod nalika mode nglipet disetel dadi Kabeh dibukak.|ສະແດງແຖວຫົວຂໍ້ຂອງມອດ ເມື່ອໂໝດຫຍໍ້ຕັ້ງເປັນ ຂະຫຍາຍທັງໝົດ.
+40|Laab kooxaha hal bog leh|Lipet klompok sak kaca|ຫຍໍ້ກຸ່ມທີ່ມີໜ້າດຽວ
+41|Mod-yada hal bog leh waxay u muujisaa cinwaanka tabka oo keliya, iyadoo aan tab bog dheeraad ah la muujin.|Kanggo mod sak kaca, mung nampilake judhul tab tanpa tab kaca tambahan.|ສະແດງພຽງແຕ່ຫົວແຖບຂອງມອດທີ່ມີໜ້າດຽວ ໂດຍບໍ່ສະແດງແຖບໜ້າເພີ່ມເຕີມ.
+42|Kooxo la laabi karo|Klompok sing bisa dilipet|ກຸ່ມທີ່ຫຍໍ້ໄດ້
+43|Waxay kuu oggolaanaysaa inaad gujiso cinwaannada kooxaha xulashooyinka si aad u laabto ama u ballaariso xulashooyinka hoostooda.|Judhul klompok pilihan ing kaca bisa diklik kanggo nglipet utawa mbukak pilihan ing ngisore.|ອະນຸຍາດໃຫ້ຄລິກຫົວຂໍ້ກຸ່ມຕົວເລືອກໃນໜ້າ ເພື່ອຫຍໍ້ ຫຼື ຂະຫຍາຍຕົວເລືອກທາງລຸ່ມ.
+44|Dib u dhaca tilmaamaha|Wektu tundha katrangan|ເວລາໜ່ວງຂອງຄຳແນະນຳ
+45|Waxay go'aamisaa muddada tilmaamuhu dul joogo xulasho ka hor inta aan sharraxaaddeeda la muujin.|Ngatur suwene penunjuk kudu ana ing ndhuwur pilihan sadurunge katrangane katon.|ຄວບຄຸມໄລຍະເວລາທີ່ຕ້ອງວາງຕົວຊີ້ເທິງຕົວເລືອກ ກ່ອນສະແດງຄຳແນະນຳ.
+46|Aqoonsiyada xulashooyinka ee tilmaamaha|ID pilihan ing katrangan|ລະຫັດຕົວເລືອກໃນຄຳແນະນຳ
+47|Waxay ku muujisaa aqoonsiyada xulashooyinka korka tilmaamahooda.|Nampilake ID pilihan ing sisih ndhuwur katrangane.|ສະແດງລະຫັດຕົວເລືອກຢູ່ສ່ວນເທິງຂອງຄຳແນະນຳ.
+48|Mawduucyada midabka|Tema warna|ຮູບແບບສີ
+49|Waxay go'aamisaa in badhamada tabka, kontaroollada xulashada iyo soohdimaha tilmaamuhu adeegsadaan midabka mod kasta.|Ngatur apa tombol tab, kontrol pilihan lan pinggiran katrangan nggunakake tema warna saben mod.|ຄວບຄຸມວ່າປຸ່ມແຖບ, ຕົວຄວບຄຸມ ແລະ ຂອບຄຳແນະນຳຈະໃຊ້ຮູບແບບສີຂອງແຕ່ລະມອດຫຼືບໍ່.
+50|Cinwaanno iyo calaamado leh midabka mawduuca|Judhul lan label manut tema|ຫົວຂໍ້ ແລະ ປ້າຍຕາມຮູບແບບສີ
+51|Waxay midabka mod kasta ku dabaqdaa cinwaannada tabka, astaamaha mod-yada iyo calaamadaha kooxaha xulashooyinka.|Nerapake tema warna saben mod ing judhul tab, ikon mod lan label klompok pilihan.|ນຳໃຊ້ຮູບແບບສີຂອງແຕ່ລະມອດກັບຫົວແຖບ, ໄອຄອນມອດ ແລະ ປ້າຍກຸ່ມຕົວເລືອກ.
+52|Soohdimaha tilmaamaha ee leh midabka mawduuca|Pinggiran katrangan manut tema|ຂອບຄຳແນະນຳຕາມຮູບແບບສີ
+53|Waxay midabka mod kasta ku dabaqdaa soohdimaha tilmaamaha xulashooyinkiisa.|Nerapake tema warna saben mod ing pinggiran katrangan pilihane.|ນຳໃຊ້ຮູບແບບສີຂອງແຕ່ລະມອດກັບຂອບຄຳແນະນຳຂອງຕົວເລືອກໃນມອດນັ້ນ.
+54|Yaree dhaqdhaqaaqa|Kurangi obah|ຫຼຸດການເຄື່ອນໄຫວ
+55|Waxay damisaa rogista qoraalka ee dhaqaaqaysa iyo libdhashada tilmaamaha.|Mateni animasi gulung teks judhul tab lan ilange kursor alon-alon.|ປິດການເລື່ອນຂໍ້ຄວາມແບບເຄື່ອນໄຫວໃນຫົວແຖບ ແລະ ການຄ່ອຍໆຈາງຂອງເຄີເຊີ.
+56|U kala beddel qiimayaasha si gadaal ah|Ganti nilai kanthi urutan walik|ສະຫຼັບຄ່າແບບຍ້ອນລຳດັບ
+57|Waxay oggolaanaysaa in gujinta midig ee kontaroollada wareega lagu noqdo qiimihii hore.|Ngidini klik tengen ing kontrol siklus kanggo bali menyang nilai sadurunge.|ອະນຸຍາດໃຫ້ຄລິກຂວາໃສ່ຕົວຄວບຄຸມແບບວົນຊ້ຳ ເພື່ອກັບໄປຫາຄ່າກ່ອນໜ້າ.
+58|Hagaaji jiidaha adigoo adeegsanaya Shift iyo rogista|Setel panggeser nganggo Shift lan gulung|ປັບແຖບປັບດ້ວຍ Shift ແລະ ການເລື່ອນ
+59|Waxay oggolaanaysaa in qiimaha jiidaha lagu hagaajiyo giraangirta jiirka iyadoo Shift la hayo.|Ngidini nggulung ing ndhuwur panggeser nalika nahan Shift kanggo nyetel nilai.|ອະນຸຍາດໃຫ້ໝູນລໍ້ເມົາສ໌ເທິງແຖບປັບ ໃນຂະນະກົດ Shift ຄ້າງໄວ້ເພື່ອປັບຄ່າ.
+60|Xadka natiijooyinka raadinta|Wates asil panelusuran|ຂີດຈຳກັດຜົນການຄົ້ນຫາ
+61|Waxay go'aamisaa tirada ugu badan ee xulashooyinka ku habboon raadinta.|Ngatur cacah paling akeh pilihan sing cocog saka panelusuran.|ຄວບຄຸມຈຳນວນສູງສຸດຂອງຕົວເລືອກທີ່ກົງກັບການຄົ້ນຫາ.
+62|Qari xulashooyinka aan ku habboonayn|Dhelikna pilihan sing ora cocog|ເຊື່ອງຕົວເລືອກທີ່ບໍ່ກົງກັນ
+63|Waxay qarisaa xulashooyinka aan waafaqsanayn raadinta hadda socota.|Ndhelikake pilihan sing ora cocog karo panelusuran saiki.|ເຊື່ອງຕົວເລືອກທີ່ບໍ່ກົງກັບຄຳຄົ້ນຫາປັດຈຸບັນ.
+64|Qari tababka aan ku habboonayn|Dhelikna tab sing ora cocog|ເຊື່ອງແຖບທີ່ບໍ່ກົງກັນ
+65|Waxay qarisaa tababka aan ku jirin xulasho ku habboon raadinta hadda.|Ndhelikake tab sing ora nduweni pilihan sing cocog karo panelusuran saiki.|ເຊື່ອງແຖບທີ່ບໍ່ມີຕົວເລືອກກົງກັບຄຳຄົ້ນຫາປັດຈຸບັນ.
+66|Muuqashada xulashooyinka la damiyey|Katon orane pilihan sing dipateni|ການສະແດງຕົວເລືອກທີ່ປິດໃຊ້ງານ
+67|Waxay go'aamisaa in xulashooyinka la damiyey ay muuqdaan ama laga qariyo liisaska.|Ngatur apa pilihan sing dipateni tetep katon utawa didhelikake saka dhaptar pilihan.|ຄວບຄຸມວ່າຕົວເລືອກທີ່ປິດໃຊ້ງານຈະຍັງສະແດງຢູ່ ຫຼື ຖືກເຊື່ອງຈາກລາຍການ.
+68|La muujiyey|Ditampilake|ສະແດງ
+69|La qariyey|Didhelikake|ເຊື່ອງ
+70|Habka soohdinta diiradda|Mode pinggiran fokus|ໂໝດຂອບໂຟກັສ
+71|Waxay go'aamisaa goorta soohdinta diiradda kiiboodhka lagu sawiro hareeraha kontaroollada diiradda leh.|Ngatur kapan pinggiran fokus papan tombol digambar ing sakupenge kontrol sing duwe fokus.|ຄວບຄຸມເວລາທີ່ຈະວາດຂອບໂຟກັສຂອງແປ້ນພິມອ້ອມຕົວຄວບຄຸມທີ່ມີໂຟກັສ.
+72|Kiiboodhka oo keliya|Mung papan tombol|ແປ້ນພິມເທົ່ານັ້ນ
+73|Mar walba|Tansah|ສະເໝີ
+74|Marnaba|Ora tau|ບໍ່ເຄີຍ
+75|Tilmaamaha qalabka ciyaarta|Pandhuan kontroler|ຄຳແນະນຳຈອຍຄວບຄຸມ
+76|Waxay muujisaa tilmaamaha badhamada ee ku habboon xaaladda marka qalabka ciyaarta la adeegsado.|Nampilake pandhuan tombol manut kahanan nalika nggunakake kontroler.|ສະແດງຄຳແນະນຳປຸ່ມຕາມສະຖານະການເມື່ອໃຊ້ຈອຍຄວບຄຸມ.
+77|Badhanka dib u dejinta ee dusha yaal|Tombol setel ulang tumpang tindih|ປຸ່ມຕັ້ງຄ່າຄືນແບບຊ້ອນ
+78|Waxay muujisaa badhanka lagu celiyo qiimaha caadiga ah ee xulashooyinka qiimahooda hadda ka duwan yahay kii caadiga ahaa.|Nampilake tombol mbalekake nilai gawan ing pilihan sing nilai saikine beda saka nilai gawan.|ສະແດງປຸ່ມຄືນຄ່າເລີ່ມຕົ້ນໃນຕົວເລືອກທີ່ຄ່າປັດຈຸບັນຕ່າງຈາກຄ່າເລີ່ມຕົ້ນ.
+79|Badhanka ka noqoshada ee dusha yaal|Tombol batal tumpang tindih|ປຸ່ມຍົກເລີກແບບຊ້ອນ
+80|Waxay ku muujisaa badhanka ka noqoshada xulashooyinka la beddelay si loogu soo celiyo qiimihii la adeegsaday.|Nampilake tombol batal ing pilihan sing diowahi kanggo mbalekake nilai sing wis ditrapake.|ສະແດງປຸ່ມຍົກເລີກໃນຕົວເລືອກທີ່ປ່ຽນແລ້ວ ເພື່ອຄືນຄ່າທີ່ໄດ້ນຳໃຊ້.
+81|Had iyo jeer muuji badhamada ficilka|Tansah tampilna tombol tumindak|ສະແດງປຸ່ມການກະທຳສະເໝີ
+82|Waxay badhamada dib u dejinta iyo ka noqoshada ka dhigtaa kuwo muuqda marka dusha la daaro, ficillada aan la heli karinna waxay u muujisaa kuwo damman.|Njaga tombol setel ulang lan batal tetep katon nalika lapisan diuripake, lan nampilake tumindak sing ora kasedhiya minangka dipateni.|ຮັກສາປຸ່ມຕັ້ງຄ່າຄືນ ແລະ ຍົກເລີກໃຫ້ສະແດງຢູ່ເມື່ອເປີດຊັ້ນຊ້ອນ ແລະ ສະແດງການກະທຳທີ່ໃຊ້ບໍ່ໄດ້ເປັນສະຖານະປິດໃຊ້ງານ.
+83|Ku taageer mashruuca Ko-fi|Dhukung proyek liwat Ko-fi|ສະໜັບສະໜູນໂຄງການຜ່ານ Ko-fi
+84|Waxay bogga Ko-fi ee FlashyReese ka furaysaa biraawsarkaaga.|Mbukak kaca Ko-fi FlashyReese ing browser.|ເປີດໜ້າ Ko-fi ຂອງ FlashyReese ໃນບຣາວເຊີ.
+85|Eeg mashaariicdayda kale|Delengen proyekku liyane|ເບິ່ງໂຄງການອື່ນໆຂອງຂ້ອຍ
+86|Waxay https://flashyreese.me/projects ka furaysaa biraawsarkaaga.|Mbukak https://flashyreese.me/projects ing browser.|ເປີດ https://flashyreese.me/projects ໃນບຣາວເຊີ.
+87|%s ms|%s ms|%s ມິນລິວິນາທີ
+88|%s natiijo|%s asil|%s ຜົນລັບ
+89|Waxay beddeshaa shaashadda xulashooyinka Sodium|Ngganti layar pilihan Sodium|ແທນທີ່ໜ້າຈໍຕົວເລືອກຂອງ Sodium
+90|Waxay beddeshaa shaashadda xulashooyinka Sodium si loo hagaajiyo khibradda isticmaalaha.|Ngganti layar pilihan Sodium supaya pengalaman pangguna luwih apik.|ແທນທີ່ໜ້າຈໍຕົວເລືອກຂອງ Sodium ເພື່ອປັບປຸງປະສົບການຜູ້ໃຊ້.

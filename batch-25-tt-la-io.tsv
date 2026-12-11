@@ -1,0 +1,91 @@
+0|Көйләүләрне эзләү…|Optiones quaerere…|Serchez opcion…
+1|җыелган|contractum|faldigita
+2|җәелгән|expansum|desfaldigita
+3|Бу көйләү мөмкин түгел|Haec optio non praesto est|Ca opcion ne esas disponebla
+4|%s өчен килешенгән кыйммәтне кайтару|Valorem praefinitum pro %s restituere|Restituez %s a la predefinita valoro
+5|%s үзгәрешләрен кире кайтару|Mutationes in %s revocare|Desfacez chanji di %s
+6|Вертикаль әйләндерү юлы|Virga verticalis ad volvendum|Vertikala rulstrio
+7|Горизонталь әйләндерү юлы|Virga horizontalis ad volvendum|Horizontala rulstrio
+8|Әйләндерү өчен өскә яки аска ук төймәсенә басыгыз|Sagittam sursum vel deorsum preme ut volvas|Presez la sago ad-supre o ad-infre por rular
+9|Әйләндерү өчен сулга яки уңга ук төймәсенә басыгыз|Sagittam sinistram vel dextram preme ut volvas|Presez la sago ad-sinistre o ad-dextre por rular
+10|Күчерү|Alternare|Alternigez
+11|Киләсе кыйммәт|Valor sequens|Sequanta valoro
+12|Кыйммәтне көйләү|Valorem aptare|Justigez valoro
+13|Әзер|Perfectum|Finita
+14|Шуыштыргыч кыйммәтен үзгәртү|Valorem cursūs mobilis mutare|Redaktez la valoro di la glitregilo
+15|Үзгәртү|Mutare|Redaktez
+16|Җәю|Expandere|Desfaldez
+17|Җыю|Contrahere|Faldez
+18|Кайтару|Restituere|Restituez
+19|Кире кайтару|Revocare|Desfacez
+20|Алдагы салынма|Tabula prior|Precedanta langeto
+21|Киләсе салынма|Tabula sequens|Sequanta langeto
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Гомуми|Generalia|Generala
+24|Reese's Sodium Options кабызу|Reese's Sodium Options activare|Aktivigez Reese's Sodium Options
+25|Sodium көйләүләр экранын Reese's Sodium Options экраны белән алыштыра. Сүндерелгәндә Sodium-ның килешенгән экраны күрсәтелә. Бу көйләүне кулланганда экран яңадан ачыла.|Pro velo optionum Sodium velum Reese's Sodium Options ponit. Si haec optio deactivatur, velum praefinitum Sodium ostenditur. Hac optione adhibita, velum denuo aperitur.|Remplasigas la opcion-ekrano di Sodium per Reese's Sodium Options. Kande neaktiva, la predefinita ekrano di Sodium montras su. Aplikar ca opcion apertas la ekrano itere.
+26|Күренеш|Aspectus|Aspekto
+27|Тотыш|Modus agendi|Konduto
+28|Ярдәм|Auxilium|Susteno
+29|Салынма башлыкларында билгеләр|Icones in capitibus tabularum|Ikoni en langeto-kaphi
+30|Салынма башлыкларында мод билгеләрен күрсәтүне билгели.|Regit utrum icones modorum in capitibus tabularum ostendantur.|Regulas kad ikonoj di modifi montras su en langeto-kaphi.
+31|Салынма башлыкларында версия билгеләре|Notae versionum in capitibus tabularum|Version-etiketi en langeto-kaphi
+32|Салынма башлыкларында мод версияләрен күрсәтүне билгели.|Regit utrum notae versionum modorum in capitibus tabularum ostendantur.|Regulas kad version-etiketi di modifi montras su en langeto-kaphi.
+33|Салынма башлыкларын җыю режимы|Modus contrahendi capita tabularum|Modo di faldar langeto-kaphi
+34|Ян панельдә мод салынмаларының башлыклары ничек җәелүен һәм җыелуын билгели.|Regit quomodo capita tabularum modorum in margine laterali expandantur et contrahantur.|Regulas quale langeto-kaphi di modifi desfaldesas e faldesas en la laterala strio.
+35|Сайланган төркем|Grex electus|Selektita grupo
+36|Барысы да җәелгән|Omnia expansa|Omni desfaldigita
+37|Кулдан|Manu|Manuale
+38|Салынма башлыклары|Capita tabularum|Langeto-kaphi
+39|Җыю режимы Барысы да җәелгән булганда мод башлыклары юлларын күрсәтә.|Ordines capitum modorum ostendit cum modus contrahendi ad Omnia expansa constitutus est.|Montras linei di modifo-kaphi kande la faldomodo esas Omni desfaldigita.
+40|Бер битле төркемнәрне җыю|Greges unius paginae contrahere|Faldez grupi kun un pagino
+41|Бер битле модлар өчен өстәмә бит салынмасы урынына башлыкны гына күрсәтә.|In modis unius paginae solum caput tabulae ostendit, non etiam tabulam paginae additam.|Por modifi kun un pagino montras nur lia langeto-kapho sen suplementala pagino-langeto.
+42|Җыела торган төркемнәр|Greges contrahibiles|Faldebla grupi
+43|Биттәге көйләү төркемнәренең башлыкларына басып астындагы көйләүләрне җыярга яки җәяргә мөмкинлек бирә.|Permittit capita gregum optionum in pagina premere, ut optiones sub eis contrahantur vel expandantur.|Permisas klikar la kaphi di opcion-grupi en pagino por faldar o desfaldar la opcioni sub li.
+44|Аңлатма күрсәтү тоткарлыгы|Mora indicii|Tardo di emerganta helpo
+45|Аңлатма күрсәтелгәнче күрсәткечнең көйләү өстендә күпме торырга тиешлеген билгели.|Regit quam diu cursor supra optionem manere debeat antequam indicium eius ostendatur.|Regulas dum quanta tempo la montrilo devas restar super opcion ante ke lua emerganta helpo montras su.
+46|Аңлатмаларда көйләү идентификаторлары|Identificatoria optionum in indiciis|Identifikili di opcioni en emerganta helpi
+47|Көйләү идентификаторларын аңлатмаларның өске өлешендә күрсәтә.|Identificatoria optionum in summo indiciorum ostendit.|Montras identifikili di opcioni en la supera parto di lia emerganta helpi.
+48|Төс темалары|Themata colorum|Kolor-temi
+49|Салынма төймәләре, көйләү элементлары һәм аңлатма кысалары һәр модның төс темасын куллануын билгели.|Regit utrum bullae tabularum, moderamina optionum et margines indiciorum thema colorum cuiusque modi adhibeant.|Regulas kad butoni di langeti, regili di opcioni e bordi di emerganta helpi uzas la kolor-temo di singla modifo.
+50|Тема төсендәге башлыклар һәм билгеләр|Capita et notae secundum thema|Kaphi e etiketi segun la temo
+51|Һәр модның төс темасын салынма башлыкларына, мод билгеләренә һәм көйләү төркеме тамгаларына куллана.|Thema colorum cuiusque modi ad capita tabularum, icones modorum et notas gregum optionum adhibet.|Aplikas la kolor-temo di singla modifo a langeto-kaphi, modifo-ikoni e etiketi di opcion-grupi.
+52|Тема төсендәге аңлатма кысалары|Margines indiciorum secundum thema|Bordi di emerganta helpi segun la temo
+53|Һәр модның төс темасын аның көйләү аңлатмалары кысаларына куллана.|Thema colorum cuiusque modi ad margines indiciorum optionum eius adhibet.|Aplikas la kolor-temo di singla modifo a la bordi di emerganta helpi di lua opcioni.
+54|Хәрәкәтне киметү|Motus imminutus|Reduktita movado
+55|Салынма башлыкларындагы текстның хәрәкәтле әйләнүен һәм күрсәткечнең әкренләп югалуын сүндерә.|Volutationem animatam textus capitum tabularum et evanescentiam cursoris deactivat.|Desaktivigas animita rulado di texto en langeto-kaphi e lenta desaparo di la montrilo.
+56|Кыйммәтләрне кире тәртиптә алыштыру|Ordinem valorum invertere|Alternigez valori en inversa ordino
+57|Цикллы көйләү элементларына тычканның уң төймәсе белән басып алдагы кыйммәтләргә кайтырга мөмкинлек бирә.|Permittit moderamina cyclica dextra muris bulla premere, ut ad valores priores redeas.|Permisas dextra kliko sur cikla regili por retroirar tra la valori.
+58|Shift һәм әйләндерү белән шуыштыргычларны көйләү|Cursūs mobiles cum Shift et volutatione aptare|Justigez glitregili per Shift e rulado
+59|Shift төймәсен тотып торганда шуыштыргыч өстендә тычкан тәгәрмәчен әйләндереп кыйммәтне көйләргә мөмкинлек бирә.|Permittit valores cursuum mobilium rota muris aptare, dum clavis Shift premitur.|Permisas rular super glitregili dum on premas Shift por justigar lia valori.
+60|Эзләү нәтиҗәләре чиге|Limes eventuum quaesitionis|Limito di sercho-rezultaji
+61|Эзләү кайтарган туры килгән көйләүләрнең иң зур санын билгели.|Numerum maximum optionum congruentium a quaesitione redditarum regit.|Regulas la maxima nombro di korespondanta opcioni donita da la sercho.
+62|Туры килмәгән көйләүләрне яшерү|Optiones non congruentes celare|Celez ne-korespondanta opcioni
+63|Хәзерге эзләүгә туры килмәгән көйләүләрне яшерә.|Optiones quaesitioni praesenti non congruentes celat.|Celas opcioni qui ne korespondas a la nuna sercho.
+64|Туры килмәгән салынмаларны яшерү|Tabulas non congruentes celare|Celez ne-korespondanta langeti
+65|Хәзерге эзләүгә туры килгән көйләүләре булмаган салынмаларны яшерә.|Tabulas quae nullas optiones quaesitioni praesenti congruentes continent celat.|Celas langeti qui ne kontenas opcioni korespondanta a la nuna sercho.
+66|Сүндерелгән көйләүләрнең күренүе|Visibilitas optionum deactivatarum|Videbleso di neaktiva opcioni
+67|Сүндерелгән көйләүләрнең исемлектә күренүен яки яшерелүен билгели.|Regit utrum optiones deactivatae visibiles maneant an e catalogis optionum celentur.|Regulas kad neaktiva opcioni restas videbla o celesas en la opcion-listi.
+68|Күрсәтелгән|Ostensae|Montrata
+69|Яшерелгән|Celatae|Celata
+70|Фокус кысасы режимы|Modus marginis foci|Modo di fokus-bordo
+71|Фокуста булган идарә элементлары тирәсендә клавиатура фокусы кысасының кайчан сызылуын билгели.|Regit quando margo foci claviaturae circa moderamina in foco posita pingatur.|Regulas kande la fokus-bordo di la klavaro desegnesas cirkum enfokusigita regili.
+72|Клавиатура гына|Claviatura tantum|Nur klavaro
+73|Һәрвакыт|Semper|Sempre
+74|Беркайчан да|Numquam|Nultempe
+75|Уен контроллеры күрсәтмәләре|Indices moderaminis lusorii|Indiki por ludregilo
+76|Уен контроллерын кулланганда хәлгә туры килгән төймә күрсәтмәләрен күрсәтә.|Indices bullarum ad condicionem aptos ostendit cum moderamen lusorium adhibetur.|Montras buton-indiki segun la situeso kande on uzas ludregilo.
+77|Өстәмә кайтару төймәсе|Bulla restitutionis superposita|Superpozita restituo-butono
+78|Хәзерге кыйммәте килешенгәннән аерылган көйләүләрдә килешенгән кыйммәтне кайтару төймәсен күрсәтә.|Bullam restitutionis ad valorem praefinitum in optionibus ostendit quarum valor praesens a praefinito differt.|Montras la butono por restitutar la predefinita valoro che opcioni di qui la nuna valoro diferas de la predefinita.
+79|Өстәмә кире кайтару төймәсе|Bulla revocationis superposita|Superpozita desfaco-butono
+80|Үзгәртелгән көйләүләрдә кулланылган кыйммәтне кайтару төймәсен күрсәтә.|Bullam revocationis in optionibus mutatis ostendit ut valor adhibitus restituatur.|Montras desfaco-butono che chanjita opcioni por restitutar lia aplikita valoro.
+81|Гамәл төймәләрен һәрвакыт күрсәтү|Bullas actionum semper ostendere|Sempre montras agado-butoni
+82|Өстәмә катлам кабызылганда кайтару һәм кире кайтару төймәләрен күренеп торырлык итә, мөмкин булмаган гамәлләрне сүндерелгән итеп күрсәтә.|Bullas restitutionis et revocationis visibiles servat cum superpositio activatur, actiones autem non praesto positas ut deactivatas ostendit.|Konservas la restituo- e desfaco-butoni videbla kande lia superpozajo esas aktiva, montrante ne disponebla agadi kom neaktiva.
+83|Проектны Ko-fi аша хуплау|Proiectum per Ko-fi sustinere|Sustenez la projeto per Ko-fi
+84|Браузерда FlashyReese-ның Ko-fi битен ача.|Paginam Ko-fi FlashyReese in navigatro tuo aperit.|Apertas la Ko-fi pagino di FlashyReese en vua ret-navigilo.
+85|Башка проектларымны карау|Alia mea proiecta inspicere|Videz mea altra projeti
+86|Браузерда https://flashyreese.me/projects адресын ача.|https://flashyreese.me/projects in navigatro tuo aperit.|Apertas https://flashyreese.me/projects en vua ret-navigilo.
+87|%s мс|%s ms|%s ms
+88|Нәтиҗәләр: %s|Eventus: %s|%s rezultaji
+89|Sodium көйләүләр экранын алыштыра|Aliud velum pro velo optionum Sodium ponit|Remplasigas la opcion-ekrano di Sodium
+90|Кулланучыга уңайлырак булсын өчен Sodium көйләүләр экранын алыштыра.|Aliud velum pro velo optionum Sodium ponit ut experientiam usoris meliorem faciat.|Remplasigas la opcion-ekrano di Sodium por plubonigar l'experienco di l'uzanto.
