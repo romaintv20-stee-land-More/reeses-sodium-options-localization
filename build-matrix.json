@@ -2,7 +2,7 @@
   "stable_combinations": 68,
   "snapshot_combinations": 8,
   "archive_validated": 65,
-  "runtime_validated": 8,
+  "runtime_validated": 13,
   "pending_stable": 0,
   "stable": [
     {
@@ -327,7 +327,15 @@
       "fml_compile_version": "10.0.36",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-neoforge.jar",
       "sha256": "7ce54d9352e89e8a9ff4fea4ee41bf53cc0188a1817386a492cb5ef03915ae58",
-      "size": 338249
+      "size": 338249,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-transition.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "7ce54d9352e89e8a9ff4fea4ee41bf53cc0188a1817386a492cb5ef03915ae58"
+      }
     },
     {
       "mc": "1.21.1",
@@ -391,15 +399,15 @@
     {
       "mc": "26.1",
       "loader": "fabric",
-      "version": "mc26.1.2-2.2.3+fabric",
-      "id": "laVM31w1",
+      "version": "2.2.0+mc26.1.2",
+      "id": "wkblahhj",
       "type": "release",
       "status": "archive_validated_runtime_not_tested",
-      "upstream_sha512": "abf9935a392dd1181c731e0cfbbec2e1d105067b057ded8b4fb54e827003708565a0bddddd215bda9583d08a2323c13964a148e132b522c8045beee62f7a1e63",
-      "source_keys": 89,
-      "exact_source_matches": 88,
+      "upstream_sha512": "c34d26c4decc5f8091dc95998342a65bd7a6bbeda83c4b0dd59ef90d04157e9e7dc57c7ce8811c3d3923ed0396282c432ebeba6839815b79dde08d14b4ff867c",
+      "source_keys": 51,
+      "exact_source_matches": 51,
       "language_files": 138,
-      "entries": 12231,
+      "entries": 6987,
       "unfilled_entries_excluding_six_review_codes": 0,
       "missing_by_key": {},
       "game_locale_count": 145,
@@ -411,24 +419,38 @@
         "tzo_mx",
         "vp_vl"
       ],
-      "upstream_mod_version": "2.2.3+mc26.1.2",
+      "upstream_mod_version": "2.2.0+mc26.1.2",
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-fabric.jar",
-      "sha256": "b1d2fa525aaf89ed84ab0a92fe41547d870865f314f59f35fcd9a547b6931df9",
-      "size": 337064
+      "sha256": "dde619facd7f92c614da0e74ec3279929ca2da0063aa9706a60c683bae97735e",
+      "size": 230472,
+      "previous_upstream": {
+        "id": "laVM31w1",
+        "mod_version": "2.2.3+mc26.1.2",
+        "sha256": "b1d2fa525aaf89ed84ab0a92fe41547d870865f314f59f35fcd9a547b6931df9",
+        "reason": "Requires Sodium >=0.9.1; no matching 0.9.x releases in upstream game-version query. Replaced with 2.2.0 requiring >=0.8.7."
+      },
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-transition.json",
+        "language_values_checked": 7038,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "dde619facd7f92c614da0e74ec3279929ca2da0063aa9706a60c683bae97735e"
+      }
     },
     {
       "mc": "26.1.1",
       "loader": "fabric",
-      "version": "mc26.1.2-2.2.3+fabric",
-      "id": "laVM31w1",
+      "version": "2.2.0+mc26.1.2",
+      "id": "wkblahhj",
       "type": "release",
       "status": "archive_validated_runtime_not_tested",
-      "upstream_sha512": "abf9935a392dd1181c731e0cfbbec2e1d105067b057ded8b4fb54e827003708565a0bddddd215bda9583d08a2323c13964a148e132b522c8045beee62f7a1e63",
-      "source_keys": 89,
-      "exact_source_matches": 88,
+      "upstream_sha512": "c34d26c4decc5f8091dc95998342a65bd7a6bbeda83c4b0dd59ef90d04157e9e7dc57c7ce8811c3d3923ed0396282c432ebeba6839815b79dde08d14b4ff867c",
+      "source_keys": 51,
+      "exact_source_matches": 51,
       "language_files": 138,
-      "entries": 12231,
+      "entries": 6987,
       "unfilled_entries_excluding_six_review_codes": 0,
       "missing_by_key": {},
       "game_locale_count": 145,
@@ -440,11 +462,25 @@
         "tzo_mx",
         "vp_vl"
       ],
-      "upstream_mod_version": "2.2.3+mc26.1.2",
+      "upstream_mod_version": "2.2.0+mc26.1.2",
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-fabric.jar",
-      "sha256": "798035a4cd5aafeaa7efcc8b8a9fbd2628e8d7a990cbf94f7423d3a01c993cc8",
-      "size": 337065
+      "sha256": "9492632e693671f3823a72950e431204734e5012e50ab0f3b87f194f622d8e79",
+      "size": 230473,
+      "previous_upstream": {
+        "id": "laVM31w1",
+        "mod_version": "2.2.3+mc26.1.2",
+        "sha256": "798035a4cd5aafeaa7efcc8b8a9fbd2628e8d7a990cbf94f7423d3a01c993cc8",
+        "reason": "Requires Sodium >=0.9.1; no matching 0.9.x releases in upstream game-version query. Replaced with 2.2.0 requiring >=0.8.7."
+      },
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-transition.json",
+        "language_values_checked": 7038,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "9492632e693671f3823a72950e431204734e5012e50ab0f3b87f194f622d8e79"
+      }
     },
     {
       "mc": "26.1.1",
@@ -474,7 +510,15 @@
       "fml_compile_version": "11.0.5",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-neoforge.jar",
       "sha256": "d8b25a04a81178bd5df98e9e1e16619e26f7dd094332327671e336615b7f0255",
-      "size": 231082
+      "size": 231082,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-transition.json",
+        "language_values_checked": 7038,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "d8b25a04a81178bd5df98e9e1e16619e26f7dd094332327671e336615b7f0255"
+      }
     },
     {
       "mc": "26.1",
@@ -504,7 +548,15 @@
       "fml_compile_version": "11.0.5",
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-neoforge.jar",
       "sha256": "52436b9f64a4abea1a261adab0c1594c0d5b7ce16599f7ea1af4db35e4103a86",
-      "size": 187028
+      "size": 187028,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-transition.json",
+        "language_values_checked": 5106,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "52436b9f64a4abea1a261adab0c1594c0d5b7ce16599f7ea1af4db35e4103a86"
+      }
     },
     {
       "mc": "1.21.11",
@@ -2029,7 +2081,7 @@
       "reason": "All 12 listed alternative releases were checked; no language resources or matching RSO search-key/literal indicators found. No empty add-on generated."
     }
   ],
-  "note": "All 76 inventoried combinations assessed. 66 local preview JARs archive-validated; ten combinations have no upstream language resources. 8 archives passed live language-loader sweep and GUI rendering; 58 await runtime validation. Six experimental linguistic review dictionaries excluded; no public distribution.",
+  "note": "66 applicable preview JARs archive-validated; ten inventoried combinations have no upstream language resources. 13 archives passed live language-loader sweep and GUI rendering; 53 await runtime validation. Fabric 26.1 and 26.1.1 rebuilt against RSO 2.2.0 because the previously selected release requires unavailable Sodium >=0.9.1. Six experimental dictionaries excluded; no public distribution.",
   "without_language_resources": 3,
   "archive_complete_except_review_codes": 65,
   "archive_partial_historical_keys": 0,
@@ -2038,5 +2090,5 @@
   "snapshot_without_language_resources": 7,
   "pending_snapshots": 0,
   "total_preview_jars": 66,
-  "total_entries_across_jars": 211866
+  "total_entries_across_jars": 201378
 }
