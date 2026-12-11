@@ -2,38 +2,38 @@
   {
     "key": "rso.search_bar_empty",
     "english": "Search options...",
-    "candidate": "Á cesta cilmi…",
+    "candidate": "Cesta cilmi…",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.collapsed",
     "english": "collapsed",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Holtaina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.expanded",
     "english": "expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Latyaina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cilmë sina lá ná yuhtaina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á nanquerë %s ana i nótulca mirma",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á hehta i vistar %s",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
@@ -62,20 +62,20 @@
   {
     "key": "rso.controller.guide.toggle",
     "english": "Toggle",
-    "candidate": "Á virya",
+    "candidate": "Lanwista",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_value",
     "english": "Next Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Enta mirma",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.adjust_value",
     "english": "Adjust Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista mirma",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.done",
@@ -86,50 +86,50 @@
   {
     "key": "rso.controller.guide.edit_slider",
     "english": "Edit Slider Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista licil mirma",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit",
     "english": "Edit",
-    "candidate": "Á vista",
+    "candidate": "Vista",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.expand",
     "english": "Expand",
-    "candidate": "Á latya",
+    "candidate": "Latya",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.collapse",
     "english": "Collapse",
-    "candidate": "Á holta",
+    "candidate": "Holta",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nótulca",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.undo",
     "english": "Undo",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nanquerë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nöa lassë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Enta lassë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.page",
@@ -140,14 +140,14 @@
   {
     "key": "rso.options.group.general",
     "english": "General",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ilyë cilmi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.name",
     "english": "Enable Reese's Sodium Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á vehta Reese's Sodium Options",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.tooltip",
@@ -158,8 +158,8 @@
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cenima",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.behavior",
@@ -170,8 +170,8 @@
   {
     "key": "rso.options.group.support",
     "english": "Support",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tultalë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.name",
@@ -212,26 +212,26 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cilina comë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
     "english": "All Expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ilyë latyainë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
     "english": "Manual",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Manten",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.name",
     "english": "Tab Headers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lassion essi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.tooltip",
@@ -242,8 +242,8 @@
   {
     "key": "rso.options.collapse_single_page_groups.name",
     "english": "Collapse Single-Page Groups",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á holta comir er lassëo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.collapse_single_page_groups.tooltip",
@@ -290,8 +290,8 @@
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Quiler",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
@@ -326,8 +326,8 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nuhtaina lelië",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.tooltip",
@@ -374,20 +374,20 @@
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á nurta i cilmi ya lá hirnel",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.tooltip",
     "english": "Hides options that do not match the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nurta i cilmi ya lá hirnel i cestassë.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á nurta i lassi yar lá hirnel",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
@@ -410,14 +410,14 @@
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
     "english": "Shown",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apantaina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.hidden",
     "english": "Hidden",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nurtaina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.name",
@@ -446,8 +446,8 @@
   {
     "key": "rso.options.focus_border_mode.value.never",
     "english": "Never",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Allumë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.name",
@@ -500,8 +500,8 @@
   {
     "key": "rso.options.support_project.name",
     "english": "Support the project via Ko-fi",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á anta tultalë i carmenna ter Ko-fi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.tooltip",
@@ -512,8 +512,8 @@
   {
     "key": "rso.options.other_projects.name",
     "english": "Check out my other projects",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á cenë i exë carmar ninya",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.tooltip",
