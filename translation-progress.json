@@ -3,20 +3,18 @@
   "rso_version": "2.2.9",
   "target_locale_codes": 145,
   "english_baseline": 1,
-  "complete_non_en_us_codes": 135,
-  "completed_including_english": 136,
+  "complete_non_en_us_codes": 137,
+  "completed_including_english": 138,
   "remaining": [
     "got_de",
-    "jbo_en",
     "nah",
     "ovd",
     "pls",
     "qya_aa",
-    "tlh_aa",
     "tzo_mx",
     "vp_vl"
   ],
-  "missing_entries_supplied": 11973,
+  "missing_entries_supplied": 12155,
   "validation": "exact key sets, nonempty strings, placeholders, preserved URLs, UTF-8, no upstream override; no in-game or native-speaker review yet",
   "locales": {
     "af_za": {
@@ -509,6 +507,13 @@
       "source": "ChatGPT-authored full dictionary; upstream keys preserved in generated add-on",
       "native_review": false
     },
+    "jbo_en": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full experimental constructed-language draft; descriptive technical paraphrases, not expert-approved; linguistic review required",
+      "native_review": false
+    },
     "jv_id": {
       "official_keys": 0,
       "addon_keys": 91,
@@ -857,6 +862,13 @@
       "addon_keys": 91,
       "merged_keys": 91,
       "source": "ChatGPT-authored Filipino interface dictionary reused for Tagalog; native review pending",
+      "native_review": false
+    },
+    "tlh_aa": {
+      "official_keys": 0,
+      "addon_keys": 91,
+      "merged_keys": 91,
+      "source": "ChatGPT-authored full experimental constructed-language draft; descriptive technical paraphrases, not expert-approved; linguistic review required",
       "native_review": false
     },
     "tok": {
