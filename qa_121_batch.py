@@ -12,7 +12,7 @@ def setup(mc,loader):
  row=next(r for r in matrix['stable'] if r['mc']==mc and r['loader']==loader)
  a=modern.load(P/'upstream/backports'/f"{row['id']}.json")
  keys=len(a['languages']['en_us']);locales=row['language_files']
- donor=A/('historical-wave1/qa-fabric-'+mc if mc=='1.21.11' else 'compatibility-wave3/qa-fabric-'+mc)
+ donor=A/('historical-wave1/qa-fabric-'+mc if mc in ('1.21.11','1.21.1') else 'compatibility-wave3/qa-fabric-'+mc)
  args=[json.loads(l) for l in (donor/'java-args.txt').read_text(encoding='utf-8-sig').splitlines() if l.strip()]
  fcp=[Path(x) for x in args[args.index('-cp')+1].split(';')]
  q=Q/(mc+'-'+loader);q.mkdir(exist_ok=True)
@@ -24,7 +24,9 @@ def setup(mc,loader):
  assert hashlib.sha512(orig.read_bytes()).hexdigest()==a['sha512']
  shutil.copy2(addon,mods/addon.name);shutil.copy2(orig,mods/('rso-upstream-'+row['id']+'.jar'))
  # Exact upstream Sodium release, verified by hash and metadata.
- req={'1.21.11':'0.8.15+mc1.21.11','1.21.10':'0.7.3+mc1.21.10','1.21.9':'0.7.3+mc1.21.10','1.21.8':'0.7.3+mc1.21.8','1.21.7':'0.6.13+mc1.21.6','1.21.6':'0.6.13+mc1.21.6','1.21.5':'0.6.13+mc1.21.5','1.21.4':'0.6.13+mc1.21.4'}[mc]
+ req={'1.21.11':'0.8.15+mc1.21.11','1.21.10':'0.7.3+mc1.21.10','1.21.9':'0.7.3+mc1.21.10','1.21.8':'0.7.3+mc1.21.8','1.21.7':'0.6.13+mc1.21.6','1.21.6':'0.6.13+mc1.21.6','1.21.5':'0.6.13+mc1.21.5','1.21.4':'0.6.13+mc1.21.4','1.21.3':'0.6.13+mc1.21.3','1.21.2':'0.6.13+mc1.21.3','1.21.1':'0.8.15+mc1.21.1','1.21':'0.6.13+mc1.21.1'}[mc]
+ if mc=='1.21.1' and loader=='quilt':req='0.6.13+mc1.21.1'
+ if mc=='1.21.2' and loader=='neoforge':req='0.6.0-beta.5+mc1.21.3'
  source=inspect.getsource(base.sodium).replace("'[\"26.4\"]'",repr(json.dumps([mc])))
  ns=dict(base.__dict__);exec(source,ns)
  sod,dep=ns['sodium']('neoforge' if loader=='neoforge' else 'fabric',req,mods)
@@ -32,7 +34,7 @@ def setup(mc,loader):
  probe=probe.replace('GuiGraphicsExtractor','GuiGraphics').replace('method="extractRenderState"','method="render"').replace('GuiGraphics graphics,CallbackInfo ci','GuiGraphics graphics,int mouseX,int mouseY,float delta,CallbackInfo ci').replace("'25','-cp'","'21','-cp'")
  probe=probe.replace('setScreenAndShow','setScreen')
  probe=probe.replace('Object tab=getClass().getMethod("rso$getSelectedTabKey").invoke(this);','Object tab=getClass().getName();')
- if keys==3:
+ if keys==3 and mc!='1.21.11':
   probe=probe.replace('Class<?> c=Class.forName("me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen");','Class<?> c=Class.forName("me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"); Class<?> pages=Class.forName("net.caffeinemc.mods.sodium.client.gui.SodiumGameOptionPages"); java.util.List<?> opts=java.util.List.of(pages.getMethod("general").invoke(null),pages.getMethod("quality").invoke(null),pages.getMethod("performance").invoke(null),pages.getMethod("advanced").invoke(null));')
   probe=probe.replace('c.getConstructor(Screen.class).newInstance((Screen)(Object)this)','c.getConstructor(Screen.class,java.util.List.class).newInstance((Screen)(Object)this,opts)')
  g=modern.load(P/'upstream/game-metadata'/f'{mc}.json')
@@ -40,7 +42,7 @@ def setup(mc,loader):
  assert official
  cp=[p for p in fcp if p not in official]
  if loader=='neoforge':
-  nd=P.parent/'jei-runtime-12111-stable' if mc=='1.21.11' else A/('compatibility-wave3/qa-'+mc)
+  nd=P.parent/'jei-runtime-12111-stable' if mc=='1.21.11' else A/(('historical-wave1/qa-' if mc=='1.21.1' else 'compatibility-wave3/qa-')+mc)
   nf=row['neoforge_compile_version']
   art=nd/'build/moddev/artifacts'/f'neoforge-{nf}.jar';assert art.exists(),art
   cp.append(art)
@@ -51,9 +53,10 @@ def setup(mc,loader):
   # Remove any test-specific dependency/source customization from donor, use minimal project.
   plugin=re.search(r"id 'net.neoforged.moddev' version '([^']+)'",script)
   assert plugin,script[:500]
+  if mc=='1.21.1':nf='21.1.262'
   (q/'build.gradle').write_text("plugins { id 'java-library'; id 'net.neoforged.moddev' version '"+plugin[1]+"' }\njava.toolchain.languageVersion = JavaLanguageVersion.of(21)\nneoForge { version = '"+nf+"'; runs { client { client(); gameDirectory = project.file('run'); jvmArgument '-Xmx2G' } } }\n",encoding='utf-8')
   gradle=next((P.parent/'build-tools/gradle-9.4.1').rglob('gradle.bat'))
-  cmd=['cmd.exe','/d','/c',str(gradle),'--offline','--no-daemon','runClient']
+  cmd=['cmd.exe','/d','/c',str(gradle)]+([] if mc=='1.21.1' else ['--offline'])+['--no-daemon','runClient']
   lv=row['fml_compile_version']
   probe=probe.replace('loader/13.0.0','loader/'+lv).replace('loader-13.0.0.jar','loader-'+lv+'.jar')
   cfg=run/'config';cfg.mkdir(exist_ok=True)

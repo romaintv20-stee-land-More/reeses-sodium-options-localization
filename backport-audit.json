@@ -549,5 +549,20 @@
       "fabric"
     ],
     "sha512": "c34d26c4decc5f8091dc95998342a65bd7a6bbeda83c4b0dd59ef90d04157e9e7dc57c7ce8811c3d3923ed0396282c432ebeba6839815b79dde08d14b4ff867c"
+  },
+  {
+    "id": "icTy71Cf",
+    "keys": 3,
+    "exact_matches": 3,
+    "unmatched": {},
+    "filename": "reeses-sodium-options-neoforge-1.8.0-beta.5+mc1.21.3.jar",
+    "game_versions": [
+      "1.21.2",
+      "1.21.3"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "sha512": "82e28e2be0c80b9636c20c876bb7b07f4899cf1d10bb2915d3fa59233551bbe0c542a30fd656439f4ff93a7f1f0307290b259afcbbefc812c245465efe01ca7b"
   }
 ]
