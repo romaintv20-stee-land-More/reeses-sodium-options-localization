@@ -135,6 +135,9 @@ def build(r):
   # Quilt officially lists this upstream artifact; its Fabric compatibility remains to be runtime tested.
   assert upstream['id']=='reeses-sodium-options' and upstream.get('license')=='MIT'
   mod={'schemaVersion':1,'id':'reeses-sodium-options-localization','version':version,'name':name,'description':'AI-assisted translation preview; incomplete keys use upstream English fallback.','environment':'client','license':'MIT','authors':['Romain Collonge'],'contact':{'sources':repo},'depends':{'minecraft':upstream['depends']['minecraft'] if mc=='26.4-rc-2' else '='+mc,'java':'>='+str(g['java']),upstream['id']:'='+upstream['version']}}
+  if mc=='1.16.5':
+   mod['depends']['fabric']='>=0.42.0'
+   info['additional_required_dependency']='Fabric API >=0.42.0 (1.16.5 resource loader)'
   entries['fabric.mod.json']=json.dumps(mod,indent=2).encode()
   info['upstream_mod_version']=upstream['version']
   info['quilt_uses_fabric_metadata']=l=='quilt'

@@ -2,7 +2,7 @@
   "stable_combinations": 68,
   "snapshot_combinations": 8,
   "archive_validated": 65,
-  "runtime_validated": 55,
+  "runtime_validated": 64,
   "pending_stable": 0,
   "stable": [
     {
@@ -23,7 +23,8 @@
         "locale_dictionaries_checked": 138,
         "gui_locale": "de_de",
         "addon_sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9"
-      }
+      },
+      "upstream_mod_version": "2.2.9+mc26.4"
     },
     {
       "mc": "26.4",
@@ -43,7 +44,8 @@
         "locale_dictionaries_checked": 138,
         "gui_locale": "de_de",
         "addon_sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f"
-      }
+      },
+      "upstream_mod_version": "2.2.9+mc26.4"
     },
     {
       "mc": "26.3",
@@ -2086,7 +2088,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19-fabric.jar",
       "sha256": "4b04042400c9c8b20555cba71362ae9c1b816e872a823474860154d0750952ec",
-      "size": 29145
+      "size": 29145,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 122,
+        "locale_dictionaries_checked": 122,
+        "gui_locale": "de_de",
+        "addon_sha256": "4b04042400c9c8b20555cba71362ae9c1b816e872a823474860154d0750952ec"
+      }
     },
     {
       "mc": "1.19.1",
@@ -2110,7 +2120,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.1-fabric.jar",
       "sha256": "acb10be8a6dfdb9a48a7e72eee71c1d952f386a946da45f412a75877e142d8ba",
-      "size": 29145
+      "size": 29145,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 122,
+        "locale_dictionaries_checked": 122,
+        "gui_locale": "de_de",
+        "addon_sha256": "acb10be8a6dfdb9a48a7e72eee71c1d952f386a946da45f412a75877e142d8ba"
+      }
     },
     {
       "mc": "1.19.2",
@@ -2134,7 +2152,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.2-fabric.jar",
       "sha256": "f5d5e25a7c5482a39633e41973a1cdb0ca62fccf7e6e84d29a8ac8f20099e0b3",
-      "size": 29145
+      "size": 29145,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 122,
+        "locale_dictionaries_checked": 122,
+        "gui_locale": "de_de",
+        "addon_sha256": "f5d5e25a7c5482a39633e41973a1cdb0ca62fccf7e6e84d29a8ac8f20099e0b3"
+      }
     },
     {
       "mc": "1.19.3",
@@ -2163,7 +2189,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.3-fabric.jar",
       "sha256": "8dc6c093bccd5485e3d874c8b15db612e292a8eddd7bdeaa803dec733c06d751",
-      "size": 32735
+      "size": 32735,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 138,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "8dc6c093bccd5485e3d874c8b15db612e292a8eddd7bdeaa803dec733c06d751"
+      }
     },
     {
       "mc": "1.20",
@@ -2229,7 +2263,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.4-fabric.jar",
       "sha256": "68dc4d74cb810de0ce92c355a65b3923912b85aa846b0cdace2e6dc8d7bd04c7",
-      "size": 32734
+      "size": 32734,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 138,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "68dc4d74cb810de0ce92c355a65b3923912b85aa846b0cdace2e6dc8d7bd04c7"
+      }
     },
     {
       "mc": "1.18.2",
@@ -2253,7 +2295,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.18.2-fabric.jar",
       "sha256": "e4549921ae5172b34fd4f353f385fb272b424d00546b064845cc30366613b9fc",
-      "size": 29144
+      "size": 29144,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 122,
+        "locale_dictionaries_checked": 122,
+        "gui_locale": "de_de",
+        "addon_sha256": "e4549921ae5172b34fd4f353f385fb272b424d00546b064845cc30366613b9fc"
+      }
     },
     {
       "mc": "1.17.1",
@@ -2277,7 +2327,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.17.1-fabric.jar",
       "sha256": "0bf5fc521d06824b7ef9718d0ae96ec6f0b7d4913fc267c0cee0d19e4ad94101",
-      "size": 28906
+      "size": 28906,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 121,
+        "locale_dictionaries_checked": 121,
+        "gui_locale": "de_de",
+        "addon_sha256": "0bf5fc521d06824b7ef9718d0ae96ec6f0b7d4913fc267c0cee0d19e4ad94101"
+      }
     },
     {
       "mc": "1.16.5",
@@ -2300,8 +2358,21 @@
       "upstream_mod_version": "1.6.3+mc1.16.5-build.86",
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.16.5-fabric.jar",
-      "sha256": "ddcfb828549cafaf0779ed1d792a90bbc008eca03443d1fdf42fbdbfeff4586c",
-      "size": 29338
+      "sha256": "dc5d8f01b1c9ab02636db456fe15d280e683a31c09712aeff00ec9197c04c55a",
+      "size": 29350,
+      "additional_required_dependency": "Fabric API >=0.42.0 (1.16.5 resource loader)",
+      "previous_build": {
+        "sha256": "ddcfb828549cafaf0779ed1d792a90bbc008eca03443d1fdf42fbdbfeff4586c",
+        "reason": "Sodium 0.2.0 does not bundle Fabric resource loader. Runtime test showed untranslated key until Fabric API installed."
+      },
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 123,
+        "locale_dictionaries_checked": 123,
+        "gui_locale": "de_de",
+        "addon_sha256": "dc5d8f01b1c9ab02636db456fe15d280e683a31c09712aeff00ec9197c04c55a"
+      }
     },
     {
       "mc": "1.18",
@@ -2359,7 +2430,15 @@
       "quilt_uses_fabric_metadata": false,
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-rc-2-fabric.jar",
       "sha256": "81842a7b9d62f0ff57964e774a1cec986de12db9e6dabe644f0a2beaf633cb90",
-      "size": 336714
+      "size": 336714,
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-final.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "81842a7b9d62f0ff57964e774a1cec986de12db9e6dabe644f0a2beaf633cb90"
+      }
     },
     {
       "mc": "1.19.3-pre1",
@@ -2425,7 +2504,7 @@
       "reason": "All 12 listed alternative releases were checked; no language resources or matching RSO search-key/literal indicators found. No empty add-on generated."
     }
   ],
-  "note": "66 applicable preview JARs archive-validated; ten combinations without upstream language resources. 55 live language-loader and GUI tests passed; 11 not yet validated. Six experimental dictionaries excluded; no public distribution.",
+  "note": "66 preview archives checked. 64 live language-loader and GUI tests passed, 2 dependency-blocked, 0 pending. Ten inventoried combinations have no upstream language resources. Six experimental dictionaries excluded; no public distribution.",
   "without_language_resources": 3,
   "archive_complete_except_review_codes": 65,
   "archive_partial_historical_keys": 0,
@@ -2434,5 +2513,457 @@
   "snapshot_without_language_resources": 7,
   "pending_snapshots": 0,
   "total_preview_jars": 66,
-  "total_entries_across_jars": 201384
+  "total_entries_across_jars": 201384,
+  "publication_candidates": [
+    {
+      "mc": "26.4",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-fabric.jar",
+      "sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
+      "upstream_mod_version": "2.2.9+mc26.4"
+    },
+    {
+      "mc": "26.4",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-neoforge.jar",
+      "sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
+      "upstream_mod_version": "2.2.9+mc26.4"
+    },
+    {
+      "mc": "26.3",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-fabric.jar",
+      "sha256": "4531f569edecff549613c4c1ef46af0283637c21ccd509b01e86e7b378154e11",
+      "upstream_mod_version": "2.2.9+mc26.3"
+    },
+    {
+      "mc": "26.3",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.3-neoforge.jar",
+      "sha256": "6dc3a5a840e9b308b5416d9ac72d5fc100b0c3fc68db64e2bd858b817270df39",
+      "upstream_mod_version": "2.2.9+mc26.3"
+    },
+    {
+      "mc": "26.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-fabric.jar",
+      "sha256": "770e6cfef716f52c63a0ede26e13b67fa2cd367fb77af9e2a33e8da829f64e3c",
+      "upstream_mod_version": "2.2.9+mc26.2"
+    },
+    {
+      "mc": "26.2",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.2-neoforge.jar",
+      "sha256": "f306d14e9072c069e9034689877da30f5967ed705be18c9d6a465fb995697557",
+      "upstream_mod_version": "2.2.9+mc26.2"
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-fabric.jar",
+      "sha256": "6bcfcaae3ee1ce5ca18890582e28e6d352bf47fa46d2fcbee25ed72968f7bdcf",
+      "upstream_mod_version": "2.2.9+mc26.1.2"
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.2-neoforge.jar",
+      "sha256": "fff4f4b3d515cc7fbc3705a7bf8ebe078e28f6409ba4c7de112cd4180a9eb856",
+      "upstream_mod_version": "2.2.9+mc26.1.2"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-fabric.jar",
+      "sha256": "fe4f6e5f4bde2060f09adb8365353d741e1666f86c6b3be69beb38ba0c6c3478",
+      "upstream_mod_version": "2.2.9+mc1.21.11"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-neoforge.jar",
+      "sha256": "7ce54d9352e89e8a9ff4fea4ee41bf53cc0188a1817386a492cb5ef03915ae58",
+      "upstream_mod_version": "2.2.9+mc1.21.11"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-fabric.jar",
+      "sha256": "e1db800c73a092d60ae1a38965442c4779f884ef42ca95f9f64afaacabe020ed",
+      "upstream_mod_version": "2.2.9+mc1.21.1"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-neoforge.jar",
+      "sha256": "1942f7b177349d8f0625a0b6920bea7ed5cc95c0fa787a1bcebffa0eba99c048",
+      "upstream_mod_version": "2.2.9+mc1.21.1"
+    },
+    {
+      "mc": "26.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-fabric.jar",
+      "sha256": "dde619facd7f92c614da0e74ec3279929ca2da0063aa9706a60c683bae97735e",
+      "upstream_mod_version": "2.2.0+mc26.1.2"
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-fabric.jar",
+      "sha256": "9492632e693671f3823a72950e431204734e5012e50ab0f3b87f194f622d8e79",
+      "upstream_mod_version": "2.2.0+mc26.1.2"
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1.1-neoforge.jar",
+      "sha256": "d8b25a04a81178bd5df98e9e1e16619e26f7dd094332327671e336615b7f0255",
+      "upstream_mod_version": "2.2.0+mc26.1.2"
+    },
+    {
+      "mc": "26.1",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.1-neoforge.jar",
+      "sha256": "52436b9f64a4abea1a261adab0c1594c0d5b7ce16599f7ea1af4db35e4103a86",
+      "upstream_mod_version": "2.1.0+mc26.1.2"
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.11-quilt.jar",
+      "sha256": "c04b6b767b763bdc0653009bcd48b4caf3b9e776e4718a8dc5d3594580257206",
+      "upstream_mod_version": "2.0.3+mc1.21.11"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-fabric.jar",
+      "sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "upstream_mod_version": "1.8.6+mc1.21.10"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-quilt.jar",
+      "sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "upstream_mod_version": "1.8.6+mc1.21.10"
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.9-fabric.jar",
+      "sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "upstream_mod_version": "1.8.6+mc1.21.10"
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.9-quilt.jar",
+      "sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "upstream_mod_version": "1.8.6+mc1.21.10"
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.10-neoforge.jar",
+      "sha256": "a6483c91b3f557872033e91895b9834f6a9e5b7c84e010243a562672e0732e8d",
+      "upstream_mod_version": "1.8.6+mc1.21.10"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-neoforge.jar",
+      "sha256": "c35bfca7feb442623e712093a48d348d47d83a10d43b8c9940a776b564811034",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-neoforge.jar",
+      "sha256": "9d610d1f9c0cf903d96e718dac426b02e0315288421d0c71d5eb1becad50730e",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-neoforge.jar",
+      "sha256": "3d6a52e6a63e5e395ecb176b7bb8502042cdc229dfcf9e95b0382ca140fde6fb",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-fabric.jar",
+      "sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.6-quilt.jar",
+      "sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-fabric.jar",
+      "sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.7-quilt.jar",
+      "sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-fabric.jar",
+      "sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.8-quilt.jar",
+      "sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "upstream_mod_version": "1.8.4+mc1.21.6"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-neoforge.jar",
+      "sha256": "1115842a97099ee1a3b08cc1a594af6b81ed75fc8d1202d3a575c327e8d59413",
+      "upstream_mod_version": "1.8.0-beta.5+mc1.21.3"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-neoforge.jar",
+      "sha256": "eab97f67c6a69dc0e1d4b3cc7ab8a27536765f3bce32fa616b517a0ad91801d8",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-neoforge.jar",
+      "sha256": "17eb97e7c07e2e7566d8c51101d95e21bffdcfaf01ac46788d1a786523c91bfa",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "neoforge",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-neoforge.jar",
+      "sha256": "c50673c19d0ad8592d3f7bf4a67df74ff67e51b354842ad064fa434a778b00ae",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21-fabric.jar",
+      "sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21-quilt.jar",
+      "sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.1-quilt.jar",
+      "sha256": "bfa500a72146006b099fc4b9c23a1a40c947d2e1d620e2e4596aa7ab005d09b6",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-fabric.jar",
+      "sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.2-quilt.jar",
+      "sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-fabric.jar",
+      "sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.3-quilt.jar",
+      "sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-fabric.jar",
+      "sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.4-quilt.jar",
+      "sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-fabric.jar",
+      "sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.21.5-quilt.jar",
+      "sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "upstream_mod_version": "1.8.3+mc1.21.4"
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.5-fabric.jar",
+      "sha256": "665b252868ce5f12dc5d07678fb6940f847e639b584dce284a757ae8214c4920",
+      "upstream_mod_version": "1.7.3+mc1.20.6"
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.6-fabric.jar",
+      "sha256": "dcc8c3d87d2f7e468319301503bbd82d3ec00cc0a37f7f7bd17f39944eded0be",
+      "upstream_mod_version": "1.7.3+mc1.20.6"
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.5-quilt.jar",
+      "sha256": "54e9c7a2b05668f4716b495d2dc1d6c90c632774673928658da15f71748681e6",
+      "upstream_mod_version": "1.7.2+mc1.20.5-build.103"
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "quilt",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.6-quilt.jar",
+      "sha256": "7c9da07e787e388be6009f1844b978831ca373c5e28b87ea3f1643e454b73299",
+      "upstream_mod_version": "1.7.2+mc1.20.5-build.103"
+    },
+    {
+      "mc": "1.20.3",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.3-fabric.jar",
+      "sha256": "e50e589824fcfeb25edaa1e4668aecd38fc2c866ed8f46aff84d827ea590f6b0",
+      "upstream_mod_version": "1.7.2+mc1.20.4-build.102"
+    },
+    {
+      "mc": "1.20.4",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.4-fabric.jar",
+      "sha256": "f19202c2d68532734aeeca35b343dcb15008106009967e16acd80fc00181695c",
+      "upstream_mod_version": "1.7.2+mc1.20.4-build.102"
+    },
+    {
+      "mc": "1.20.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.1-fabric.jar",
+      "sha256": "ac6f48c33554142efa41dd29c4a33ce6b2b7216356ac107b45bf99caaa1016aa",
+      "upstream_mod_version": "1.7.2+mc1.20.1-build.101"
+    },
+    {
+      "mc": "1.20.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20.2-fabric.jar",
+      "sha256": "de59571007e446d8b0f5b73e5d31e25224e02c279c2055c8f48a46e56104a15a",
+      "upstream_mod_version": "1.7.0+mc1.20.2-build.97"
+    },
+    {
+      "mc": "1.19",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19-fabric.jar",
+      "sha256": "4b04042400c9c8b20555cba71362ae9c1b816e872a823474860154d0750952ec",
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93"
+    },
+    {
+      "mc": "1.19.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.1-fabric.jar",
+      "sha256": "acb10be8a6dfdb9a48a7e72eee71c1d952f386a946da45f412a75877e142d8ba",
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93"
+    },
+    {
+      "mc": "1.19.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.2-fabric.jar",
+      "sha256": "f5d5e25a7c5482a39633e41973a1cdb0ca62fccf7e6e84d29a8ac8f20099e0b3",
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93"
+    },
+    {
+      "mc": "1.19.3",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.3-fabric.jar",
+      "sha256": "8dc6c093bccd5485e3d874c8b15db612e292a8eddd7bdeaa803dec733c06d751",
+      "upstream_mod_version": "1.6.4+mc1.19.2-build.93"
+    },
+    {
+      "mc": "1.20",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.20-fabric.jar",
+      "sha256": "1b98ea667d00e7b0f25d368bfb18618f267867fc6221f4c2451d33809f2e4342",
+      "upstream_mod_version": "1.6.3+mc1.20.1-build.92"
+    },
+    {
+      "mc": "1.19.4",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.19.4-fabric.jar",
+      "sha256": "68dc4d74cb810de0ce92c355a65b3923912b85aa846b0cdace2e6dc8d7bd04c7",
+      "upstream_mod_version": "1.6.3+mc1.19.4-build.90"
+    },
+    {
+      "mc": "1.18.2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.18.2-fabric.jar",
+      "sha256": "e4549921ae5172b34fd4f353f385fb272b424d00546b064845cc30366613b9fc",
+      "upstream_mod_version": "1.6.3+mc1.18.2-build.88"
+    },
+    {
+      "mc": "1.17.1",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.17.1-fabric.jar",
+      "sha256": "0bf5fc521d06824b7ef9718d0ae96ec6f0b7d4913fc267c0cee0d19e4ad94101",
+      "upstream_mod_version": "1.6.3+mc1.17.1-build.87"
+    },
+    {
+      "mc": "1.16.5",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc1.16.5-fabric.jar",
+      "sha256": "dc5d8f01b1c9ab02636db456fe15d280e683a31c09712aeff00ec9197c04c55a",
+      "upstream_mod_version": "1.6.3+mc1.16.5-build.86"
+    },
+    {
+      "mc": "26.4-rc-2",
+      "loader": "fabric",
+      "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-rc-2-fabric.jar",
+      "sha256": "81842a7b9d62f0ff57964e774a1cec986de12db9e6dabe644f0a2beaf633cb90",
+      "upstream_mod_version": "2.2.7-beta.1+mc26.4-rc-2"
+    }
+  ],
+  "runtime_blocked": 2,
+  "runtime_pending": 0
 }
