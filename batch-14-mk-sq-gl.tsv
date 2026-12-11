@@ -1,0 +1,91 @@
+0|Пребарај опции…|Kërko opsione…|Buscar opcións…
+1|собрано|e palosur|contraído
+2|проширено|e zgjeruar|expandido
+3|Оваа опција не е достапна|Ky opsion nuk është i disponueshëm|Esta opción non está dispoñible
+4|Врати ја стандардната вредност за %s|Rikthe vlerën e parazgjedhur të %s|Restablecer o valor predeterminado de %s
+5|Поништи ги промените за %s|Zhbëj ndryshimet e %s|Desfacer os cambios de %s
+6|Вертикална лента за лизгање|Shirit vertikal i lëvizjes|Barra de desprazamento vertical
+7|Хоризонтална лента за лизгање|Shirit horizontal i lëvizjes|Barra de desprazamento horizontal
+8|Притисни ја стрелката нагоре или надолу за лизгање|Shtyp shigjetën lart ose poshtë për të lëvizur|Preme a frecha arriba ou abaixo para desprazarte
+9|Притисни ја стрелката налево или надесно за лизгање|Shtyp shigjetën majtas ose djathtas për të lëvizur|Preme a frecha esquerda ou dereita para desprazarte
+10|Префрли|Ndërro|Alternar
+11|Следна вредност|Vlera tjetër|Seguinte valor
+12|Приспособи вредност|Rregullo vlerën|Axustar o valor
+13|Готово|U krye|Feito
+14|Уреди ја вредноста на лизгачот|Ndrysho vlerën e rrëshqitësit|Editar o valor do control deslizante
+15|Уреди|Ndrysho|Editar
+16|Прошири|Zgjero|Expandir
+17|Собери|Palos|Contraer
+18|Врати стандардно|Rivendos|Restablecer
+19|Поништи|Zhbëj|Desfacer
+20|Претходно јазиче|Skeda e mëparshme|Lapela anterior
+21|Следно јазиче|Skeda tjetër|Seguinte lapela
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Општо|Të përgjithshme|Xeral
+24|Овозможи Reese's Sodium Options|Aktivizo Reese's Sodium Options|Activar Reese's Sodium Options
+25|Го заменува екранот со опции на Sodium со Reese's Sodium Options. Кога е исклучено, се прикажува стандардниот екран на Sodium. Примената на оваа опција повторно го отвора екранот.|Zëvendëson ekranin e opsioneve të Sodium me Reese's Sodium Options. Kur çaktivizohet, shfaqet ekrani i parazgjedhur i Sodium. Zbatimi i këtij opsioni e rihap ekranin.|Substitúe a pantalla de opcións de Sodium pola de Reese's Sodium Options. Cando se desactiva, móstrase a pantalla predeterminada de Sodium. Ao aplicar esta opción, a pantalla ábrese de novo.
+26|Изглед|Pamja|Aparencia
+27|Однесување|Sjellja|Comportamento
+28|Поддршка|Mbështetja|Apoio
+29|Икони во заглавијата на јазичињата|Ikonat në titujt e skedave|Iconas nas cabeceiras das lapelas
+30|Одредува дали иконите на модовите се прикажуваат во заглавијата на јазичињата.|Përcakton nëse ikonat e modifikimeve shfaqen në titujt e skedave.|Determina se se amosan as iconas dos mods nas cabeceiras das lapelas.
+31|Ознаки за верзија во заглавијата|Etiketat e versioneve në titujt e skedave|Etiquetas de versión nas cabeceiras
+32|Одредува дали ознаките за верзии на модовите се прикажуваат во заглавијата на јазичињата.|Përcakton nëse etiketat e versioneve të modifikimeve shfaqen në titujt e skedave.|Determina se se amosan as etiquetas de versión dos mods nas cabeceiras das lapelas.
+33|Режим на собирање на заглавијата|Mënyra e palosjes së titujve të skedave|Modo de contracción das cabeceiras
+34|Одредува како се прошируваат и собираат заглавијата на јазичињата на модовите во страничната лента.|Përcakton si zgjerohen dhe palosen titujt e skedave të modifikimeve në shiritin anësor.|Determina como se expanden e contraen as cabeceiras das lapelas dos mods na barra lateral.
+35|Избрана група|Grupi i zgjedhur|Grupo seleccionado
+36|Сите проширени|Të gjitha të zgjeruara|Todos expandidos
+37|Рачно|Me dorë|Manual
+38|Заглавија на јазичиња|Titujt e skedave|Cabeceiras das lapelas
+39|Ги прикажува редовите со заглавија на модовите кога режимот на собирање е поставен на Сите проширени.|Shfaq rreshtat e titujve të modifikimeve kur mënyra e palosjes është Të gjitha të zgjeruara.|Amosa as filas de cabeceiras dos mods cando o modo de contracción está en Todos expandidos.
+40|Собери групи со една страница|Palos grupet me një faqe|Contraer os grupos dunha páxina
+41|За модови со една страница го прикажува само заглавието на јазичето наместо и дополнително јазиче за страницата.|Për modifikimet me një faqe shfaq vetëm titullin e skedës, pa një skedë shtesë për faqen.|Nos mods dunha soa páxina amosa só a cabeceira, sen unha lapela adicional para a páxina.
+42|Групи што може да се соберат|Grupe të palosshme|Grupos contraíbles
+43|Овозможува кликнување на заглавијата на групите со опции за собирање или проширување на опциите под нив.|Lejon klikimin mbi titujt e grupeve të opsioneve për të palosur ose zgjeruar opsionet poshtë tyre.|Permite premer nas cabeceiras dos grupos de opcións para contraer ou expandir as opcións inferiores.
+44|Доцнење на описите|Vonesa e këshillave|Atraso das indicacións emerxentes
+45|Одредува колку долго покажувачот треба да остане над опцијата пред да се прикаже нејзиниот опис.|Përcakton sa kohë duhet të qëndrojë treguesi mbi një opsion përpara se të shfaqet këshilla e tij.|Determina canto tempo debe permanecer o punteiro sobre unha opción antes de amosar a súa indicación emerxente.
+46|Идентификатори на опции во описите|Identifikuesit e opsioneve në këshilla|Identificadores das opcións nas indicacións
+47|Ги прикажува идентификаторите на опциите на врвот на нивните описи.|Shfaq identifikuesit e opsioneve në krye të këshillave përkatëse.|Amosa os identificadores das opcións na parte superior das súas indicacións.
+48|Теми со бои|Temat e ngjyrave|Temas de cores
+49|Одредува дали копчињата за јазичиња, контролите и рабовите на описите ја користат темата со бои на секој мод.|Përcakton nëse butonat e skedave, kontrollet e opsioneve dhe kufijtë e këshillave përdorin temën e ngjyrave të çdo modifikimi.|Determina se os botóns das lapelas, os controis e os bordos das indicacións usan o tema de cores de cada mod.
+50|Заглавија и ознаки во боите на темата|Tituj dhe etiketa sipas temës|Cabeceiras e etiquetas temáticas
+51|Ја применува темата со бои на секој мод на заглавијата на јазичињата, иконите и ознаките на групите со опции.|Zbaton temën e ngjyrave të çdo modifikimi te titujt e skedave, ikonat dhe etiketat e grupeve të opsioneve.|Aplica o tema de cores de cada mod ás cabeceiras das lapelas, ás iconas e ás etiquetas dos grupos de opcións.
+52|Рабови на описите во боите на темата|Kufij të këshillave sipas temës|Bordos temáticos das indicacións
+53|Ја применува темата со бои на секој мод на рабовите на описите на неговите опции.|Zbaton temën e ngjyrave të çdo modifikimi te kufijtë e këshillave të opsioneve të tij.|Aplica o tema de cores de cada mod aos bordos das indicacións das súas opcións.
+54|Намалено движење|Lëvizje e zvogëluar|Movemento reducido
+55|Го исклучува анимираното лизгање на текстот во заглавијата и постепеното исчезнување на покажувачот.|Çaktivizon lëvizjen e animuar të tekstit në titujt e skedave dhe zbehjen graduale të treguesit.|Desactiva o desprazamento animado do texto das cabeceiras e o esvaecemento gradual do cursor.
+56|Менување на вредностите во обратен редослед|Ndërrim i vlerave në rend të kundërt|Alternar os valores en orde inversa
+57|Овозможува десен клик на цикличните контроли за премин кон претходните вредности.|Lejon klikimin me të djathtën mbi kontrollet ciklike për të kaluar te vlerat e mëparshme.|Permite facer clic dereito nos controis cíclicos para volver aos valores anteriores.
+58|Приспособување на лизгачите со Shift и тркалцето|Rregullimi i rrëshqitësve me Shift dhe rrotëzën|Axustar os controis deslizantes con Maiús e a roda
+59|Овозможува приспособување на вредностите на лизгачите со тркалцето на глувчето додека се држи Shift.|Lejon rregullimin e vlerave të rrëshqitësve me rrotëzën e miut duke mbajtur shtypur Shift.|Permite axustar os valores dos controis deslizantes coa roda do rato mentres se mantén premida Maiús.
+60|Ограничување на резултатите од пребарувањето|Kufiri i rezultateve të kërkimit|Límite de resultados da busca
+61|Го одредува најголемиот број соодветни опции што ги враќа пребарувањето.|Përcakton numrin maksimal të opsioneve përputhëse që kthen kërkimi.|Determina o número máximo de opcións coincidentes devoltas pola busca.
+62|Скриј ги опциите што не се совпаѓаат|Fshih opsionet që nuk përputhen|Agochar as opcións non coincidentes
+63|Ги крие опциите што не одговараат на тековното пребарување.|Fsheh opsionet që nuk përputhen me kërkimin aktual.|Agocha as opcións que non coinciden coa busca actual.
+64|Скриј ги јазичињата што не се совпаѓаат|Fshih skedat që nuk përputhen|Agochar as lapelas non coincidentes
+65|Ги крие јазичињата што не содржат опции кои одговараат на тековното пребарување.|Fsheh skedat që nuk përmbajnë asnjë opsion që përputhet me kërkimin aktual.|Agocha as lapelas que non conteñen opcións coincidentes coa busca actual.
+66|Видливост на исклучените опции|Dukshmëria e opsioneve të çaktivizuara|Visibilidade das opcións desactivadas
+67|Одредува дали исклучените опции остануваат видливи или се кријат од списоците со опции.|Përcakton nëse opsionet e çaktivizuara mbeten të dukshme apo fshihen nga listat e opsioneve.|Determina se as opcións desactivadas seguen visibles ou se agochan das listas.
+68|Прикажани|Të dukshme|Visibles
+69|Скриени|Të fshehura|Agochadas
+70|Режим на рамка за фокус|Mënyra e kornizës së fokusit|Modo do bordo de foco
+71|Одредува кога се исцртува рамката за фокус на тастатурата околу контроли во фокус.|Përcakton kur vizatohet korniza e fokusit të tastierës rreth kontrolleve të fokusuara.|Determina cando se debuxa o bordo de foco do teclado arredor dos controis enfocados.
+72|Само тастатура|Vetëm tastiera|Só teclado
+73|Секогаш|Gjithmonë|Sempre
+74|Никогаш|Kurrë|Nunca
+75|Упатства за контролер|Udhëzime për kontrolluesin|Guías do mando
+76|Прикажува контекстуални упатства за копчињата при употреба на контролер.|Shfaq udhëzime të butonave sipas kontekstit gjatë përdorimit të një kontrolluesi.|Amosa indicacións contextuais dos botóns ao usar un mando.
+77|Преклопено копче за враќање|Buton rivendosjeje i mbivendosur|Botón de restablecemento superposto
+78|Прикажува копче за враќање на стандардната вредност кај опциите чија тековна вредност се разликува од стандардната.|Shfaq butonin për rikthimin e vlerës së parazgjedhur te opsionet që kanë një vlerë aktuale të ndryshme nga ajo e parazgjedhur.|Amosa o botón de restablecemento nas opcións cuxo valor actual difire do predeterminado.
+79|Преклопено копче за поништување|Buton zhbërjeje i mbivendosur|Botón de desfacer superposto
+80|Прикажува копче за поништување кај изменетите опции за враќање на применетата вредност.|Shfaq një buton zhbërjeje te opsionet e ndryshuara për të rikthyer vlerën e zbatuar.|Amosa un botón de desfacer nas opcións modificadas para recuperar o valor aplicado.
+81|Секогаш прикажувај копчиња за дејства|Shfaq gjithmonë butonat e veprimeve|Amosar sempre os botóns de acción
+82|Ги задржува копчињата за враќање и поништување видливи кога преклопувањето е овозможено, а недостапните дејства ги прикажува како исклучени.|Mban të dukshëm butonat e rivendosjes dhe zhbërjes kur mbivendosja është aktive, duke shfaqur veprimet e padisponueshme si të çaktivizuara.|Mantén visibles os botóns de restablecemento e desfacer cando a superposición está activada e amosa as accións non dispoñibles como desactivadas.
+83|Поддржи го проектот преку Ko-fi|Mbështet projektin përmes Ko-fi|Apoiar o proxecto mediante Ko-fi
+84|Ја отвора страницата на FlashyReese на Ko-fi во прелистувачот.|Hap faqen e FlashyReese në Ko-fi në shfletuesin tënd.|Abre a páxina de FlashyReese en Ko-fi no navegador.
+85|Погледни ги моите други проекти|Shiko projektet e mia të tjera|Ver os meus outros proxectos
+86|Ја отвора https://flashyreese.me/projects во прелистувачот.|Hap https://flashyreese.me/projects në shfletuesin tënd.|Abre https://flashyreese.me/projects no navegador.
+87|%s мс|%s ms|%s ms
+88|Резултати: %s|Rezultate: %s|%s resultados
+89|Го заменува екранот со опции на Sodium|Zëvendëson ekranin e opsioneve të Sodium|Substitúe a pantalla de opcións de Sodium
+90|Го заменува екранот со опции на Sodium за да го подобри корисничкото искуство.|Zëvendëson ekranin e opsioneve të Sodium për të përmirësuar përvojën e përdoruesit.|Substitúe a pantalla de opcións de Sodium para mellorar a experiencia de usuario.

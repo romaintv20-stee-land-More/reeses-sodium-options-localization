@@ -1,0 +1,91 @@
+0|Maghanap ng mga opsyon…|პარამეტრების ძებნა…|ಆಯ್ಕೆಗಳನ್ನು ಹುಡುಕಿ…
+1|nakasara|ჩაკეცილი|ಕುಗ್ಗಿಸಲಾಗಿದೆ
+2|nakabukas|გაშლილი|ವಿಸ್ತರಿಸಲಾಗಿದೆ
+3|Hindi magagamit ang opsyong ito|ეს პარამეტრი მიუწვდომელია|ಈ ಆಯ್ಕೆ ಲಭ್ಯವಿಲ್ಲ
+4|Ibalik sa default ang %s|%s-ის ნაგულისხმევ მნიშვნელობაზე დაბრუნება|%s ಅನ್ನು ಪೂರ್ವನಿಯೋಜಿತ ಮೌಲ್ಯಕ್ಕೆ ಮರುಹೊಂದಿಸಿ
+5|Bawiin ang mga pagbabago sa %s|%s-ში ცვლილებების გაუქმება|%s ನ ಬದಲಾವಣೆಗಳನ್ನು ರದ್ದುಗೊಳಿಸಿ
+6|Patayong scroll bar|ვერტიკალური გადახვევის ზოლი|ಲಂಬ ಸ್ಕ್ರೋಲ್ ಪಟ್ಟಿ
+7|Pahalang na scroll bar|ჰორიზონტალური გადახვევის ზოლი|ಅಡ್ಡ ಸ್ಕ್ರೋಲ್ ಪಟ್ಟಿ
+8|Pindutin ang Pataas o Pababa para mag-scroll|გადასახვევად დააჭირეთ ზემოთ ან ქვემოთ ისარს|ಸ್ಕ್ರೋಲ್ ಮಾಡಲು ಮೇಲಿನ ಅಥವಾ ಕೆಳಗಿನ ಬಾಣದ ಕೀಲಿಯನ್ನು ಒತ್ತಿ
+9|Pindutin ang Pakaliwa o Pakanan para mag-scroll|გადასახვევად დააჭირეთ მარცხენა ან მარჯვენა ისარს|ಸ್ಕ್ರೋಲ್ ಮಾಡಲು ಎಡ ಅಥವಾ ಬಲ ಬಾಣದ ಕೀಲಿಯನ್ನು ಒತ್ತಿ
+10|Magpalit|გადართვა|ಸ್ಥಿತಿ ಬದಲಿಸಿ
+11|Susunod na halaga|შემდეგი მნიშვნელობა|ಮುಂದಿನ ಮೌಲ್ಯ
+12|Ayusin ang halaga|მნიშვნელობის მორგება|ಮೌಲ್ಯ ಹೊಂದಿಸಿ
+13|Tapos na|მზადაა|ಮುಗಿಯಿತು
+14|I-edit ang halaga ng slider|სლაიდერის მნიშვნელობის რედაქტირება|ಸ್ಲೈಡರ್ ಮೌಲ್ಯ ಸಂಪಾದಿಸಿ
+15|I-edit|რედაქტირება|ಸಂಪಾದಿಸಿ
+16|Buksan|გაშლა|ವಿಸ್ತರಿಸಿ
+17|Isara|ჩაკეცვა|ಕುಗ್ಗಿಸಿ
+18|I-reset|განულება|ಮರುಹೊಂದಿಸಿ
+19|Bawiin|გაუქმება|ರದ್ದುಗೊಳಿಸಿ
+20|Nakaraang tab|წინა ჩანართი|ಹಿಂದಿನ ಟ್ಯಾಬ್
+21|Susunod na tab|შემდეგი ჩანართი|ಮುಂದಿನ ಟ್ಯಾಬ್
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Pangkalahatan|ზოგადი|ಸಾಮಾನ್ಯ
+24|Paganahin ang Reese's Sodium Options|Reese's Sodium Options-ის ჩართვა|Reese's Sodium Options ಸಕ್ರಿಯಗೊಳಿಸಿ
+25|Pinapalitan ang screen ng mga opsyon ng Sodium ng Reese's Sodium Options. Kapag hindi pinagana, ipinapakita ang default na screen ng Sodium. Muling bubuksan ang screen kapag inilapat ang opsyong ito.|Sodium-ის პარამეტრების ეკრანს Reese's Sodium Options-ით ცვლის. გამორთვის შემთხვევაში Sodium-ის ნაგულისხმევი ეკრანი გამოჩნდება. ამ პარამეტრის გამოყენებისას ეკრანი ხელახლა გაიხსნება.|Sodium ನ ಆಯ್ಕೆಗಳ ಪರದೆಯನ್ನು Reese's Sodium Options ನಿಂದ ಬದಲಿಸುತ್ತದೆ. ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ Sodium ನ ಪೂರ್ವನಿಯೋಜಿತ ಪರದೆ ಕಾಣಿಸುತ್ತದೆ. ಈ ಆಯ್ಕೆಯನ್ನು ಅನ್ವಯಿಸಿದಾಗ ಪರದೆ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ.
+26|Itsura|იერსახე|ಗೋಚರತೆ
+27|Pag-uugali|ქცევა|ನಡವಳಿಕೆ
+28|Suporta|მხარდაჭერა|ಬೆಂಬಲ
+29|Mga icon sa ulo ng tab|ჩანართის სათაურებში ხატულები|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳ ಐಕಾನ್‌ಗಳು
+30|Kinokontrol kung ipinapakita ang mga icon ng mod sa mga ulo ng tab.|განსაზღვრავს, გამოჩნდება თუ არა მოდების ხატულები ჩანართების სათაურებში.|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳಲ್ಲಿ ಮಾಡ್ ಐಕಾನ್‌ಗಳನ್ನು ತೋರಿಸಬೇಕೇ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+31|Mga label ng bersyon sa ulo ng tab|ვერსიის ნიშნულები ჩანართის სათაურებში|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳ ಆವೃತ್ತಿ ಲೇಬಲ್‌ಗಳು
+32|Kinokontrol kung ipinapakita ang mga bersyon ng mod sa mga ulo ng tab.|განსაზღვრავს, გამოჩნდება თუ არა მოდების ვერსიები ჩანართების სათაურებში.|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳಲ್ಲಿ ಮಾಡ್ ಆವೃತ್ತಿಗಳನ್ನು ತೋರಿಸಬೇಕೇ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+33|Paraan ng pagsara ng ulo ng tab|ჩანართის სათაურების ჩაკეცვის რეჟიმი|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆ ಕುಗ್ಗಿಸುವ ವಿಧಾನ
+34|Kinokontrol kung paano binubuksan at isinasara ang mga ulo ng tab ng mod sa sidebar.|განსაზღვრავს, როგორ იშლება და იკეცება მოდების ჩანართების სათაურები გვერდით ზოლში.|ಬದಿಯ ಪಟ್ಟಿಯಲ್ಲಿ ಮಾಡ್ ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಹೇಗೆ ವಿಸ್ತರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಕುಗ್ಗಿಸಲಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+35|Napiling grupo|არჩეული ჯგუფი|ಆಯ್ಕೆ ಮಾಡಿದ ಗುಂಪು
+36|Lahat nakabukas|ყველა გაშლილი|ಎಲ್ಲವೂ ವಿಸ್ತರಿಸಿದೆ
+37|Manwal|ხელით|ಹಸ್ತಚಾಲಿತ
+38|Mga ulo ng tab|ჩანართის სათაურები|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳು
+39|Ipinapakita ang mga hanay ng ulo ng mod kapag nakatakda ang paraan ng pagsara sa Lahat nakabukas.|აჩვენებს მოდების სათაურების რიგებს, როდესაც ჩაკეცვის რეჟიმად ყველა გაშლილია არჩეული.|ಕುಗ್ಗಿಸುವ ವಿಧಾನವನ್ನು ಎಲ್ಲವೂ ವಿಸ್ತರಿಸಿದೆ ಎಂದು ಹೊಂದಿಸಿದಾಗ ಮಾಡ್ ಶೀರ್ಷಿಕೆ ಸಾಲುಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.
+40|Isara ang mga grupong may iisang pahina|ერთგვერდიანი ჯგუფების ჩაკეცვა|ಒಂದೇ ಪುಟದ ಗುಂಪುಗಳನ್ನು ಕುಗ್ಗಿಸಿ
+41|Ipinapakita lamang ang ulo ng tab ng mod na may iisang pahina, nang walang karagdagang tab ng pahina.|ერთგვერდიანი მოდებისთვის მხოლოდ ჩანართის სათაურს აჩვენებს დამატებითი გვერდის ჩანართის გარეშე.|ಒಂದೇ ಪುಟವಿರುವ ಮಾಡ್‌ಗಳಿಗೆ ಹೆಚ್ಚುವರಿ ಪುಟದ ಟ್ಯಾಬ್ ಬದಲಿಗೆ ಅವುಗಳ ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಯನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ.
+42|Mga grupong maaaring isara|ჩასაკეცი ჯგუფები|ಕುಗ್ಗಿಸಬಹುದಾದ ಗುಂಪುಗಳು
+43|Maaaring i-click ang mga ulo ng grupo ng opsyon sa pahina upang isara o buksan ang mga opsyon sa ilalim ng mga ito.|გვერდზე პარამეტრების ჯგუფის სათაურებზე დაწკაპუნებით შესაძლებელია ქვემოთ არსებული პარამეტრების ჩაკეცვა ან გაშლა.|ಪುಟದ ಆಯ್ಕೆ ಗುಂಪಿನ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ ಅವುಗಳ ಕೆಳಗಿನ ಆಯ್ಕೆಗಳನ್ನು ಕುಗ್ಗಿಸಲು ಅಥವಾ ವಿಸ್ತರಿಸಲು ಅನುವು ಮಾಡುತ್ತದೆ.
+44|Antala ng tooltip|მინიშნების დაყოვნება|ಟೂಲ್‌ಟಿಪ್ ವಿಳಂಬ
+45|Kinokontrol kung gaano katagal dapat nakatapat ang pointer sa opsyon bago lumitaw ang tooltip nito.|განსაზღვრავს, რამდენ ხანს უნდა იყოს მაჩვენებელი პარამეტრზე მინიშნების გამოჩენამდე.|ಟೂಲ್‌ಟಿಪ್ ಕಾಣಿಸುವ ಮೊದಲು ಆಯ್ಕೆಯ ಮೇಲೆ ಸೂಚಕ ಎಷ್ಟು ಹೊತ್ತು ಇರಬೇಕು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+46|Mga ID ng opsyon sa tooltip|პარამეტრების იდენტიფიკატორები მინიშნებებში|ಟೂಲ್‌ಟಿಪ್‌ಗಳಲ್ಲಿ ಆಯ್ಕೆ ಗುರುತಿಸುವಿಕೆಗಳು
+47|Ipinapakita ang mga ID ng opsyon sa itaas ng kanilang mga tooltip.|მინიშნებების ზედა ნაწილში პარამეტრების იდენტიფიკატორებს აჩვენებს.|ಆಯ್ಕೆ ಗುರುತಿಸುವಿಕೆಗಳನ್ನು ಅವುಗಳ ಟೂಲ್‌ಟಿಪ್‌ಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.
+48|Mga tema ng kulay|ფერების თემები|ಬಣ್ಣದ ಥೀಮ್‌ಗಳು
+49|Kinokontrol kung gagamitin ng mga pindutan ng tab, kontrol ng opsyon at gilid ng tooltip ang tema ng kulay ng bawat mod.|განსაზღვრავს, გამოიყენებენ თუ არა ჩანართის ღილაკები, პარამეტრის მართვის ელემენტები და მინიშნების ჩარჩოები თითოეული მოდის ფერთა თემას.|ಟ್ಯಾಬ್ ಗುಂಡಿಗಳು, ಆಯ್ಕೆ ನಿಯಂತ್ರಣಗಳು ಮತ್ತು ಟೂಲ್‌ಟಿಪ್ ಅಂಚುಗಳು ಪ್ರತಿ ಮಾಡ್‌ನ ಬಣ್ಣದ ಥೀಮ್ ಬಳಸಬೇಕೇ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+50|Mga ulo at label na may tema|თემის ფერის სათაურები და ნიშნულები|ಥೀಮ್‌ಗೆ ಹೊಂದುವ ಶೀರ್ಷಿಕೆಗಳು ಮತ್ತು ಲೇಬಲ್‌ಗಳು
+51|Inilalapat ang tema ng kulay ng bawat mod sa mga ulo ng tab, icon ng mod at label ng grupo ng opsyon.|თითოეული მოდის ფერთა თემას იყენებს ჩანართის სათაურებისთვის, მოდის ხატულებისა და პარამეტრების ჯგუფის ნიშნულებისთვის.|ಪ್ರತಿ ಮಾಡ್‌ನ ಬಣ್ಣದ ಥೀಮ್ ಅನ್ನು ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಗಳು, ಮಾಡ್ ಐಕಾನ್‌ಗಳು ಮತ್ತು ಆಯ್ಕೆ ಗುಂಪಿನ ಲೇಬಲ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.
+52|Mga gilid ng tooltip na may tema|თემის ფერის მინიშნების ჩარჩოები|ಥೀಮ್‌ಗೆ ಹೊಂದುವ ಟೂಲ್‌ಟಿಪ್ ಅಂಚುಗಳು
+53|Inilalapat ang tema ng kulay ng bawat mod sa mga gilid ng tooltip ng mga opsyon nito.|თითოეული მოდის ფერთა თემას მისი პარამეტრების მინიშნებების ჩარჩოებზე იყენებს.|ಪ್ರತಿ ಮಾಡ್‌ನ ಬಣ್ಣದ ಥೀಮ್ ಅನ್ನು ಅದರ ಆಯ್ಕೆಗಳ ಟೂಲ್‌ಟಿಪ್ ಅಂಚುಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.
+54|Bawasan ang galaw|შემცირებული მოძრაობა|ಕಡಿಮೆ ಚಲನೆ
+55|Hindi pinapagana ang animasyon ng pag-scroll ng teksto sa ulo ng tab at unti-unting paglalaho ng cursor.|თიშავს ჩანართის სათაურების ტექსტის ანიმირებულ გადახვევასა და კურსორის თანდათან გაქრობას.|ಟ್ಯಾಬ್ ಶೀರ್ಷಿಕೆಯ ಪಠ್ಯದ ಚಲಿಸುವ ಸ್ಕ್ರೋಲಿಂಗ್ ಮತ್ತು ಕರ್ಸರ್ ಮಸುಕಾಗುವುದನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ.
+56|Baligtarin ang pagkakasunod-sunod ng mga halaga|მნიშვნელობების უკუ რიგით გადართვა|ಮೌಲ್ಯಗಳ ಹಿಮ್ಮುಖ ಕ್ರಮ
+57|Pinahihintulutan ang pag-right-click sa mga paikot na kontrol upang bumalik sa naunang halaga.|ციკლურ მართვის ელემენტებზე მარჯვენა ღილაკით დაწკაპუნებისას წინა მნიშვნელობაზე გადასვლის საშუალებას იძლევა.|ಆವರ್ತಕ ನಿಯಂತ್ರಣಗಳ ಮೇಲೆ ಬಲ ಕ್ಲಿಕ್ ಮಾಡಿ ಹಿಂದಿನ ಮೌಲ್ಯಕ್ಕೆ ಹೋಗಲು ಅನುವು ಮಾಡುತ್ತದೆ.
+58|Ayusin ang mga slider gamit ang Shift at pag-scroll|სლაიდერების მორგება Shift-ით და გადახვევით|Shift ಮತ್ತು ಸ್ಕ್ರೋಲ್ ಮೂಲಕ ಸ್ಲೈಡರ್ ಹೊಂದಿಸಿ
+59|Maaaring mag-scroll sa ibabaw ng slider habang nakapindot ang Shift upang ayusin ang halaga nito.|Shift-ის დაჭერითა და სლაიდერზე გადახვევით მისი მნიშვნელობის შეცვლის საშუალებას იძლევა.|Shift ಒತ್ತಿಹಿಡಿದು ಸ್ಲೈಡರ್ ಮೇಲೆ ಸ್ಕ್ರೋಲ್ ಮಾಡುವ ಮೂಲಕ ಮೌಲ್ಯ ಹೊಂದಿಸಲು ಅನುವು ಮಾಡುತ್ತದೆ.
+60|Limitasyon ng resulta ng paghahanap|ძიების შედეგების ზღვარი|ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳ ಮಿತಿ
+61|Kinokontrol ang pinakamaraming tumutugmang opsyon na ibinabalik ng paghahanap.|განსაზღვრავს ძიებით დაბრუნებული შესაბამისი პარამეტრების მაქსიმალურ რაოდენობას.|ಹುಡುಕಾಟವು ಹಿಂತಿರುಗಿಸುವ ಹೊಂದುವ ಆಯ್ಕೆಗಳ ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+62|Itago ang mga opsyong hindi tumutugma|შეუსაბამო პარამეტრების დამალვა|ಹೊಂದದ ಆಯ್ಕೆಗಳನ್ನು ಮರೆಮಾಡಿ
+63|Itinatago ang mga opsyong hindi tumutugma sa kasalukuyang paghahanap.|მალავს პარამეტრებს, რომლებიც მიმდინარე ძიებას არ შეესაბამება.|ಪ್ರಸ್ತುತ ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದದ ಆಯ್ಕೆಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ.
+64|Itago ang mga tab na hindi tumutugma|შეუსაბამო ჩანართების დამალვა|ಹೊಂದದ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ
+65|Itinatago ang mga tab na walang opsyong tumutugma sa kasalukuyang paghahanap.|მალავს ჩანართებს, რომლებიც მიმდინარე ძიების შესაბამის პარამეტრებს არ შეიცავს.|ಪ್ರಸ್ತುತ ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದುವ ಆಯ್ಕೆಗಳಿಲ್ಲದ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ.
+66|Paglitaw ng mga opsyong hindi pinagana|გამორთული პარამეტრების ხილვადობა|ನಿಷ್ಕ್ರಿಯ ಆಯ್ಕೆಗಳ ಗೋಚರತೆ
+67|Kinokontrol kung mananatiling nakikita o itatago sa listahan ang mga opsyong hindi pinagana.|განსაზღვრავს, დარჩება თუ არა გამორთული პარამეტრები ხილული, თუ დაიმალება სიებიდან.|ನಿಷ್ಕ್ರಿಯ ಆಯ್ಕೆಗಳು ಪಟ್ಟಿಗಳಲ್ಲಿ ಗೋಚರಿಸುವಂತೆಯೇ ಇರಬೇಕೇ ಅಥವಾ ಮರೆಯಾಗಬೇಕೇ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+68|Nakikita|ნაჩვენები|ತೋರಿಸಲಾಗಿದೆ
+69|Nakatago|დამალული|ಮರೆಮಾಡಲಾಗಿದೆ
+70|Paraan ng focus border|ფოკუსის ჩარჩოს რეჟიმი|ಫೋಕಸ್ ಅಂಚಿನ ವಿಧಾನ
+71|Kinokontrol kung kailan iginuguhit ang gilid ng keyboard focus sa paligid ng mga kontrol na may focus.|განსაზღვრავს, როდის დაიხატება კლავიატურის ფოკუსის ჩარჩო ფოკუსირებულ ელემენტებზე.|ಫೋಕಸ್ ಹೊಂದಿರುವ ನಿಯಂತ್ರಣಗಳ ಸುತ್ತ ಕೀಬೋರ್ಡ್ ಫೋಕಸ್ ಅಂಚನ್ನು ಯಾವಾಗ ಚಿತ್ರಿಸಬೇಕು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.
+72|Keyboard lamang|მხოლოდ კლავიატურა|ಕೀಬೋರ್ಡ್ ಮಾತ್ರ
+73|Palagi|ყოველთვის|ಯಾವಾಗಲೂ
+74|Hindi kailanman|არასდროს|ಎಂದಿಗೂ ಇಲ್ಲ
+75|Mga gabay sa controller|კონტროლერის მინიშნებები|ಗೇಮ್ ನಿಯಂತ್ರಕ ಮಾರ್ಗದರ್ಶಿಗಳು
+76|Ipinapakita ang mga pahiwatig ng pindutan ayon sa sitwasyon kapag gumagamit ng controller.|კონტროლერის გამოყენებისას შესაბამისი ღილაკების მინიშნებებს აჩვენებს.|ಗೇಮ್ ನಿಯಂತ್ರಕ ಬಳಸುವಾಗ ಸಂದರ್ಭಕ್ಕೆ ತಕ್ಕ ಗುಂಡಿ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.
+77|Naka-overlay na pindutan ng pag-reset|გადაფარული განულების ღილაკი|ಮೇಲ್ಬದರದ ಮರುಹೊಂದಿಸುವ ಗುಂಡಿ
+78|Ipinapakita ang pindutan ng pagbabalik sa default sa mga opsyon na naiiba ang kasalukuyang halaga sa default.|აჩვენებს ნაგულისხმევ მნიშვნელობაზე დაბრუნების ღილაკს იმ პარამეტრებთან, რომელთა მიმდინარე მნიშვნელობა ნაგულისხმევისგან განსხვავდება.|ಪ್ರಸ್ತುತ ಮೌಲ್ಯವು ಪೂರ್ವನಿಯೋಜಿತ ಮೌಲ್ಯಕ್ಕಿಂತ ಭಿನ್ನವಾಗಿರುವ ಆಯ್ಕೆಗಳಲ್ಲಿ ಮರುಹೊಂದಿಸುವ ಗುಂಡಿಯನ್ನು ತೋರಿಸುತ್ತದೆ.
+79|Naka-overlay na pindutan ng pagbawi|გადაფარული გაუქმების ღილაკი|ಮೇಲ್ಬದರದ ರದ್ದುಮಾಡುವ ಗುಂಡಿ
+80|Ipinapakita ang pindutan ng pagbawi sa mga binagong opsyon upang ibalik ang inilapat na halaga.|შეცვლილ პარამეტრებთან გაუქმების ღილაკს აჩვენებს გამოყენებული მნიშვნელობის აღსადგენად.|ಬದಲಾಯಿಸಿದ ಆಯ್ಕೆಗಳಲ್ಲಿ ಅನ್ವಯಿಸಿದ ಮೌಲ್ಯವನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ರದ್ದುಮಾಡುವ ಗುಂಡಿಯನ್ನು ತೋರಿಸುತ್ತದೆ.
+81|Palaging ipakita ang mga pindutan ng aksyon|მოქმედების ღილაკების მუდმივად ჩვენება|ಕ್ರಿಯಾ ಗುಂಡಿಗಳನ್ನು ಯಾವಾಗಲೂ ತೋರಿಸಿ
+82|Pinananatiling nakikita ang mga pindutan ng pag-reset at pagbawi kapag pinagana ang overlay, at ipinapakitang hindi pinagana ang mga aksyong hindi magagamit.|გადაფარვის ჩართვისას განულებისა და გაუქმების ღილაკები ხილული რჩება, ხოლო მიუწვდომელი მოქმედებები გამორთულად ჩანს.|ಮೇಲ್ಬದರ ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಮರುಹೊಂದಿಸುವ ಮತ್ತು ರದ್ದುಮಾಡುವ ಗುಂಡಿಗಳನ್ನು ಗೋಚರಿಸುವಂತೆ ಇರಿಸುತ್ತದೆ; ಲಭ್ಯವಿಲ್ಲದ ಕ್ರಿಯೆಗಳನ್ನು ನಿಷ್ಕ್ರಿಯವಾಗಿ ತೋರಿಸುತ್ತದೆ.
+83|Suportahan ang proyekto sa Ko-fi|პროექტის მხარდაჭერა Ko-fi-ზე|Ko-fi ಮೂಲಕ ಯೋಜನೆಯನ್ನು ಬೆಂಬಲಿಸಿ
+84|Binubuksan ang pahina ng Ko-fi ni FlashyReese sa iyong browser.|ბრაუზერში ხსნის FlashyReese-ის Ko-fi-ის გვერდს.|ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ FlashyReese ನ Ko-fi ಪುಟವನ್ನು ತೆರೆಯುತ್ತದೆ.
+85|Tingnan ang iba ko pang proyekto|ჩემი სხვა პროექტების ნახვა|ನನ್ನ ಇತರ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ
+86|Binubuksan ang https://flashyreese.me/projects sa iyong browser.|ბრაუზერში ხსნის https://flashyreese.me/projects მისამართს.|ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ https://flashyreese.me/projects ತೆರೆಯುತ್ತದೆ.
+87|%s ms|%s მწმ|%s ಮಿಲಿಸೆಕೆಂಡ್
+88|%s resulta|შედეგები: %s|%s ಫಲಿತಾಂಶಗಳು
+89|Pinapalitan ang screen ng mga opsyon ng Sodium|Sodium-ის პარამეტრების ეკრანს ცვლის|Sodium ನ ಆಯ್ಕೆಗಳ ಪರದೆಯನ್ನು ಬದಲಿಸುತ್ತದೆ
+90|Pinapalitan ang screen ng mga opsyon ng Sodium upang mapabuti ang karanasan ng gumagamit.|Sodium-ის პარამეტრების ეკრანს მომხმარებლის გამოცდილების გაუმჯობესების მიზნით ცვლის.|ಬಳಕೆದಾರ ಅನುಭವವನ್ನು ಸುಧಾರಿಸಲು Sodium ನ ಆಯ್ಕೆಗಳ ಪರದೆಯನ್ನು ಬದಲಿಸುತ್ತದೆ.

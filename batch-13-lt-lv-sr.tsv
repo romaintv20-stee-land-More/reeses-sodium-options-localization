@@ -1,0 +1,91 @@
+0|Ieškoti parinkčių…|Meklēt opcijas…|Претражи опције…
+1|sutraukta|sakļauts|скупљено
+2|išskleista|izvērsts|проширено
+3|Ši parinktis nepasiekiama|Šī opcija nav pieejama|Ова опција није доступна
+4|Atkurti numatytąją %s reikšmę|Atjaunot %s noklusējuma vērtību|Врати подразумевану вредност за %s
+5|Atšaukti %s pakeitimus|Atsaukt %s izmaiņas|Поништи измене за %s
+6|Vertikalioji slinkties juosta|Vertikālā ritjosla|Усправна трака за померање
+7|Horizontalioji slinkties juosta|Horizontālā ritjosla|Водоравна трака за померање
+8|Norėdami slinkti, spauskite rodyklę aukštyn arba žemyn|Lai ritinātu, nospiediet augšupvērsto vai lejupvērsto bulttaustiņu|Притисни стрелицу горе или доле за померање
+9|Norėdami slinkti, spauskite rodyklę kairėn arba dešinėn|Lai ritinātu, nospiediet pa kreisi vai pa labi vērsto bulttaustiņu|Притисни стрелицу лево или десно за померање
+10|Perjungti|Pārslēgt|Пребаци
+11|Kita reikšmė|Nākamā vērtība|Следећа вредност
+12|Keisti reikšmę|Pielāgot vērtību|Подеси вредност
+13|Atlikta|Gatavs|Готово
+14|Redaguoti slankiklio reikšmę|Rediģēt slīdņa vērtību|Измени вредност клизача
+15|Redaguoti|Rediģēt|Измени
+16|Išskleisti|Izvērst|Прошири
+17|Sutraukti|Sakļaut|Скупи
+18|Atkurti|Atiestatīt|Врати подразумевано
+19|Atšaukti|Atsaukt|Поништи
+20|Ankstesnis skirtukas|Iepriekšējā cilne|Претходна картица
+21|Kitas skirtukas|Nākamā cilne|Следећа картица
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Bendrosios|Vispārīgi|Опште
+24|Įjungti Reese's Sodium Options|Iespējot Reese's Sodium Options|Омогући Reese's Sodium Options
+25|Pakeičia Sodium parinkčių ekraną į Reese's Sodium Options ekraną. Išjungus šią parinktį rodomas numatytasis Sodium ekranas. Pritaikius šią parinktį ekranas atidaromas iš naujo.|Aizstāj Sodium opciju ekrānu ar Reese's Sodium Options. Ja opcija ir atspējota, tiek rādīts Sodium noklusējuma ekrāns. Lietojot šo opciju, ekrāns tiek atvērts no jauna.|Замењује екран опција Sodium-а екраном Reese's Sodium Options. Када је искључено, приказује се подразумевани екран Sodium-а. Примена ове опције поново отвара екран.
+26|Išvaizda|Izskats|Изглед
+27|Elgsena|Darbība|Понашање
+28|Parama|Atbalsts|Подршка
+29|Piktogramos skirtukų antraštėse|Ikonas cilņu virsrakstos|Иконе у заглављима картица
+30|Nustato, ar skirtukų antraštėse rodomos modifikacijų piktogramos.|Nosaka, vai cilņu virsrakstos tiek rādītas modifikāciju ikonas.|Одређује да ли се иконе модова приказују у заглављима картица.
+31|Versijų žymos skirtukų antraštėse|Versiju etiķetes cilņu virsrakstos|Ознаке верзија у заглављима картица
+32|Nustato, ar skirtukų antraštėse rodomos modifikacijų versijų žymos.|Nosaka, vai cilņu virsrakstos tiek rādītas modifikāciju versiju etiķetes.|Одређује да ли се ознаке верзија модова приказују у заглављима картица.
+33|Skirtukų antraščių sutraukimo režimas|Cilņu virsrakstu sakļaušanas režīms|Режим скупљања заглавља картица
+34|Nustato, kaip šoninėje juostoje išskleidžiamos ir sutraukiamos modifikacijų skirtukų antraštės.|Nosaka, kā sānjoslā tiek izvērsti un sakļauti modifikāciju cilņu virsraksti.|Одређује како се заглавља картица модова проширују и скупљају у бочној траци.
+35|Pasirinkta grupė|Atlasītā grupa|Изабрана група
+36|Viskas išskleista|Viss izvērsts|Све проширено
+37|Rankinis|Manuāli|Ручно
+38|Skirtukų antraštės|Cilņu virsraksti|Заглавља картица
+39|Rodo modifikacijų antraščių eilutes, kai sutraukimo režimas nustatytas į Viskas išskleista.|Rāda modifikāciju virsrakstu rindas, ja sakļaušanas režīms ir Viss izvērsts.|Приказује редове заглавља модова када је режим скупљања подешен на Све проширено.
+40|Sutraukti vieno puslapio grupes|Sakļaut vienas lapas grupas|Скупи групе са једном страницом
+41|Vieno puslapio modifikacijoms rodo tik skirtuko antraštę, o ne papildomą puslapio skirtuką.|Modifikācijām ar vienu lapu rāda tikai cilnes virsrakstu bez papildu lapas cilnes.|За модове са једном страницом приказује само заглавље картице без додатне картице странице.
+42|Sutraukiamos grupės|Sakļaujamas grupas|Групе које се могу скупити
+43|Leidžia spustelėjus puslapio parinkčių grupių antraštes sutraukti arba išskleisti po jomis esančias parinktis.|Ļauj noklikšķināt uz lapas opciju grupu virsrakstiem, lai sakļautu vai izvērstu zem tiem esošās opcijas.|Омогућава клик на заглавља група опција на страници ради скупљања или проширивања опција испод њих.
+44|Paaiškinimų delsa|Rīka padomu aizkave|Кашњење описа
+45|Nustato, kiek laiko žymeklis turi būti virš parinkties, kol parodomas jos paaiškinimas.|Nosaka, cik ilgi rādītājam jāatrodas virs opcijas, pirms tiek parādīts tās rīka padoms.|Одређује колико дуго показивач мора бити изнад опције пре приказа њеног описа.
+46|Parinkčių identifikatoriai paaiškinimuose|Opciju identifikatori rīka padomos|Идентификатори опција у описима
+47|Rodo parinkčių identifikatorius jų paaiškinimų viršuje.|Rāda opciju identifikatorus to rīka padomu augšdaļā.|Приказује идентификаторе опција на врху њихових описа.
+48|Spalvų temos|Krāsu motīvi|Теме боја
+49|Nustato, ar skirtukų mygtukai, parinkčių valdikliai ir paaiškinimų rėmeliai naudoja kiekvienos modifikacijos spalvų temą.|Nosaka, vai cilņu pogas, opciju vadīklas un rīka padomu apmales izmanto katras modifikācijas krāsu motīvu.|Одређује да ли дугмад картица, контроле опција и оквири описа користе тему боја сваког мода.
+50|Teminės antraštės ir žymos|Tematiski virsraksti un etiķetes|Заглавља и ознаке у боји теме
+51|Pritaiko kiekvienos modifikacijos spalvų temą skirtukų antraštėms, modifikacijų piktogramoms ir parinkčių grupių žymoms.|Lieto katras modifikācijas krāsu motīvu cilņu virsrakstiem, ikonām un opciju grupu etiķetēm.|Примењује тему боја сваког мода на заглавља картица, иконе модова и ознаке група опција.
+52|Teminiai paaiškinimų rėmeliai|Tematiskas rīka padomu apmales|Оквири описа у боји теме
+53|Pritaiko kiekvienos modifikacijos spalvų temą jos parinkčių paaiškinimų rėmeliams.|Lieto katras modifikācijas krāsu motīvu tās opciju rīka padomu apmalēm.|Примењује тему боја сваког мода на оквире описа његових опција.
+54|Mažiau judesio|Samazināta kustība|Смањено кретање
+55|Išjungia animuotą skirtukų antraščių teksto slinktį ir laipsnišką žymeklio išnykimą.|Atspējo animētu cilņu virsrakstu teksta ritināšanu un kursora pakāpenisku izzušanu.|Искључује анимирано померање текста заглавља картица и постепено нестајање показивача.
+56|Atvirkštinė reikšmių keitimo tvarka|Vērtību pārslēgšana pretējā secībā|Обрнуто кружење вредности
+57|Leidžia dešiniuoju pelės mygtuku spustelėjus ciklinius valdiklius grįžti prie ankstesnių reikšmių.|Ļauj ar peles labo pogu noklikšķināt uz cikliskām vadīklām, lai pārietu uz iepriekšējām vērtībām.|Омогућава десни клик на цикличне контроле за прелазак на претходне вредности.
+58|Slankiklių reguliavimas naudojant Shift ir slinktį|Slīdņu pielāgošana ar Shift un ritināšanu|Подешавање клизача помоћу Shift и точкића
+59|Leidžia reguliuoti slankiklių reikšmes slenkant virš jų ir laikant nuspaustą Shift.|Ļauj pielāgot slīdņu vērtības, ritinot virs tiem un turot nospiestu Shift.|Омогућава подешавање вредности клизача точкићем миша док се држи Shift.
+60|Paieškos rezultatų riba|Meklēšanas rezultātu ierobežojums|Ограничење резултата претраге
+61|Nustato didžiausią paieškos grąžinamų atitinkančių parinkčių skaičių.|Nosaka maksimālo atbilstošo opciju skaitu, ko atgriež meklēšana.|Одређује највећи број одговарајућих опција које претрага враћа.
+62|Slėpti neatitinkančias parinktis|Paslēpt neatbilstošās opcijas|Сакриј опције које се не подударају
+63|Slepia parinktis, kurios neatitinka dabartinės paieškos užklausos.|Paslēpj opcijas, kas neatbilst pašreizējam meklēšanas vaicājumam.|Сакрива опције које не одговарају тренутном упиту претраге.
+64|Slėpti neatitinkančius skirtukus|Paslēpt neatbilstošās cilnes|Сакриј картице које се не подударају
+65|Slepia skirtukus, kuriuose nėra parinkčių, atitinkančių dabartinę paieškos užklausą.|Paslēpj cilnes, kurās nav pašreizējam meklēšanas vaicājumam atbilstošu opciju.|Сакрива картице које не садрже опције које одговарају тренутном упиту претраге.
+66|Išjungtų parinkčių matomumas|Atspējoto opciju redzamība|Видљивост онемогућених опција
+67|Nustato, ar išjungtos parinktys lieka matomos, ar paslepiamos parinkčių sąrašuose.|Nosaka, vai atspējotās opcijas paliek redzamas vai tiek paslēptas opciju sarakstos.|Одређује да ли онемогућене опције остају видљиве или се скривају са спискова опција.
+68|Rodomos|Redzamas|Приказане
+69|Paslėptos|Paslēptas|Скривене
+70|Fokuso rėmelio režimas|Fokusa apmales režīms|Режим оквира фокуса
+71|Nustato, kada aplink fokusuotus valdiklius piešiamas klaviatūros fokuso rėmelis.|Nosaka, kad ap fokusētajām vadīklām tiek zīmēta tastatūras fokusa apmale.|Одређује када се око контрола у фокусу исцртава оквир фокуса тастатуре.
+72|Tik klaviatūra|Tikai tastatūra|Само тастатура
+73|Visada|Vienmēr|Увек
+74|Niekada|Nekad|Никада
+75|Žaidimų valdiklio patarimai|Spēļu vadāmierīces norādes|Упутства за контролер
+76|Naudojant žaidimų valdiklį rodo situacijai pritaikytus mygtukų patarimus.|Izmantojot spēļu vadāmierīci, rāda situācijai atbilstošas pogu norādes.|Приказује контекстуална упутства за дугмад приликом коришћења контролера.
+77|Virš parinkties rodomas atkūrimo mygtukas|Atiestatīšanas pogas pārklājums|Преклопно дугме за враћање подразумеваног
+78|Rodo numatytosios reikšmės atkūrimo mygtuką prie parinkčių, kurių dabartinė reikšmė skiriasi nuo numatytosios.|Rāda noklusējuma vērtības atjaunošanas pogu opcijām, kuru pašreizējā vērtība atšķiras no noklusējuma vērtības.|Приказује дугме за враћање подразумеване вредности код опција чија се тренутна вредност разликује од подразумеване.
+79|Virš parinkties rodomas atšaukimo mygtukas|Atsaukšanas pogas pārklājums|Преклопно дугме за поништавање
+80|Rodo atšaukimo mygtuką prie pakeistų parinkčių, kad būtų atkurta pritaikyta reikšmė.|Rāda atsaukšanas pogu mainītajām opcijām, lai atjaunotu to lietoto vērtību.|Приказује дугме за поништавање код измењених опција ради враћања примењене вредности.
+81|Visada rodyti veiksmų mygtukus|Vienmēr rādīt darbību pogas|Увек прикажи дугмад радњи
+82|Įjungus mygtukų perdangą, atkūrimo ir atšaukimo mygtukai lieka matomi, o nepasiekiami veiksmai rodomi kaip išjungti.|Ja pārklājums ir iespējots, atiestatīšanas un atsaukšanas pogas paliek redzamas, bet nepieejamās darbības tiek rādītas kā atspējotas.|Задржава дугмад за враћање и поништавање видљивим када је преклоп омогућен, а недоступне радње приказује као онемогућене.
+83|Paremti projektą per Ko-fi|Atbalstīt projektu, izmantojot Ko-fi|Подржи пројекат преко Ko-fi
+84|Atidaro FlashyReese Ko-fi puslapį naršyklėje.|Atver FlashyReese Ko-fi lapu pārlūkprogrammā.|Отвара FlashyReese-ову Ko-fi страницу у прегледачу.
+85|Peržiūrėti kitus mano projektus|Apskatīt citus manus projektus|Погледај моје друге пројекте
+86|Atidaro https://flashyreese.me/projects naršyklėje.|Atver https://flashyreese.me/projects pārlūkprogrammā.|Отвара https://flashyreese.me/projects у прегледачу.
+87|%s ms|%s ms|%s ms
+88|Rezultatai: %s|Rezultāti: %s|Резултата: %s
+89|Pakeičia Sodium parinkčių ekraną|Aizstāj Sodium opciju ekrānu|Замењује екран опција Sodium-а
+90|Pakeičia Sodium parinkčių ekraną, kad būtų pagerinta naudotojo patirtis.|Aizstāj Sodium opciju ekrānu, lai uzlabotu lietotāja pieredzi.|Замењује екран опција Sodium-а ради побољшања корисничког искуства.

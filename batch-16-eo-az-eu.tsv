@@ -1,0 +1,91 @@
+0|Serĉi opciojn…|Seçimləri axtar…|Bilatu aukerak…
+1|faldita|yığılmış|tolestuta
+2|malfaldita|genişləndirilmiş|zabalduta
+3|Ĉi tiu opcio ne disponeblas|Bu seçim əlçatan deyil|Aukera hau ez dago erabilgarri
+4|Restarigi la defaŭltan valoron de %s|%s üçün ilkin dəyəri bərpa et|Berrezarri %s aukeraren balio lehenetsia
+5|Malfari ŝanĝojn de %s|%s dəyişikliklərini geri al|Desegin %s aukeraren aldaketak
+6|Vertikala rulumbreto|Şaquli sürüşdürmə zolağı|Korritze-barra bertikala
+7|Horizontala rulumbreto|Üfüqi sürüşdürmə zolağı|Korritze-barra horizontala
+8|Premu la supran aŭ malsupran sagoklavon por rulumi|Sürüşdürmək üçün yuxarı və ya aşağı ox düyməsini bas|Sakatu gora edo behera gezia korritzeko
+9|Premu la maldekstran aŭ dekstran sagoklavon por rulumi|Sürüşdürmək üçün sol və ya sağ ox düyməsini bas|Sakatu ezkerreko edo eskuineko gezia korritzeko
+10|Baskuligi|Dəyişdir|Txandakatu
+11|Sekva valoro|Növbəti dəyər|Hurrengo balioa
+12|Alĝustigi valoron|Dəyəri tənzimlə|Doitu balioa
+13|Farita|Hazır|Eginda
+14|Redakti la valoron de la ŝovregilo|Sürgünün dəyərini redaktə et|Editatu graduatzailearen balioa
+15|Redakti|Redaktə et|Editatu
+16|Malfaldi|Genişləndir|Zabaldu
+17|Faldi|Yığ|Tolestu
+18|Restarigi|Sıfırla|Berrezarri
+19|Malfari|Geri al|Desegin
+20|Antaŭa langeto|Əvvəlki tab|Aurreko fitxa
+21|Sekva langeto|Növbəti tab|Hurrengo fitxa
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Ĝeneralaj|Ümumi|Orokorra
+24|Ŝalti Reese's Sodium Options|Reese's Sodium Options-u aktiv et|Gaitu Reese's Sodium Options
+25|Anstataŭigas la opciekranon de Sodium per Reese's Sodium Options. Se malŝaltita, aperas la defaŭlta ekrano de Sodium. Apliko de ĉi tiu opcio remalfermas la ekranon.|Sodium-un seçim ekranını Reese's Sodium Options ilə əvəz edir. Söndürüldükdə Sodium-un ilkin ekranı göstərilir. Bu seçimi tətbiq etdikdə ekran yenidən açılır.|Sodium-en aukeren pantaila Reese's Sodium Options-ekin ordezkatzen du. Desgaituta dagoenean Sodium-en pantaila lehenetsia agertzen da. Aukera hau aplikatzean pantaila berriz irekitzen da.
+26|Aspekto|Görünüş|Itxura
+27|Konduto|Davranış|Portaera
+28|Subteno|Dəstək|Babesa
+29|Bildsimboloj en langetkapoj|Tab başlıqlarında nişanlar|Ikonoak fitxen goiburuetan
+30|Regas ĉu la bildsimboloj de modifoj aperas en langetkapoj.|Mod nişanlarının tab başlıqlarında göstərilib-göstərilməməsini müəyyən edir.|Moden ikonoak fitxen goiburuetan erakutsiko diren kontrolatzen du.
+31|Versietikedoj en langetkapoj|Tab başlıqlarında versiya etiketləri|Bertsio-etiketak fitxen goiburuetan
+32|Regas ĉu la versietikedoj de modifoj aperas en langetkapoj.|Mod versiyalarının tab başlıqlarında göstərilib-göstərilməməsini müəyyən edir.|Moden bertsio-etiketak fitxen goiburuetan erakutsiko diren kontrolatzen du.
+33|Faldfunkcio de langetkapoj|Tab başlıqlarının yığılma rejimi|Fitxen goiburuak tolesteko modua
+34|Regas kiel la langetkapoj de modifoj malfaldiĝas kaj faldiĝas en la flankbreto.|Yan paneldə modların tab başlıqlarının necə genişləndirilib yığılacağını müəyyən edir.|Alboko barran moden fitxen goiburuak nola zabaltzen eta tolesten diren kontrolatzen du.
+35|Elektita grupo|Seçilmiş qrup|Hautatutako taldea
+36|Ĉiuj malfalditaj|Hamısı genişləndirilmiş|Guztiak zabalduta
+37|Mane|Əl ilə|Eskuz
+38|Langetkapoj|Tab başlıqları|Fitxen goiburuak
+39|Montras la kapvicojn de modifoj kiam la faldfunkcio estas Ĉiuj malfalditaj.|Yığılma rejimi Hamısı genişləndirilmiş olduqda mod başlıqlarının sətirlərini göstərir.|Moden goiburu-errenkadak erakusten ditu tolesteko modua Guztiak zabalduta denean.
+40|Faldi unupaĝajn grupojn|Bir səhifəli qrupları yığ|Tolestu orri bakarreko taldeak
+41|Por modifoj kun unu paĝo montras nur ilian langetkapon sen aldona paĝlangeto.|Bir səhifəli modlar üçün əlavə səhifə tabı əvəzinə yalnız tab başlığını göstərir.|Orri bakarreko moden kasuan goiburua soilik erakusten du, orri-fitxa gehigarririk gabe.
+42|Faldeblaj grupoj|Yığıla bilən qruplar|Talde tolestagarriak
+43|Ebligas alklaki la kapojn de opciogrupoj en paĝo por faldi aŭ malfaldi la opciojn sub ili.|Səhifədə seçim qruplarının başlıqlarına klikləməklə altındakı seçimləri yığmağa və ya genişləndirməyə imkan verir.|Orri bateko aukera-taldeen goiburuetan klik egitea ahalbidetzen du azpiko aukerak tolesteko edo zabaltzeko.
+44|Prokrasto de ŝpruchelpiloj|İpucu gecikməsi|Argibideen atzerapena
+45|Regas kiom longe la montrilo devas resti super opcio antaŭ ol ĝia ŝpruchelpilo aperas.|İpucunun göstərilməsindən əvvəl göstəricinin seçim üzərində nə qədər qalmalı olduğunu müəyyən edir.|Erakusleak aukera baten gainean zenbat denbora egon behar duen kontrolatzen du haren argibidea agertu aurretik.
+46|Opciidentigiloj en ŝpruchelpiloj|İpuclarında seçim identifikatorları|Aukeren identifikatzaileak argibideetan
+47|Montras opciidentigilojn supre de iliaj ŝpruchelpiloj.|Seçim identifikatorlarını müvafiq ipuclarının yuxarısında göstərir.|Aukeren identifikatzaileak haien argibideen goialdean erakusten ditu.
+48|Kolortemoj|Rəng mövzuları|Kolore-gaiak
+49|Regas ĉu langetbutonoj, opciaj regiloj kaj kadroj de ŝpruchelpiloj uzas la kolortemon de ĉiu modifo.|Tab düymələrinin, seçim idarəetmələrinin və ipucu çərçivələrinin hər modun rəng mövzusundan istifadə edib-etməməsini müəyyən edir.|Fitxen botoiek, aukera-kontrolek eta argibideen ertzek mod bakoitzaren kolore-gaia erabiliko duten kontrolatzen du.
+50|Kapoj kaj etikedoj laŭ la temo|Mövzuya uyğun başlıqlar və etiketlər|Gaiaren araberako goiburuak eta etiketak
+51|Aplikas la kolortemon de ĉiu modifo al langetkapoj, bildsimboloj kaj opciogrupaj etikedoj.|Hər modun rəng mövzusunu tab başlıqlarına, mod nişanlarına və seçim qrupu etiketlərinə tətbiq edir.|Mod bakoitzaren kolore-gaia fitxen goiburuei, moden ikonoei eta aukera-taldeen etiketei aplikatzen die.
+52|Kadroj de ŝpruchelpiloj laŭ la temo|Mövzuya uyğun ipucu çərçivələri|Gaiaren araberako argibideen ertzak
+53|Aplikas la kolortemon de ĉiu modifo al la kadroj de ĝiaj opciaj ŝpruchelpiloj.|Hər modun rəng mövzusunu onun seçim ipuclarının çərçivələrinə tətbiq edir.|Mod bakoitzaren kolore-gaia bere aukeren argibideen ertzei aplikatzen die.
+54|Reduktita moviĝo|Azaldılmış hərəkət|Mugimendu murriztua
+55|Malŝaltas animacian ruladon de teksto en langetkapoj kaj la laŭgradan malaperon de la montrilo.|Tab başlıqlarındakı mətnin animasiyalı sürüşdürülməsini və kursorun tədricən solmasını söndürür.|Fitxen goiburuen testuaren korritze animatua eta kurtsorearen pixkanakako lausotzea desgaitzen ditu.
+56|Inversa sinsekvo de valoroj|Dəyərləri tərs ardıcıllıqla dəyiş|Balioak alderantzizko ordenan aldatu
+57|Ebligas dekstre alklaki ciklajn regilojn por reveni al antaŭaj valoroj.|Dövri idarəetmələrə sağ klikləməklə əvvəlki dəyərlərə qayıtmağa imkan verir.|Kontrol ziklikoetan eskuineko botoiarekin klik eginez aurreko balioetara itzultzea ahalbidetzen du.
+58|Alĝustigo de ŝovregiloj per Shift kaj rulado|Sürgüləri Shift və sürüşdürmə ilə tənzimlə|Doitu graduatzaileak Shift eta gurpilarekin
+59|Ebligas alĝustigi la valorojn de ŝovregiloj per la musrado dum Shift estas premata.|Shift düyməsini basılı saxlayaraq sürgülərin üzərində siçan çarxını fırladıb dəyərlərini tənzimləməyə imkan verir.|Shift sakatuta graduatzaileen gainean saguaren gurpila biratuz haien balioak doitzea ahalbidetzen du.
+60|Limo de serĉrezultoj|Axtarış nəticələrinin həddi|Bilaketa-emaitzen muga
+61|Regas la maksimuman nombron de kongruaj opcioj liverataj de la serĉo.|Axtarışın qaytardığı uyğun seçimlərin maksimum sayını müəyyən edir.|Bilaketak itzultzen duen bat datozen aukeren gehieneko kopurua kontrolatzen du.
+62|Kaŝi nekongruajn opciojn|Uyğun olmayan seçimləri gizlət|Ezkutatu bat ez datozen aukerak
+63|Kaŝas opciojn, kiuj ne kongruas kun la aktuala serĉo.|Cari axtarış sorğusuna uyğun olmayan seçimləri gizlədir.|Uneko bilaketarekin bat ez datozen aukerak ezkutatzen ditu.
+64|Kaŝi nekongruajn langetojn|Uyğun olmayan tabları gizlət|Ezkutatu bat ez datozen fitxak
+65|Kaŝas langetojn sen opcioj kongruaj kun la aktuala serĉo.|Cari axtarışa uyğun seçimləri olmayan tabları gizlədir.|Uneko bilaketarekin bat datorren aukerarik ez duten fitxak ezkutatzen ditu.
+66|Videbleco de malŝaltitaj opcioj|Söndürülmüş seçimlərin görünməsi|Desgaitutako aukeren ikusgaitasuna
+67|Regas ĉu malŝaltitaj opcioj restas videblaj aŭ estas kaŝataj el la opciolistoj.|Söndürülmüş seçimlərin siyahılarda görünən qalmasını və ya gizlədilməsini müəyyən edir.|Desgaitutako aukerak ikusgai mantenduko diren edo aukera-zerrendetan ezkutatuko diren kontrolatzen du.
+68|Montrataj|Göstərilir|Erakutsita
+69|Kaŝitaj|Gizlədilir|Ezkutatuta
+70|Reĝimo de fokusokadro|Fokus çərçivəsinin rejimi|Foku-ertzaren modua
+71|Regas kiam la klavara fokusokadro estas desegnata ĉirkaŭ fokusitaj regiloj.|Klaviatura fokus çərçivəsinin fokuslanmış idarəetmələrin ətrafında nə vaxt çəkiləcəyini müəyyən edir.|Fokua duten kontrolen inguruan teklatuaren foku-ertza noiz marraztuko den kontrolatzen du.
+72|Nur klavaro|Yalnız klaviatura|Teklatua soilik
+73|Ĉiam|Həmişə|Beti
+74|Neniam|Heç vaxt|Inoiz ez
+75|Ludregilaj gvidiloj|Oyun pultu təlimatları|Joko-agintearen argibideak
+76|Montras kuntekstajn butonindikojn dum uzado de ludregilo.|Oyun pultundan istifadə edərkən kontekstə uyğun düymə ipuclarını göstərir.|Joko-agintea erabiltzean testuinguruaren araberako botoien argibideak erakusten ditu.
+77|Supermetita restariga butono|Üst-üstə göstərilən sıfırlama düyməsi|Gainjarritako berrezartze-botoia
+78|Montras butonon por restarigi la defaŭltan valoron ĉe opcioj, kies aktuala valoro diferencas de la defaŭlta.|Cari dəyəri ilkin dəyərdən fərqlənən seçimlərdə ilkin dəyəri bərpa etmək üçün düymə göstərir.|Uneko balioa lehenetsitik desberdina duten aukeretan balio lehenetsia berrezartzeko botoia erakusten du.
+79|Supermetita malfara butono|Üst-üstə göstərilən geri alma düyməsi|Gainjarritako desegite-botoia
+80|Montras malfaran butonon ĉe ŝanĝitaj opcioj por restarigi ilian aplikitan valoron.|Dəyişdirilmiş seçimlərdə tətbiq olunmuş dəyəri bərpa etmək üçün geri alma düyməsi göstərir.|Aldatutako aukeretan desegite-botoia erakusten du aplikatutako balioa leheneratzeko.
+81|Ĉiam montri agbutonojn|Əməl düymələrini həmişə göstər|Erakutsi ekintza-botoiak beti
+82|Konservas la restarigajn kaj malfarajn butonojn videblaj kiam la supermetaĵo estas ŝaltita, kaj montras nedisponeblajn agojn kiel malŝaltitajn.|Üst qat aktiv olduqda sıfırlama və geri alma düymələrini görünən saxlayır, əlçatan olmayan əməlləri isə söndürülmüş göstərir.|Gainjartzea gaituta dagoenean berrezartze- eta desegite-botoiak ikusgai mantentzen ditu, eta erabilgarri ez dauden ekintzak desgaituta erakusten ditu.
+83|Subteni la projekton per Ko-fi|Layihəni Ko-fi vasitəsilə dəstəklə|Babestu proiektua Ko-fi bidez
+84|Malfermas la paĝon de FlashyReese ĉe Ko-fi en via retumilo.|FlashyReese-in Ko-fi səhifəsini brauzerində açır.|FlashyReese-ren Ko-fi orria zure nabigatzailean irekitzen du.
+85|Vidi miajn aliajn projektojn|Digər layihələrimə bax|Ikusi nire beste proiektuak
+86|Malfermas https://flashyreese.me/projects en via retumilo.|https://flashyreese.me/projects ünvanını brauzerində açır.|https://flashyreese.me/projects zure nabigatzailean irekitzen du.
+87|%s ms|%s ms|%s ms
+88|%s rezultoj|%s nəticə|%s emaitza
+89|Anstataŭigas la opciekranon de Sodium|Sodium-un seçim ekranını əvəz edir|Sodium-en aukeren pantaila ordezkatzen du
+90|Anstataŭigas la opciekranon de Sodium por plibonigi la sperton de la uzanto.|İstifadəçi təcrübəsini yaxşılaşdırmaq üçün Sodium-un seçim ekranını əvəz edir.|Sodium-en aukeren pantaila ordezkatzen du erabiltzailearen esperientzia hobetzeko.

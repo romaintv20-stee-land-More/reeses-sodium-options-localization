@@ -1,0 +1,91 @@
+0|Пошук налад…|Søk etter innstillingar…|Leita að valkostum…
+1|згорнута|felt saman|fellt saman
+2|разгорнута|utvida|útvíkkað
+3|Гэта налада недаступная|Denne innstillinga er ikkje tilgjengeleg|Þessi valkostur er ekki tiltækur
+4|Скінуць %s да прадвызначанага значэння|Tilbakestill %s til standardverdien|Endurstilla %s á sjálfgefið gildi
+5|Скасаваць змены ў %s|Angre endringar i %s|Afturkalla breytingar á %s
+6|Вертыкальная паласа пракруткі|Loddrett rullefelt|Lóðrétt skrunstika
+7|Гарызантальная паласа пракруткі|Vassrett rullefelt|Lárétt skrunstika
+8|Націсніце стрэлку ўверх або ўніз для пракруткі|Trykk pil opp eller ned for å rulle|Ýttu á upp- eða niðurör til að skruna
+9|Націсніце стрэлку ўлева або ўправа для пракруткі|Trykk pil venstre eller høgre for å rulle|Ýttu á vinstri eða hægri ör til að skruna
+10|Пераключыць|Veksle|Víxla
+11|Наступнае значэнне|Neste verdi|Næsta gildi
+12|Наладзіць значэнне|Juster verdien|Stilla gildi
+13|Гатова|Ferdig|Lokið
+14|Змяніць значэнне паўзунка|Rediger verdien til glidebrytaren|Breyta gildi sleða
+15|Змяніць|Rediger|Breyta
+16|Разгарнуць|Utvid|Víkka út
+17|Згарнуць|Fell saman|Fella saman
+18|Скінуць|Tilbakestill|Endurstilla
+19|Скасаваць|Angre|Afturkalla
+20|Папярэдняя ўкладка|Førre fane|Fyrri flipi
+21|Наступная ўкладка|Neste fane|Næsti flipi
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|Агульныя|Generelt|Almennt
+24|Уключыць Reese's Sodium Options|Slå på Reese's Sodium Options|Virkja Reese's Sodium Options
+25|Замяняе экран налад Sodium экранам Reese's Sodium Options. Калі налада выключана, паказваецца прадвызначаны экран Sodium. Ужыванне гэтай налады паўторна адкрывае экран.|Byter ut innstillingsskjermen til Sodium med Reese's Sodium Options. Når innstillinga er slått av, blir standardskjermen til Sodium vist. Skjermen blir opna på nytt når endringa blir teken i bruk.|Skiptir valkostaskjá Sodium út fyrir Reese's Sodium Options. Þegar slökkt er á valkostinum birtist sjálfgefinn skjár Sodium. Þegar breytingunni er beitt opnast skjárinn aftur.
+26|Выгляд|Utsjånad|Útlit
+27|Паводзіны|Åtferd|Hegðun
+28|Падтрымка|Støtte|Stuðningur
+29|Значкі ў загалоўках укладак|Ikon i faneoverskriftene|Tákn í flipahausum
+30|Вызначае, ці паказваюцца значкі модаў у загалоўках укладак.|Avgjer om modifikasjonsikon blir viste i faneoverskriftene.|Stýrir því hvort tákn viðbóta birtast í flipahausum.
+31|Пазнакі версій у загалоўках|Versjonsmerkelappar i faneoverskriftene|Útgáfumerkingar í flipahausum
+32|Вызначае, ці паказваюцца версіі модаў у загалоўках укладак.|Avgjer om versjonane til modifikasjonane blir viste i faneoverskriftene.|Stýrir því hvort útgáfumerkingar viðbóta birtast í flipahausum.
+33|Рэжым згортвання загалоўкаў|Samanfellingsmodus for faneoverskrifter|Samfellingarhamur flipahausa
+34|Вызначае, як загалоўкі ўкладак модаў разгортваюцца і згортваюцца на бакавой панэлі.|Avgjer korleis faneoverskriftene til modifikasjonane blir utvida og felte saman i sidepanelet.|Stýrir því hvernig flipahausar viðbóta eru víkkaðir út og felldir saman í hliðarstikunni.
+35|Выбраная група|Vald gruppe|Valinn hópur
+36|Усе разгорнуты|Alle utvida|Allt útvíkkað
+37|Уручную|Manuelt|Handvirkt
+38|Загалоўкі ўкладак|Faneoverskrifter|Flipahausar
+39|Паказвае радкі загалоўкаў модаў, калі рэжым згортвання мае значэнне Усе разгорнуты.|Viser overskriftsradene til modifikasjonane når samanfellingsmodusen er sett til Alle utvida.|Sýnir hausaraðir viðbóta þegar samfellingarhamurinn er stilltur á Allt útvíkkað.
+40|Згортваць групы з адной старонкай|Fell saman grupper med éi side|Fella saman hópa með eina síðu
+41|Для модаў з адной старонкай паказвае толькі загаловак укладкі без дадатковай укладкі старонкі.|Viser berre faneoverskrifta for modifikasjonar med éi side, utan ei ekstra sidefane.|Sýnir aðeins flipahaus viðbóta með eina síðu í stað þess að sýna einnig sérstakan síðuflipa.
+42|Групы, якія можна згарнуць|Grupper som kan fellast saman|Samfellanlegir hópar
+43|Дазваляе націскаць на загалоўкі груп налад, каб згортваць або разгортваць налады пад імі.|Gjer det mogleg å klikke på gruppeoverskriftene på ei side for å felle saman eller utvide innstillingane under dei.|Gerir kleift að smella á hausa valkostahópa á síðu til að fella saman eða víkka út valkostina undir þeim.
+44|Затрымка падказак|Forseinking for verktøytips|Seinkun verkfæraábendinga
+45|Вызначае, колькі часу паказальнік мусіць знаходзіцца над наладай да з'яўлення падказкі.|Avgjer kor lenge peikaren må haldast over ei innstilling før verktøytipset blir vist.|Stýrir því hversu lengi bendillinn þarf að vera yfir valkosti áður en ábendingin birtist.
+46|Ідэнтыфікатары налад у падказках|Innstillings-ID-ar i verktøytips|Auðkenni valkosta í ábendingum
+47|Паказвае ідэнтыфікатары налад уверсе іх падказак.|Viser identifikatorane til innstillingane øvst i verktøytipsa.|Sýnir auðkenni valkosta efst í ábendingum þeirra.
+48|Каляровыя тэмы|Fargetema|Litaþemu
+49|Вызначае, ці выкарыстоўваюць кнопкі ўкладак, элементы кіравання і рамкі падказак каляровую тэму кожнага мода.|Avgjer om faneknappar, innstillingskontrollar og verktøytipsrammer brukar fargetemaet til kvar modifikasjon.|Stýrir því hvort flipahnappar, stjórntæki valkosta og rammar ábendinga nota litaþema hverrar viðbótar.
+50|Загалоўкі і пазнакі ў колерах тэмы|Tematilpassa overskrifter og merkelappar|Hausar og merkingar í þemalitum
+51|Ужывае каляровую тэму кожнага мода да загалоўкаў укладак, значкоў і пазнак груп налад.|Brukar fargetemaet til kvar modifikasjon på faneoverskrifter, ikon og merkelappar for innstillingsgrupper.|Beitir litaþema hverrar viðbótar á flipahausa, tákn viðbóta og merkingar valkostahópa.
+52|Рамкі падказак у колерах тэмы|Tematilpassa verktøytipsrammer|Ábendingarammar í þemalitum
+53|Ужывае каляровую тэму кожнага мода да рамак падказак яго налад.|Brukar fargetemaet til kvar modifikasjon på rammene rundt verktøytipsa for innstillingane hans.|Beitir litaþema hverrar viðbótar á ramma ábendinga við valkosti hennar.
+54|Паменшаны рух|Redusert rørsle|Minni hreyfing
+55|Выключае аніміраваную пракрутку тэксту загалоўкаў і паступовае знікненне курсора.|Slår av animert tekstrulling i faneoverskrifter og inn- og uttoning av markøren.|Slekkur á hreyfðu skruni texta í flipahausum og dofnun bendilsins.
+56|Адваротнае пераключэнне значэнняў|Veksle verdiar i motsett rekkjefølgje|Víxla gildum í öfugri röð
+57|Дазваляе правым клікам па цыклічных элементах кіравання пераходзіць да папярэдніх значэнняў.|Gjer det mogleg å høgreklikke på sykliske kontrollar for å gå tilbake til førre verdi.|Gerir kleift að hægrismella á hringstjórntæki til að fara aftur í fyrra gildi.
+58|Налада паўзункоў з Shift і колцам|Juster glidebrytarar med Shift og rulling|Stilla sleða með Shift og skruni
+59|Дазваляе змяняць значэнні паўзункоў колцам мышы пры ўтрыманні Shift.|Gjer det mogleg å rulle over glidebrytarar medan Shift blir halde inne for å justere verdiane.|Gerir kleift að skruna yfir sleða meðan Shift er haldið niðri til að stilla gildi þeirra.
+60|Абмежаванне вынікаў пошуку|Grense for søkjeresultat|Hámarksfjöldi leitarniðurstaðna
+61|Вызначае найбольшую колькасць адпаведных налад у выніках пошуку.|Avgjer det største talet på samsvarande innstillingar søket returnerer.|Stýrir hámarksfjölda samsvarandi valkosta sem leitin skilar.
+62|Хаваць неадпаведныя налады|Gøym innstillingar som ikkje samsvarar|Fela ósamsvarandi valkosti
+63|Хавае налады, якія не адпавядаюць бягучаму пошуку.|Gøymer innstillingar som ikkje samsvarar med det aktive søket.|Felur valkosti sem passa ekki við virku leitina.
+64|Хаваць неадпаведныя ўкладкі|Gøym faner som ikkje samsvarar|Fela ósamsvarandi flipa
+65|Хавае ўкладкі, у якіх няма налад, адпаведных бягучаму пошуку.|Gøymer faner som ikkje inneheld innstillingar som samsvarar med det aktive søket.|Felur flipa sem innihalda enga valkosti sem passa við virku leitina.
+66|Бачнасць выключаных налад|Synlegheit for avslåtte innstillingar|Sýnileiki óvirkra valkosta
+67|Вызначае, ці застаюцца выключаныя налады бачнымі, ці хаваюцца са спісаў налад.|Avgjer om avslåtte innstillingar framleis er synlege eller blir gøymde i innstillingslistene.|Stýrir því hvort óvirkir valkostir haldast sýnilegir eða eru faldir í valkostalistum.
+68|Бачныя|Synlege|Sýndir
+69|Схаваныя|Gøymde|Faldir
+70|Рэжым рамкі фокуса|Modus for fokusramme|Hamur fókusramma
+71|Вызначае, калі вакол элементаў кіравання ў фокусе малюецца рамка фокуса клавіятуры.|Avgjer når tastaturfokusramma blir teikna rundt kontrollar som har fokus.|Stýrir því hvenær lyklaborðsfókusrammar eru teiknaðir utan um stjórntæki í fókus.
+72|Толькі клавіятура|Berre tastatur|Aðeins lyklaborð
+73|Заўсёды|Alltid|Alltaf
+74|Ніколі|Aldri|Aldrei
+75|Падказкі для кантролера|Rettleiing for spelkontrollar|Leiðbeiningar fyrir leikjastýringu
+76|Паказвае кантэкстныя падказкі кнопак пры выкарыстанні кантролера.|Viser kontekstavhengige knappetips når ein spelkontrollar blir brukt.|Sýnir viðeigandi hnappaleiðbeiningar þegar leikjastýring er notuð.
+77|Накладзеная кнопка скіду|Overliggjande tilbakestillingsknapp|Yfirlagður endurstillingarhnappur
+78|Паказвае кнопку скіду да прадвызначанага значэння для налад, чые бягучыя значэнні адрозніваюцца ад прадвызначаных.|Viser knappen for å tilbakestille standardverdien for innstillingar der den gjeldande verdien skil seg frå standardverdien.|Sýnir hnapp til að endurheimta sjálfgefið gildi við valkosti sem hafa annað núverandi gildi.
+79|Накладзеная кнопка скасавання|Overliggjande angreknapp|Yfirlagður afturköllunarhnappur
+80|Паказвае кнопку скасавання для змененых налад, каб вярнуць ужытае значэнне.|Viser ein angreknapp ved endra innstillingar for å gjenopprette verdien som er teken i bruk.|Sýnir afturköllunarhnapp við breytta valkosti til að endurheimta gildið sem var beitt.
+81|Заўсёды паказваць кнопкі дзеянняў|Vis alltid handlingsknappar|Sýna aðgerðahnappa alltaf
+82|Пакідае кнопкі скіду і скасавання бачнымі, калі накладанне ўключана, і паказвае недаступныя дзеянні як выключаныя.|Held tilbakestillings- og angreknappane synlege når overlegget er slått på, og viser utilgjengelege handlingar som avslåtte.|Heldur endurstillingar- og afturköllunarhnöppum sýnilegum þegar yfirlagið er virkt og sýnir ótiltækar aðgerðir sem óvirkar.
+83|Падтрымаць праект праз Ko-fi|Støtt prosjektet via Ko-fi|Styðja verkefnið í gegnum Ko-fi
+84|Адкрывае старонку FlashyReese на Ko-fi ў браўзеры.|Opnar Ko-fi-sida til FlashyReese i nettlesaren.|Opnar Ko-fi-síðu FlashyReese í vafranum þínum.
+85|Паглядзець іншыя мае праекты|Sjå dei andre prosjekta mine|Skoða önnur verkefni mín
+86|Адкрывае https://flashyreese.me/projects у браўзеры.|Opnar https://flashyreese.me/projects i nettlesaren.|Opnar https://flashyreese.me/projects í vafranum þínum.
+87|%s мс|%s ms|%s ms
+88|Вынікаў: %s|%s resultat|Niðurstöður: %s
+89|Замяняе экран налад Sodium|Byter ut innstillingsskjermen til Sodium|Skiptir út valkostaskjá Sodium
+90|Замяняе экран налад Sodium, каб палепшыць карыстальніцкі досвед.|Byter ut innstillingsskjermen til Sodium for å betre brukaropplevinga.|Skiptir út valkostaskjá Sodium til að bæta upplifun notenda.
