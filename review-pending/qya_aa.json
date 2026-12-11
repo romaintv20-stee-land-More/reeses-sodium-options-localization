@@ -26,7 +26,7 @@
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "Á nanquerë %s ana i nótulca mirma",
+    "candidate": "Á entulca %s ana i nótulca mirma",
     "status": "unreviewed_draft"
   },
   {
@@ -38,26 +38,26 @@
   {
     "key": "rso.narration.scrollbar.vertical",
     "english": "Vertical scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tengwa lelië amba-unduvë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.horizontal",
     "english": "Horizontal scrollbar",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tengwa lelië hyarya-foryavë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á nirë Ampilin hya Talpilin meter lelya",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á nirë Hyarpilin hya Forpilin meter lelya",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.toggle",
@@ -110,7 +110,7 @@
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "Nótulca",
+    "candidate": "Entulca",
     "status": "unreviewed_draft"
   },
   {
@@ -164,8 +164,8 @@
   {
     "key": "rso.options.group.behavior",
     "english": "Behavior",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Carmë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.support",
@@ -176,8 +176,8 @@
   {
     "key": "rso.options.tab_header_icons.name",
     "english": "Tab Header Icons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Emmar i lassion essissen",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.tooltip",
@@ -188,8 +188,8 @@
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nótë i lassion essissen",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
@@ -266,8 +266,8 @@
   {
     "key": "rso.options.tooltip_delay.name",
     "english": "Tooltip Delay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lúmë nóa sanwëo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.tooltip",
@@ -278,14 +278,14 @@
   {
     "key": "rso.options.tooltip_option_ids.name",
     "english": "Tooltip Option Identifiers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cilmion essi mi sanwi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apantas i cilmion essi or i sanwi.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
@@ -302,8 +302,8 @@
   {
     "key": "rso.options.themed_headers_and_labels.name",
     "english": "Themed Headers and Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Essi ar tengwar as quiler",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.themed_headers_and_labels.tooltip",
@@ -326,7 +326,7 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "Nuhtaina lelië",
+    "candidate": "Nuhtaina levë",
     "status": "unreviewed_draft"
   },
   {
@@ -338,8 +338,8 @@
   {
     "key": "rso.options.reverse_cycling_controls.name",
     "english": "Reverse Cycling Controls",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Á virya mirmar nanwenë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.tooltip",
@@ -350,14 +350,14 @@
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
     "english": "Shift-Scroll Slider Adjustments",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Vista licili as Shift ar lucë",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.tooltip",
     "english": "Allows scrolling over sliders while holding Shift to adjust their values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mahtë Shift ar á lucë i licil meter vista mirma.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.name",
@@ -374,7 +374,7 @@
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "Á nurta i cilmi ya lá hirnel",
+    "candidate": "Nurta i cilmi yar lá hirnel",
     "status": "unreviewed_draft"
   },
   {
@@ -386,7 +386,7 @@
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "Á nurta i lassi yar lá hirnel",
+    "candidate": "Nurta i lassi yar lá hirnel",
     "status": "unreviewed_draft"
   },
   {
@@ -434,8 +434,8 @@
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
     "english": "Keyboard Only",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Otolmië er",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.always",
@@ -446,7 +446,7 @@
   {
     "key": "rso.options.focus_border_mode.value.never",
     "english": "Never",
-    "candidate": "Allumë",
+    "candidate": "Lá illumë",
     "status": "unreviewed_draft"
   },
   {
@@ -488,8 +488,8 @@
   {
     "key": "rso.options.always_show_action_buttons.name",
     "english": "Always Show Action Buttons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Illumë á apanta carmëo tolmar",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.always_show_action_buttons.tooltip",

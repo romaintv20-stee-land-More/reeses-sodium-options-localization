@@ -2,38 +2,38 @@
   {
     "key": "rso.search_bar_empty",
     "english": "Search options...",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sa'o t'ujebal…",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.collapsed",
     "english": "collapsed",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Makal",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.expanded",
     "english": "expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jamal",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mu stak' tunesel li t'ujebal li'e",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cha'likeso %s ta bats'itsikel tojolil",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Suteso li jeltaseletik ta %s",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
@@ -50,86 +50,86 @@
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Net'o li yolob ta ak'ol o ta olon sventa chajel li pajinae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Net'o li ts'et o bats'i yolob sventa chajel li pajinae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.toggle",
     "english": "Toggle",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "K'extao",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_value",
     "english": "Next Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Yan tojolil ta stuk'il",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.adjust_value",
     "english": "Adjust Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jelo li tojolilale",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.done",
     "english": "Done",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pasbil",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit_slider",
     "english": "Edit Slider Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jelo stojolil li jtsuleje",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit",
     "english": "Edit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jelo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.expand",
     "english": "Expand",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jamo",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.collapse",
     "english": "Collapse",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mako",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Cha'likeso",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.undo",
     "english": "Undo",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Suteso li jelole",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pajina ta pat",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pajina ta stuk'il",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.page",
@@ -140,14 +140,14 @@
   {
     "key": "rso.options.group.general",
     "english": "General",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Skotol t'ujebal",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.name",
     "english": "Enable Reese's Sodium Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ak'o ta tunesel Reese's Sodium Options",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.tooltip",
@@ -158,8 +158,8 @@
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Xvinajel",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.behavior",
@@ -170,8 +170,8 @@
   {
     "key": "rso.options.group.support",
     "english": "Support",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Koltael",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.name",
@@ -218,14 +218,14 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
     "english": "All Expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Skotol jamal",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
     "english": "Manual",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ta k'ob",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.name",
@@ -290,8 +290,8 @@
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bonoliletik",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
@@ -326,8 +326,8 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bik'tajesbil li molinajele",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.tooltip",
@@ -356,8 +356,8 @@
   {
     "key": "rso.options.shift_scroll_slider_adjustments.tooltip",
     "english": "Allows scrolling over sliders while holding Shift to adjust their values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mak'lino Shift, k'ilo li jtsuleje sventa chajel li stojolilale.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.name",
@@ -374,8 +374,8 @@
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nak'o li t'ujebal mu xchi'uk li sa'ele",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.tooltip",
@@ -386,8 +386,8 @@
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nak'o li pajinaetik mu xchi'uk li sa'ele",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
@@ -410,14 +410,14 @@
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
     "english": "Shown",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Chvinaj ta k'elel",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.hidden",
     "english": "Hidden",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nak'al",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.name",
@@ -440,8 +440,8 @@
   {
     "key": "rso.options.focus_border_mode.value.always",
     "english": "Always",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sbejel k'ak'al",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.never",
@@ -500,8 +500,8 @@
   {
     "key": "rso.options.support_project.name",
     "english": "Support the project via Ko-fi",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Koltao li proyecto li'e ta Ko-fi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.tooltip",
@@ -512,8 +512,8 @@
   {
     "key": "rso.options.other_projects.name",
     "english": "Check out my other projects",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "K'elo li yantik proyectoetik ku'une",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.tooltip",
@@ -530,8 +530,8 @@
   {
     "key": "rso.options.value.results",
     "english": "%s results",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s t'ujebal ta sa'el",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",

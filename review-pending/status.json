@@ -1,9 +1,9 @@
 {
   "got_de": {
     "total": 91,
-    "unreviewed_draft": 9,
+    "unreviewed_draft": 28,
     "invariant": 2,
-    "needs_translation": 80
+    "needs_translation": 61
   },
   "nah": {
     "total": 91,
@@ -13,26 +13,26 @@
   },
   "pls": {
     "total": 91,
-    "unreviewed_draft": 0,
+    "unreviewed_draft": 17,
     "invariant": 2,
-    "needs_translation": 89
+    "needs_translation": 72
   },
   "qya_aa": {
     "total": 91,
-    "unreviewed_draft": 38,
+    "unreviewed_draft": 54,
     "invariant": 2,
-    "needs_translation": 51
+    "needs_translation": 35
   },
   "tzo_mx": {
     "total": 91,
-    "unreviewed_draft": 0,
+    "unreviewed_draft": 37,
     "invariant": 2,
-    "needs_translation": 89
+    "needs_translation": 52
   },
   "vp_vl": {
     "total": 91,
-    "unreviewed_draft": 0,
+    "unreviewed_draft": 58,
     "invariant": 2,
-    "needs_translation": 89
+    "needs_translation": 31
   }
 }

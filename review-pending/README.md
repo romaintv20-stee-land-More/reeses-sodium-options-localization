@@ -22,3 +22,17 @@ References consulted:
 - https://eldamo.org/content/word-indexes/words-nq.html
 
 Review priorities: grammatical agreement and dialect consistency in Nahuatl; the use of modern technical terms, verb inflections and missing long tooltips in Quenya. Lexical references support word choice only, not sentence-level approval.
+
+## Review pass 45
+Expanded candidate sets for Gothic, Quenya, Tzotzil, San Marcos Tlacoyalco Ngigua (Popoloca), and Viossa. The source TSVs are working notes and may contain deliberately excluded candidates; JSON is authoritative for the review queue. These remain outside packaged resources. Short interface labels are grounded in the respective 26.4 vanilla locale where applicable; longer descriptive phrases are provisional AI-authored candidates. No specialist endorsement is implied. Gothic script conversion is deterministic and is not a translation engine. Viossa compounds and Neo-Quenya technical vocabulary are tentative.
+Reference resources consulted:
+- https://www.eldamo.org/content/category-indexes/categories-nq.html
+- https://www.eldamo.org/intro-quenya/index.html
+- https://mexico.sil.org/resources/archives/1383
+- https://mexico.sil.org/es/resources/archives/10949
+- https://www.popoloca-tlacoyalco.com/es/diccionario
+- https://mexico.sil.org/es/lengua_cultura/popoloca/popoloca-pls
+- https://vikoli.org/Viossa
+- https://viossa.net/resources
+
+Priority: resolve missing long descriptions and obtain dialect-appropriate review. The Ngigua candidates are especially limited; they must not be used as evidence of full translation coverage.

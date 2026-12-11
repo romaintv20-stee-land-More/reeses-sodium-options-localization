@@ -2,8 +2,8 @@
   {
     "key": "rso.search_bar_empty",
     "english": "Search options...",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Suha tsatain…",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.collapsed",
@@ -20,20 +20,20 @@
   {
     "key": "rso.narration.option_unavailable",
     "english": "This option is unavailable",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Ko tsatain nai deki bruk",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pogjen %s made hadjifal lasku",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari %s suruk made dan lasku",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
@@ -50,50 +50,50 @@
   {
     "key": "rso.narration.scrollbar.usage.vertical",
     "english": "Press Up or Down to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tasta oba au una per kiva na lehti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.usage.horizontal",
     "english": "Press Left or Right to scroll",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tasta ljeva au migi per kiva na lehti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.toggle",
     "english": "Toggle",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nakap",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_value",
     "english": "Next Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mirai lasku",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.adjust_value",
     "english": "Adjust Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari lasku",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.done",
     "english": "Done",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Owari",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit_slider",
     "english": "Edit Slider Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari lasku fu ataisen",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit",
     "english": "Edit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.expand",
@@ -110,26 +110,26 @@
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Pogjen",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.undo",
     "english": "Undo",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari suruk",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Danlehti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mirailehti",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.page",
@@ -140,62 +140,62 @@
   {
     "key": "rso.options.group.general",
     "english": "General",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Al tsatain",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.name",
     "english": "Enable Reese's Sodium Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bruk Reese's Sodium Options",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.tooltip",
     "english": "Replaces Sodium's options screen with Reese's Sodium Options. When disabled, Sodium's default screen is shown instead. Applying this option reopens the screen.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Reese's Sodium Options kawari tsatainshkoiriso fu Sodium. Li ko tsatain nai brukena, sejena hadjifal shkoiriso fu Sodium. Li du bruk ko tsatain, shkoiriso tulee suruk.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sekawarina",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.behavior",
     "english": "Behavior",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bruktropos",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.support",
     "english": "Support",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.name",
     "english": "Tab Header Icons",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Riso na lehtinamae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_icons.tooltip",
     "english": "Controls whether mod icons are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsatain li riso fu mod sejena na lehtinamae.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.name",
     "english": "Tab Header Version Labels",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Versionamae na lehtinamae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_version_labels.tooltip",
     "english": "Controls whether mod version labels are shown in tab headers.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsatain li versionamae fu mod sejena na lehtinamae.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.name",
@@ -212,8 +212,8 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.selected_group",
     "english": "Selected Group",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sentakena klani",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
@@ -230,8 +230,8 @@
   {
     "key": "rso.options.tab_headers.name",
     "english": "Tab Headers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Lehtinamae",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.tooltip",
@@ -266,32 +266,32 @@
   {
     "key": "rso.options.tooltip_delay.name",
     "english": "Tooltip Delay",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tidd per se apukotoba",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_delay.tooltip",
     "english": "Controls how long an option must be hovered before its tooltip is shown.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsatain per hur lange tidd du har zemysh na tsatain for apukotoba sejena.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.name",
     "english": "Tooltip Option Identifiers",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Namae fu tsatain na apukotoba",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tooltip_option_ids.tooltip",
     "english": "Shows option identifiers at the top of option tooltips.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Se namae fu tsatain oba na apukotoba.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Varje",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
@@ -326,8 +326,8 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Minus kiva",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.tooltip",
@@ -338,86 +338,86 @@
   {
     "key": "rso.options.reverse_cycling_controls.name",
     "english": "Reverse Cycling Controls",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari lasku suruk",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reverse_cycling_controls.tooltip",
     "english": "Allows right-clicking cycling controls to move backward through values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Li du migi presmi na tastatropos ka kawari lasku, du deki kawari lasku made dan lasku.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.name",
     "english": "Shift-Scroll Slider Adjustments",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari ataisen mit Shift au zemysh",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.shift_scroll_slider_adjustments.tooltip",
     "english": "Allows scrolling over sliders while holding Shift to adjust their values.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Li du pitkatasta Shift au bidra ghating na ataisen, du deki kawari lasku fu ataisen.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.name",
     "english": "Search Result Limit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Stuurste lasku fu suha",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.search_result_limit.tooltip",
     "english": "Controls the maximum number of matching options returned by search.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsatain per stuurste lasku fu tsatain ka du hitti mit suha.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.name",
     "english": "Hide Non-Matching Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Anfuri tsatain ka nai lik suha",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_options.tooltip",
     "english": "Hides options that do not match the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Anfuri tsatain ka nai lik suha na ko tidd.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.name",
     "english": "Hide Non-Matching Tabs",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Anfuri lehti ka nai lik suha",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.hide_non_matching_tabs.tooltip",
     "english": "Hides tabs that do not contain options matching the active search query.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Anfuri lehti ka nai har tsatain ka lik suha na ko tidd.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.name",
     "english": "Disabled Option Visibility",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Se tsatain ka nai brukena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.tooltip",
     "english": "Controls whether disabled options stay visible or are hidden from option lists.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Tsatain li nai brukena tsatain sejena au furiena na tsatainlista.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
     "english": "Shown",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Sejena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.hidden",
     "english": "Hidden",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Furiena",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.name",
@@ -434,32 +434,32 @@
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
     "english": "Keyboard Only",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Mono tastakikai",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.always",
     "english": "Always",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Al tidd",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.never",
     "english": "Never",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nil tidd",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.name",
     "english": "Controller Guides",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Apu fu speltastakikai",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.controller_guides.tooltip",
     "english": "Shows contextual button hints when using a controller.",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Se apukotoba fu presmi li du bruk speltastakikai.",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reset_button_overlay.name",
@@ -500,8 +500,8 @@
   {
     "key": "rso.options.support_project.name",
     "english": "Support the project via Ko-fi",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Antaa apu per projekt mit Ko-fi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.support_project.tooltip",
@@ -512,8 +512,8 @@
   {
     "key": "rso.options.other_projects.name",
     "english": "Check out my other projects",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Se andre projekt fu mi",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.other_projects.tooltip",
@@ -530,19 +530,19 @@
   {
     "key": "rso.options.value.results",
     "english": "%s results",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s suharesultat",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.summaryTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari tsatainshkoiriso fu Sodium",
+    "status": "unreviewed_draft"
   },
   {
     "key": "modmenu.descriptionTranslation.reeses-sodium-options",
     "english": "Replaces Sodium's Options Screen with intention of improving UX",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kawari tsatainshkoiriso fu Sodium per du deki bruk plus kantan.",
+    "status": "unreviewed_draft"
   }
 ]

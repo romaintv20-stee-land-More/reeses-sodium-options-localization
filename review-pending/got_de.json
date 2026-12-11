@@ -2,20 +2,20 @@
   {
     "key": "rso.search_bar_empty",
     "english": "Search options...",
-    "candidate": "𐍃𐍉𐌺𐌴𐌹 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌽𐍃…",
+    "candidate": "𐍃𐍉𐌺𐌾𐌰𐌽 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐍉𐍃…",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.collapsed",
     "english": "collapsed",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌻𐌿𐌺𐌰𐌽 𐌹𐍃𐍄",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.expanded",
     "english": "expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌿𐍃𐌻𐌿𐌺𐌰𐌽 𐌹𐍃𐍄",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.option_unavailable",
@@ -26,14 +26,14 @@
   {
     "key": "rso.narration.reset_to_default",
     "english": "Reset %s to default",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "%s 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌾𐌰𐌽 𐌳𐌿 𐍆𐌰𐌿𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.undo_changes",
     "english": "Undo changes to %s",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌴𐌹𐌽𐌹𐌽𐍃 𐌹𐌽 %s 𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌾𐌰𐌽",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.scrollbar.vertical",
@@ -62,20 +62,20 @@
   {
     "key": "rso.controller.guide.toggle",
     "english": "Toggle",
-    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌰𐌽",
+    "candidate": "𐍅𐌰𐌽𐌳𐌾𐌰𐌽",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_value",
     "english": "Next Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐍆𐍄𐌿𐌼𐌰 𐍅𐌰𐌹𐍂𐌸",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.adjust_value",
     "english": "Adjust Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌰𐌽 𐍅𐌰𐌹𐍂𐌸",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.done",
@@ -86,8 +86,8 @@
   {
     "key": "rso.controller.guide.edit_slider",
     "english": "Edit Slider Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌾𐌰𐌽 𐍅𐌰𐌹𐍂𐌸 𐍃𐌻𐌿𐍀𐌾𐌰𐌽𐌳𐌹𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit",
@@ -110,26 +110,26 @@
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌾𐌰𐌽",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.undo",
     "english": "Undo",
-    "candidate": "𐌲𐌰𐍅𐌰𐌽𐌳𐌾𐌰𐌽 𐍃𐌹𐌺",
+    "candidate": "𐌹𐌽𐌼𐌰𐌹𐌳𐌴𐌹𐌽 𐌰𐍆𐍄𐍂𐌰𐍅𐌰𐌽𐌳𐌾𐌰𐌽",
     "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍆𐌰𐌹𐍂𐌽𐌰 𐌻𐌰𐌿𐍆𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌹𐍆𐍄𐌿𐌼𐌰 𐌻𐌰𐌿𐍆𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.page",
@@ -146,8 +146,8 @@
   {
     "key": "rso.options.enabled.name",
     "english": "Enable Reese's Sodium Options",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌱𐍂𐌿𐌺𐌾𐌰𐌽 Reese's Sodium Options",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.tooltip",
@@ -158,8 +158,8 @@
   {
     "key": "rso.options.group.appearance",
     "english": "Appearance",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍃𐌹𐌿𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.group.behavior",
@@ -218,14 +218,14 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
     "english": "All Expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐌻𐌻 𐌿𐍃𐌻𐌿𐌺𐌰𐌽",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
     "english": "Manual",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌷𐌰𐌽𐌳𐌰𐌿",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_headers.name",
@@ -290,8 +290,8 @@
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐍆𐌰𐌹𐌷𐌴𐌹𐌽𐍃",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
@@ -326,8 +326,8 @@
   {
     "key": "rso.options.reduced_motion.name",
     "english": "Reduced Motion",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌼𐌹𐌽𐌶𐌽𐌰𐌽 𐍅𐌰𐌲𐌾𐌰𐌽",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.reduced_motion.tooltip",
@@ -410,14 +410,14 @@
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
     "english": "Shown",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.hidden",
     "english": "Hidden",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌰𐍆𐍆𐌿𐌻𐌷𐌰𐌽 𐌹𐍃𐍄",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.name",
@@ -434,8 +434,8 @@
   {
     "key": "rso.options.focus_border_mode.value.keyboard",
     "english": "Keyboard Only",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "𐌱𐍉𐌺𐌰𐌱𐌰𐌿𐍂𐌳 𐌸𐌰𐍄𐌰𐌹𐌽𐌴𐌹",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.value.always",

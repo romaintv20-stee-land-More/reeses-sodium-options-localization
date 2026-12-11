@@ -2,20 +2,20 @@
   {
     "key": "rso.search_bar_empty",
     "english": "Search options...",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thjee juadinchieꞌe…",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.collapsed",
     "english": "collapsed",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Bijee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.expanded",
     "english": "expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Jíxrangee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.narration.option_unavailable",
@@ -62,38 +62,38 @@
   {
     "key": "rso.controller.guide.toggle",
     "english": "Toggle",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Dasengixin",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_value",
     "english": "Next Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Juadithe kè thìì",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.adjust_value",
     "english": "Adjust Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga juadithe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.done",
     "english": "Done",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchaú",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit_slider",
     "english": "Edit Slider Value",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga juadithe thí xrantjaxin",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.edit",
     "english": "Edit",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Nchekjamanga",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.expand",
@@ -110,8 +110,8 @@
   {
     "key": "rso.controller.guide.reset",
     "english": "Reset",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Thexiꞌín inaá",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.undo",
@@ -122,14 +122,14 @@
   {
     "key": "rso.controller.guide.previous_tab",
     "english": "Previous Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Paajina kè bathu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.controller.guide.next_tab",
     "english": "Next Tab",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Paajina kè thìì",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.page",
@@ -140,8 +140,8 @@
   {
     "key": "rso.options.group.general",
     "english": "General",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kaín juadinchieꞌe",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.enabled.name",
@@ -218,8 +218,8 @@
   {
     "key": "rso.options.tab_header_collapse_mode.value.all_expanded",
     "english": "All Expanded",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Kaín jíxrangee",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.tab_header_collapse_mode.value.manual",
@@ -290,8 +290,8 @@
   {
     "key": "rso.options.color_themes.name",
     "english": "Color Themes",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Naꞌu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.color_themes.tooltip",
@@ -410,14 +410,14 @@
   {
     "key": "rso.options.disabled_option_visibility.value.shown",
     "english": "Shown",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Xraagu",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.disabled_option_visibility.value.hidden",
     "english": "Hidden",
-    "candidate": "",
-    "status": "needs_translation"
+    "candidate": "Dema",
+    "status": "unreviewed_draft"
   },
   {
     "key": "rso.options.focus_border_mode.name",
