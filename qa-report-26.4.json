@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "loader": "fabric",
+      "mc": "26.4",
+      "addon_sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
+      "upstream_sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df",
+      "sodium": {
+        "version": "0.9.4+mc26.4",
+        "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+        "file": "sodium-fabric-0.9.4+mc26.4.jar"
+      },
+      "expected_keys": 91,
+      "locale": "de_de",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 24.6,
+      "exit_code": 1,
+      "scope": "91 German values checked in active client; 12558 values across 138 dictionaries checked using ClientLanguage.loadFrom and live resource manager; actual RSO screen rendered; no native linguistic review",
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 91 mismatches=0",
+        "RSOQA_SWEEP locales=138 keys=12558 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=sodium:General"
+      ],
+      "exit_code_explanation": "QA harness intentionally terminates the isolated process tree after success markers; nonzero exit is not a spontaneous game crash.",
+      "language_values_checked": 12558,
+      "locale_dictionaries_checked": 138
+    },
+    {
+      "loader": "neoforge",
+      "mc": "26.4",
+      "addon_sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
+      "upstream_sha512": "d360ff64dd869fc142bd58b2aecb7e3390d8c088f3863b6deff26ed817ecd9852bda5669f0d9c7dc9ab486ff275df4316df7aaf63b7400d3903f86ce1d71efcc",
+      "sodium": {
+        "version": "0.9.4+mc26.4",
+        "sha512": "0d77bfdbecdfbc5317f72216dce50d5cc6d774f4650a172707556191b0e37f0c10a818bf240010b002f41cea246ba32bec158d6fafd1c418eace34949d7072ba",
+        "file": "sodium-neoforge-0.9.4+mc26.4.jar"
+      },
+      "expected_keys": 91,
+      "locale": "de_de",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 30.5,
+      "exit_code": 1,
+      "scope": "91 German values checked in active client; 12558 values across 138 dictionaries checked using ClientLanguage.loadFrom and live resource manager; actual RSO screen rendered; no native linguistic review",
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 91 mismatches=0",
+        "RSOQA_SWEEP locales=138 keys=12558 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=sodium:General"
+      ],
+      "exit_code_explanation": "QA harness intentionally terminates the isolated process tree after success markers; nonzero exit is not a spontaneous game crash.",
+      "language_values_checked": 12558,
+      "locale_dictionaries_checked": 138
+    }
+  ],
+  "total_language_value_comparisons": 25116,
+  "runtime_validated_combinations": 2,
+  "scope": "Live Minecraft language-loader checks, not linguistic/native review or GUI render of every locale. Fabric production client; NeoForge development client. GUI opened in German. No world gameplay tested. Initial NeoForge harness failure caused by the probe entrypoint being in the reserved mixin package; corrected only the test harness, not the add-on."
+}

@@ -2,7 +2,7 @@
   "stable_combinations": 68,
   "snapshot_combinations": 8,
   "archive_validated": 65,
-  "runtime_validated": 0,
+  "runtime_validated": 2,
   "pending_stable": 0,
   "stable": [
     {
@@ -15,7 +15,15 @@
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-fabric.jar",
       "sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
       "unfilled_entries_excluding_six_review_codes": 0,
-      "missing_by_key": {}
+      "missing_by_key": {},
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-26.4.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9"
+      }
     },
     {
       "mc": "26.4",
@@ -27,7 +35,15 @@
       "output": "reeses-sodium-options-localization-1.0.0-beta.1-mc26.4-neoforge.jar",
       "sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
       "unfilled_entries_excluding_six_review_codes": 0,
-      "missing_by_key": {}
+      "missing_by_key": {},
+      "runtime_qa": {
+        "status": "translation_and_gui_pass",
+        "report": "qa-report-26.4.json",
+        "language_values_checked": 12558,
+        "locale_dictionaries_checked": 138,
+        "gui_locale": "de_de",
+        "addon_sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f"
+      }
     },
     {
       "mc": "26.3",
@@ -1965,7 +1981,7 @@
       "reason": "All 12 listed alternative releases were checked; no language resources or matching RSO search-key/literal indicators found. No empty add-on generated."
     }
   ],
-  "note": "All 76 inventoried combinations assessed. 66 local preview JARs archive-validated; ten combinations have no upstream language resources in audited releases, no empty JAR. Six linguistic review dictionaries excluded; no runtime validation or public distribution.",
+  "note": "All 76 inventoried combinations assessed. 66 local preview JARs archive-validated; ten combinations have no upstream language resources. Both 26.4 loaders passed live language-loader sweep and GUI rendering. Remaining 64 archives await runtime testing. Six experimental linguistic review dictionaries excluded; no public distribution.",
   "without_language_resources": 3,
   "archive_complete_except_review_codes": 65,
   "archive_partial_historical_keys": 0,
