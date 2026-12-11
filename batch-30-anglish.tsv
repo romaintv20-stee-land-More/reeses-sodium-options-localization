@@ -1,0 +1,91 @@
+0|Seek settings…
+1|folded
+2|unfolded
+3|This setting cannot be used
+4|Set %s back to its starting worth
+5|Undo tweaks to %s
+6|Upright scroll bar
+7|Sideways scroll bar
+8|Press Up or Down to scroll
+9|Press Left or Right to scroll
+10|Switch
+11|Next worth
+12|Tweak worth
+13|Done
+14|Tweak slider worth
+15|Tweak
+16|Unfold
+17|Fold
+18|Set back
+19|Undo
+20|Last tab
+21|Next tab
+22|Reese's Sodium Options
+23|Overall
+24|Switch on Reese's Sodium Options
+25|Puts Reese's Sodium Options in the stead of Sodium's settings screen. When switched off, Sodium's own starting screen is shown. Using this setting opens the screen anew.
+26|Looks
+27|Working
+28|Backing
+29|Tab heading signs
+30|Sets whether add-on signs are shown in tab headings.
+31|Tab heading release marks
+32|Sets whether the add-ons' release marks are shown in tab headings.
+33|Tab heading folding way
+34|Sets how add-on tab headings unfold and fold in the sidebar.
+35|Chosen bunch
+36|All unfolded
+37|By hand
+38|Tab headings
+39|Shows the add-on heading rows when the tab heading folding way is set to All unfolded.
+40|Fold one-leaf bunches
+41|Shows one-leaf add-ons with only their tab heading, without another leaf tab.
+42|Foldable bunches
+43|Lets you click setting bunch headings on a leaf to fold or unfold the settings underneath.
+44|Hover-hint wait
+45|Sets how long the pointer must hover over a setting before its hint is shown.
+46|Setting key names in hover hints
+47|Shows setting key names at the top of their hover hints.
+48|Hue schemes
+49|Sets whether tab buttons, setting switches and hint edges use each add-on's hue scheme.
+50|Headings and tags in scheme hues
+51|Uses each add-on's hue scheme for tab headings, add-on signs and setting bunch tags.
+52|Hint edges in scheme hues
+53|Uses each add-on's hue scheme for the edges of its setting hints.
+54|Less movement
+55|Stops moving tab heading lettering and the pointer's gradual fading.
+56|Go backward through settings
+57|Lets you right-click switches that go round through worths to step backward through them.
+58|Tweak sliders with Shift and scrolling
+59|Lets you scroll over sliders while holding Shift to tweak their worths.
+60|Search finding bound
+61|Sets the highest number of matching settings brought back by the search.
+62|Hide unmatched settings
+63|Hides settings that do not match the ongoing search.
+64|Hide unmatched tabs
+65|Hides tabs without any settings that match the ongoing search.
+66|Showing switched-off settings
+67|Sets whether switched-off settings stay shown or are hidden from setting lists.
+68|Shown
+69|Hidden
+70|Focus edge way
+71|Sets when keyboard focus edges are drawn around the switches in focus.
+72|Keyboard only
+73|Always
+74|Never
+75|Gamepad hints
+76|Shows fitting button hints when using a gamepad.
+77|Overlaid set-back button
+78|Shows the set-back-to-starting-worth button on settings whose current worth is not their starting worth.
+79|Overlaid undo button
+80|Shows an undo button on tweaked settings to bring back the worth already put into use.
+81|Always show deed buttons
+82|Keeps set-back and undo buttons shown when their overlay is switched on, showing deeds that cannot be done as switched off.
+83|Back the undertaking through Ko-fi
+84|Opens FlashyReese's Ko-fi leaf in your web reader.
+85|Look at my other undertakings
+86|Opens https://flashyreese.me/projects in your web reader.
+87|%s ms
+88|%s findings
+89|Takes the stead of Sodium's settings screen
+90|Takes the stead of Sodium's settings screen to make it handier to use.

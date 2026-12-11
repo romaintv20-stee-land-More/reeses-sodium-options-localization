@@ -1,0 +1,91 @@
+0|Seek yer settin's…|Find teh opshuns…|Seek thy choices…
+1|furled|folded up|folded
+2|unfurled|opened up|unfolded
+3|This settin' be unavailable|Dis opshun iz not available|This choice is not at hand
+4|Restore %s to its original trim|Reset %s to teh usual|Restore %s unto its accustomed value
+5|Undo yer changes to %s|Undo teh changes to %s|Undo thy alterations to %s
+6|Up-an'-down scroll bar|Up-down scroll thingy|Upright scrolling bar
+7|Side-to-side scroll bar|Sideways scroll thingy|Crosswise scrolling bar
+8|Press Up or Down to scroll, matey|Press Up or Down to scrollz|Press Up or Down to scroll
+9|Press Left or Right to scroll, matey|Press Left or Right to scrollz|Press Left or Right to scroll
+10|Flip the switch|Togglez|Switch betwixt states
+11|Next value, matey|Next valuez|Next value
+12|Trim the value|Tweak teh value|Amend the value
+13|All shipshape|Iz done|Done
+14|Set the slider's value|Edit slider numberz|Amend the slider's value
+15|Make changes|Editz|Amend
+16|Unfurl|Openz|Unfold
+17|Furl|Foldz|Fold
+18|Restore defaults|Resetz|Restore
+19|Take it back|Undoez|Undo
+20|Last tab|Prev tabby|Former tab
+21|Next tab|Next tabby|Following tab
+22|Reese's Sodium Options|Reese's Sodium Options|Reese's Sodium Options
+23|General orders|General stuffs|General matters
+24|Hoist Reese's Sodium Options|Turn on Reese's Sodium Options|Enable Reese's Sodium Options
+25|Trades Sodium's options screen fer Reese's Sodium Options. Strike this settin' down and ye'll see Sodium's original screen. Apply it and the screen opens anew.|Swaps Sodium's opshun screen for Reese's Sodium Options. Turn it off an u gets Sodium's usual screen. Apply dis and teh screen opens again.|Sets Reese's Sodium Options in place of Sodium's screen of choices. Shouldst thou disable it, Sodium's accustomed screen appears. Apply this choice and the screen opens anew.
+26|Looks o' the ship|How it looks|Countenance
+27|Ways o' workin'|How it behaves|Manner of working
+28|Lend a hand|Giv support|Patronage
+29|Tab header emblems|Tabby header icons|Emblems upon tab headings
+30|Choose whether the mods fly their emblems in the tab headers.|Decides if mod icons shows in teh tabby headers.|Governs whether the emblems of mods appear upon tab headings.
+31|Version marks on tab headers|Version labels on tabbies|Marks of version upon tab headings
+32|Choose whether mod version marks appear in the tab headers.|Decides if mod version labels shows in teh tabby headers.|Governs whether marks of mod versions appear upon tab headings.
+33|Tab header furlin' mode|Tabby folding mode|Manner of folding tab headings
+34|Choose how mod tab headers furl an' unfurl in the side panel.|Decides how mod tabby headers fold and open in teh side panel.|Governs how mod tab headings unfold and fold in the sidebar.
+35|Chosen crew|Picked group|Chosen company
+36|All unfurled|All opened up|All unfolded
+37|By hand|Do it urself|By hand
+38|Tab headers|Tabby headers|Tab headings
+39|Shows the mod header rows when the furlin' mode be All unfurled.|Shows mod header rows when folding mode iz All opened up.|Displays mod heading rows when the folding manner is set to All unfolded.
+40|Furl one-page crews|Fold one-page groups|Fold companies of one page
+41|Shows only the header fer a one-page mod, without an extra page tab.|Shows only teh header for one-page mods, no extra page tabby.|Displays only the heading of a mod of one page, without a further tab for the page.
+42|Furlable crews|Foldable groups|Companies that may be folded
+43|Click the group headers to furl or unfurl the settin's below 'em.|Lets u click opshun group headers to fold or open teh opshuns underneath.|Permits thee to click a company's heading to fold or unfold the choices beneath it.
+44|Hint waitin' time|Tooltip delayz|Delay of counsel
+45|Sets how long ye hover over a settin' afore its hint appears.|Decides how long u hover on an opshun before teh tooltip shows.|Governs how long thou must hover over a choice ere its counsel appears.
+46|Settin' marks in hints|Opshun IDs in tooltips|Tokens of choices in counsel
+47|Shows the settin' marks atop their hints.|Shows opshun IDs at teh top of their tooltips.|Displays the tokens of choices at the head of their counsel.
+48|Colours o' the crew|Colour themez|Schemes of colour
+49|Choose whether tab buttons, settin' controls and hint borders fly each mod's colours.|Decides if tabby buttons, opshun controls and tooltip borders use each mod's colour theme.|Governs whether tab buttons, choice controls and borders of counsel bear each mod's colours.
+50|Headers an' labels in crew colours|Headers an labels in theme colours|Headings and labels in appointed colours
+51|Flies each mod's colours on tab headers, mod emblems and settin' group labels.|Uses each mod's colours for tabby headers, mod icons and opshun group labels.|Bestows each mod's colours upon tab headings, its emblems and labels of companies of choices.
+52|Hint borders in crew colours|Tooltip borders in theme colours|Borders of counsel in appointed colours
+53|Flies each mod's colours on the borders o' its settin' hints.|Uses each mod's colours for its opshun tooltip borders.|Bestows each mod's colours upon the borders of counsel for its choices.
+54|Steady seas|Less movin' stuff|Motion diminished
+55|Stops animated header text scrollin' and the pointer's gradual disappearin'.|Stops teh animated tabby header text scrolling an cursor fading.|Forbids the animated scrolling of heading text and the fading of the cursor.
+56|Sail backward through values|Cycle valuez backwards|Traverse values in reverse
+57|Right-click a cyclin' control to sail back to earlier values.|Right-click cycling controls to go backwards thru teh values.|Permits a right-click upon cycling controls to return unto earlier values.
+58|Trim sliders with Shift an' scroll|Shift-scroll slider tweakz|Amend sliders with Shift and scrolling
+59|Hold Shift and turn yer mouse wheel over a slider to trim its value.|Hold Shift an scroll over sliders to tweak their valuez.|Hold Shift whilst scrolling over sliders to amend their values.
+60|Limit o' search finds|Search result limitz|Bound of search findings
+61|Sets the most matchin' settin's yer search brings aboard.|Decides teh maximum number of matching opshuns u gets from search.|Governs the greatest number of matching choices the search returns.
+62|Stow non-matchin' settin's|Hide opshuns dat don't match|Conceal choices that match not
+63|Stows settin's that don't match yer current search.|Hides opshuns dat don't match teh current search.|Conceals choices that accord not with thy present search.
+64|Stow non-matchin' tabs|Hide tabbies dat don't match|Conceal tabs that match not
+65|Stows tabs with no settin's matchin' yer current search.|Hides tabbies with no opshuns dat match teh current search.|Conceals tabs containing no choices that accord with thy present search.
+66|Showin' disabled settin's|Visibility of disabled opshuns|Visibility of disabled choices
+67|Choose whether disabled settin's stay in sight or be stowed from the lists.|Decides if disabled opshuns stay visible or gets hidden from teh lists.|Governs whether disabled choices remain visible or are concealed from the lists.
+68|In sight|Shownz|Revealed
+69|Stowed|Hiddenz|Concealed
+70|Focus border mode|Focus border modez|Manner of the focus border
+71|Sets when keyboard focus borders appear round the controls in focus.|Decides when keyboard focus borders shows around focused controls.|Governs when borders of keyboard focus are drawn about the controls in focus.
+72|Keyboard only, matey|Keyboard onlyz|Keyboard alone
+73|Always|Alwayz|Ever
+74|Never|Nevar|Never
+75|Controller charts|Controller helpz|Counsel for the controller
+76|Shows handy button hints when ye use a controller.|Shows button hints for teh situation when u use a controller.|Displays fitting hints for buttons whilst thou usest a controller.
+77|Restore button overlay|Reset button on topz|Overlaid button of restoration
+78|Shows a restore-default button on settin's whose present value differs from their original one.|Shows teh reset-to-default button on opshuns with a value different from teh default.|Displays the button of restoration upon choices whose present value differs from the accustomed one.
+79|Undo button overlay|Undo button on topz|Overlaid button of undoing
+80|Shows an undo button on altered settin's to restore their applied value.|Shows an undo button on changed opshuns to bring back teh applied value.|Displays a button of undoing upon altered choices to restore their applied value.
+81|Keep action buttons in sight|Always show action buttonz|Ever display buttons of action
+82|Keeps restore and undo buttons in sight when their overlay be enabled, with unavailable actions shown as disabled.|Keeps reset an undo buttons visible when their overlay iz on, showing unavailable actions as disabled.|Keeps restoration and undoing buttons visible whilst their overlay is enabled, displaying unavailable actions as disabled.
+83|Share yer doubloons via Ko-fi|Giv teh project support via Ko-fi|Bestow thy patronage through Ko-fi
+84|Opens FlashyReese's Ko-fi page in yer browser.|Opens FlashyReese's Ko-fi page in ur browser.|Opens FlashyReese's Ko-fi page within thy browser.
+85|Spy me other projects|Look at mai other projects|Behold my other works
+86|Opens https://flashyreese.me/projects in yer browser.|Opens https://flashyreese.me/projects in ur browser.|Opens https://flashyreese.me/projects within thy browser.
+87|%s ms|%s ms|%s ms
+88|%s finds|%s resultz|%s findings
+89|Swaps out Sodium's options screen|Swaps Sodium's opshun screen|Supplants Sodium's screen of choices
+90|Swaps out Sodium's options screen fer smoother sailin'.|Swaps Sodium's opshun screen so u can use it more easily.|Supplants Sodium's screen of choices that the user's experience may be improved.
