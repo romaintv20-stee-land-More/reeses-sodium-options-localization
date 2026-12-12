@@ -8,7 +8,9 @@
     "missing_or_changed_source_values": 0,
     "combinations_with_gaps": 0,
     "experimental_archives_validated": 66,
-    "original_hash_failures": 0
+    "original_hash_failures": 0,
+    "runtime_validated_exact_experimental_archives": 5,
+    "runtime_comparisons": 57744
   },
   "rows": [
     {
@@ -206,8 +208,10 @@
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-fabric.jar",
       "experimental_sha256": "bd79039b02379c1d98ac67b003331e4ee53263a818a75f6fc65449702a44b434",
       "archive_check": "pass",
-      "runtime_status": "not_tested_with_experimental_archive",
-      "linguistic_approval": false
+      "runtime_status": "translation_and_gui_pass",
+      "linguistic_approval": false,
+      "runtime_checks": 13104,
+      "runtime_locales": 144
     },
     {
       "mc": "1.21.11",
@@ -228,8 +232,10 @@
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-neoforge.jar",
       "experimental_sha256": "1d808a2c37b27ff238cf286079eaca161e32bf3405ed6b590a08fba280736128",
       "archive_check": "pass",
-      "runtime_status": "not_tested_with_experimental_archive",
-      "linguistic_approval": false
+      "runtime_status": "translation_and_gui_pass",
+      "linguistic_approval": false,
+      "runtime_checks": 13104,
+      "runtime_locales": 144
     },
     {
       "mc": "1.21.1",
@@ -250,8 +256,10 @@
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-fabric.jar",
       "experimental_sha256": "99dfe9e9be46c0e88b86e3fc0c60f3ea633a250079aa6fb66edb3f845ac8c067",
       "archive_check": "pass",
-      "runtime_status": "not_tested_with_experimental_archive",
-      "linguistic_approval": false
+      "runtime_status": "translation_and_gui_pass",
+      "linguistic_approval": false,
+      "runtime_checks": 13104,
+      "runtime_locales": 144
     },
     {
       "mc": "1.21.1",
@@ -272,8 +280,10 @@
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-neoforge.jar",
       "experimental_sha256": "08427214d3d019feba462d290035c73addd1602f99d4b23b0129c8f57ddb3713",
       "archive_check": "pass",
-      "runtime_status": "not_tested_with_experimental_archive",
-      "linguistic_approval": false
+      "runtime_status": "translation_and_gui_pass",
+      "linguistic_approval": false,
+      "runtime_checks": 13104,
+      "runtime_locales": 144
     },
     {
       "mc": "26.1",
@@ -360,8 +370,10 @@
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1-neoforge.jar",
       "experimental_sha256": "d0cda8002983fb2d3af5306377bfba3c83050b07f99b4a62fec4a0ca3a313d5b",
       "archive_check": "pass",
-      "runtime_status": "not_tested_with_experimental_archive",
-      "linguistic_approval": false
+      "runtime_status": "translation_and_gui_pass",
+      "linguistic_approval": false,
+      "runtime_checks": 5328,
+      "runtime_locales": 144
     },
     {
       "mc": "1.21.11",
