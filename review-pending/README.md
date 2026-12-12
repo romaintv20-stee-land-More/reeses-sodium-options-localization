@@ -59,3 +59,14 @@ The Gothic dictionary marks reconstructed forms, including the modern word for s
 ## Review pass 48
 All six review queues now contain candidates for all 91 keys. The final Ngigua candidates are extremely provisional, use Spanish technical borrowings and may contain semantic or grammatical errors. They are NOT approved for runtime distribution. The complete candidate set is not proof of linguistic accuracy. No English filler was used for the missing entries.
 References consulted: https://www.popoloca-tlacoyalco.com/es/diccionario and https://www.popoloca-tlacoyalco.com/sites/www.popoloca-tlacoyalco.com/files/uploads/Dicionario%20Popoloca.pdf (partial draft dictionary; lexical reference only). Minecraft 26.4 vanilla Ngigua terminology was inspected locally. A native speaker of the matching variety should revise the full set, not just the final 33 entries.
+
+## Isolated experimental backport QA
+The six drafts and their 18 historical variants now have complete candidate coverage across the audited source versions. Local experimental archives are kept in `qa-review-six/experimental-backports/` only, not in `build-preview/` or the prepared publication directory. The earlier statements about exclusion refer to distributable release assets; isolated experimental runtime tests are now permitted for research.
+
+Reproduction on the existing Windows QA workstation (Python 3.12, verified upstream JARs, original build matrix and archives, cached Minecraft/loader libraries, JDK and Gradle installations, and the donor profiles required by the existing QA scripts):
+- `python audit_review_six_backports.py` maps exact English source matches and the explicitly recorded historical variants.
+- `python package_review_six_backports.py` generates isolated experimental archives and validates their contents; rebuilding resets the generated report, so collect evidence again.
+- `python collect_review_six_runtime.py` reconstructs successful results from matching SHA-256 archives and the actual console logs.
+- `python run_review_six_batch.py 8` tests up to eight pending combinations sequentially; its per-loader runners use the existing verified QA infrastructure.
+
+The scripts are workstation-dependent, not a standalone CI environment. See `experimental-backports-report.json` for current status and `qa-runtime-experimental-evidence.json` for exact-archive evidence. A successful test means live resource loading, comparison against expected candidate text and successful RSO screen rendering in German; it does not certify the linguistic accuracy or visual typography of all six languages. NeoForge 1.21 and 1.21.9 remain blocked by missing compatible upstream Sodium releases. No public release is authorized by these results.
