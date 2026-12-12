@@ -3,10 +3,10 @@
   "totals": {
     "combinations": 66,
     "applicable_locale_combinations": 366,
-    "exact_source_draft_values": 8946,
+    "exact_source_draft_values": 8982,
     "upstream_values_preserved": 0,
-    "missing_or_changed_source_values": 36,
-    "combinations_with_gaps": 5,
+    "missing_or_changed_source_values": 0,
+    "combinations_with_gaps": 0,
     "experimental_archives_validated": 66,
     "original_hash_failures": 0
   },
@@ -199,12 +199,12 @@
         "vp_vl"
       ],
       "upstream_values_preserved": 0,
-      "exact_source_draft_values": 540,
-      "missing_or_changed_source_values": 6,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
       "draft_dictionaries_to_add": 6,
       "original_sha256": "fe4f6e5f4bde2060f09adb8365353d741e1666f86c6b3be69beb38ba0c6c3478",
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-fabric.jar",
-      "experimental_sha256": "7b1b191f510a6f455b5b0792d3c3000faa9c6793b0f2ad88923910127bab9c93",
+      "experimental_sha256": "bd79039b02379c1d98ac67b003331e4ee53263a818a75f6fc65449702a44b434",
       "archive_check": "pass",
       "runtime_status": "not_tested_with_experimental_archive",
       "linguistic_approval": false
@@ -221,12 +221,12 @@
         "vp_vl"
       ],
       "upstream_values_preserved": 0,
-      "exact_source_draft_values": 540,
-      "missing_or_changed_source_values": 6,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
       "draft_dictionaries_to_add": 6,
       "original_sha256": "7ce54d9352e89e8a9ff4fea4ee41bf53cc0188a1817386a492cb5ef03915ae58",
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-neoforge.jar",
-      "experimental_sha256": "48693558c227e548cc29f62966cabeaf3630135c67239a34adbff73f6ebec7ee",
+      "experimental_sha256": "1d808a2c37b27ff238cf286079eaca161e32bf3405ed6b590a08fba280736128",
       "archive_check": "pass",
       "runtime_status": "not_tested_with_experimental_archive",
       "linguistic_approval": false
@@ -243,12 +243,12 @@
         "vp_vl"
       ],
       "upstream_values_preserved": 0,
-      "exact_source_draft_values": 540,
-      "missing_or_changed_source_values": 6,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
       "draft_dictionaries_to_add": 6,
       "original_sha256": "e1db800c73a092d60ae1a38965442c4779f884ef42ca95f9f64afaacabe020ed",
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-fabric.jar",
-      "experimental_sha256": "f5fa2f1fa408c7884f4182baf7c9fcef3c381f999de1fca47954bd07c9f60881",
+      "experimental_sha256": "99dfe9e9be46c0e88b86e3fc0c60f3ea633a250079aa6fb66edb3f845ac8c067",
       "archive_check": "pass",
       "runtime_status": "not_tested_with_experimental_archive",
       "linguistic_approval": false
@@ -265,12 +265,12 @@
         "vp_vl"
       ],
       "upstream_values_preserved": 0,
-      "exact_source_draft_values": 540,
-      "missing_or_changed_source_values": 6,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
       "draft_dictionaries_to_add": 6,
       "original_sha256": "1942f7b177349d8f0625a0b6920bea7ed5cc95c0fa787a1bcebffa0eba99c048",
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-neoforge.jar",
-      "experimental_sha256": "92da59213319399a8acc2016fbdcc73ebefd345c527bd0b9570c7978a277ca8e",
+      "experimental_sha256": "08427214d3d019feba462d290035c73addd1602f99d4b23b0129c8f57ddb3713",
       "archive_check": "pass",
       "runtime_status": "not_tested_with_experimental_archive",
       "linguistic_approval": false
@@ -353,12 +353,12 @@
         "vp_vl"
       ],
       "upstream_values_preserved": 0,
-      "exact_source_draft_values": 210,
-      "missing_or_changed_source_values": 12,
+      "exact_source_draft_values": 222,
+      "missing_or_changed_source_values": 0,
       "draft_dictionaries_to_add": 6,
       "original_sha256": "52436b9f64a4abea1a261adab0c1594c0d5b7ce16599f7ea1af4db35e4103a86",
       "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1-neoforge.jar",
-      "experimental_sha256": "36c11fdd47f512d1bc8e393b6741898cfec23d130a2e992cc4b04e6db0259788",
+      "experimental_sha256": "d0cda8002983fb2d3af5306377bfba3c83050b07f99b4a62fec4a0ca3a313d5b",
       "archive_check": "pass",
       "runtime_status": "not_tested_with_experimental_archive",
       "linguistic_approval": false
@@ -1434,204 +1434,5 @@
       "linguistic_approval": false
     }
   ],
-  "source_variants": [
-    {
-      "key": "rso.options.controller_guides.tooltip",
-      "english": "Shows controller button hints in the footer when using a controller.",
-      "affected": [
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "got_de"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "nah"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "pls"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "fabric",
-          "locale": "vp_vl"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "got_de"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "nah"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "pls"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "1.21.11",
-          "loader": "neoforge",
-          "locale": "vp_vl"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "got_de"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "nah"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "pls"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "fabric",
-          "locale": "vp_vl"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "got_de"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "nah"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "pls"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "1.21.1",
-          "loader": "neoforge",
-          "locale": "vp_vl"
-        }
-      ]
-    },
-    {
-      "key": "rso.options.reset_button_overlay.name",
-      "english": "Sodium Reset Button Overlay",
-      "affected": [
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "got_de"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "nah"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "pls"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "vp_vl"
-        }
-      ]
-    },
-    {
-      "key": "rso.options.reset_button_overlay.tooltip",
-      "english": "Shows Sodium's Shift-hover reset-to-default button on changed options.",
-      "affected": [
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "got_de"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "nah"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "pls"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "qya_aa"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "tzo_mx"
-        },
-        {
-          "mc": "26.1",
-          "loader": "neoforge",
-          "locale": "vp_vl"
-        }
-      ]
-    }
-  ]
+  "source_variants": []
 }
