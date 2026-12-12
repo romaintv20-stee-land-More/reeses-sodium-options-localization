@@ -1,0 +1,10 @@
+1.0.0-beta.1 - Initial localization beta
+
+- Added 12,246 missing entries for Minecraft 26.4 across 138 non-English locale dictionaries.
+- Adapted translations to the exact source keys and language sets of supported earlier versions.
+- Preserved existing upstream translations, placeholders and license notices.
+- Validated 64 exact mod/loader/game combinations through live language-loading and GUI tests.
+- Corrected historical dependency compatibility for Fabric 26.1/26.1.1, NeoForge 1.21.2 and Fabric 1.16.5.
+- Excluded six experimental language drafts and two dependency-blocked NeoForge combinations.
+
+AI-generated translations; native review pending. See each file's changelog for the exact tested dependencies and version-specific caveats.

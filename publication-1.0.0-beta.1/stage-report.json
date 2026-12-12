@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0-beta.1",
+  "status": "local staging verified; no upload or public submission",
+  "files": 64,
+  "cf_jars": 64,
+  "nexus_zips": 64,
+  "individual_changelogs": 64,
+  "loader_counts": {
+    "fabric": 34,
+    "neoforge": 16,
+    "quilt": 14
+  },
+  "verified_jars_sha256": 64,
+  "verified_zip_contents": 64,
+  "total_live_comparisons": 204903,
+  "blocked": [
+    "1.21 NeoForge",
+    "1.21.9 NeoForge"
+  ],
+  "review_excluded": [
+    "got_de",
+    "nah",
+    "pls",
+    "qya_aa",
+    "tzo_mx",
+    "vp_vl"
+  ],
+  "platform_exact_dependency_availability": "individual verification and platform selector checks remain pending; four combinations have partial matching public listing evidence",
+  "logo_sha256": {
+    "logo-400.png": "f11cb99bcaf811e7d562624c0f83d2196bdc8b727b3464a4877e16d9329835de",
+    "logo-800.png": "ff72d322b779a340dbcf42730f4d070efc3d2bd9e96c5ee26d5f0276f68997eb"
+  },
+  "policy_sources": [
+    "https://support.curseforge.com/support/solutions/articles/9000199552",
+    "https://support.curseforge.com/support/solutions/articles/9000197242",
+    "https://help.nexusmods.com/article/180-ai-policy-changes-2026",
+    "https://help.nexusmods.com/article/28-file-submission-guidelines"
+  ],
+  "nexus_ai_tag": "AI-Generated Content",
+  "required_relations": [
+    {
+      "name": "Reese's Sodium Options",
+      "slug": "reeses-sodium-options",
+      "project_id": 511319,
+      "type": "requiredDependency",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options"
+    },
+    {
+      "name": "Sodium",
+      "slug": "sodium",
+      "project_id": 394468,
+      "type": "requiredDependency",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sodium"
+    }
+  ],
+  "fabric_1_16_5_relation": {
+    "name": "Fabric API",
+    "slug": "fabric-api",
+    "project_id": 306612,
+    "type": "requiredDependency",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fabric-api"
+  }
+}

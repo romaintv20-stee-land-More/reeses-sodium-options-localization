@@ -1,0 +1,1 @@
+Adds missing languages to Reese's Sodium Options while preserving its existing translations. Fabric, NeoForge and Quilt; AI-generated translation beta.

@@ -4,6 +4,18 @@ Independent, work-in-progress localization add-on for [Reese's Sodium Options](h
 
 The goal is to complete the languages offered by Minecraft, while preserving all translations already supplied by the original mod. This project is not affiliated with FlashyReese or Sodium.
 
+## Current status (December 12, 2026)
+
+- 64 tested beta candidates: 34 Fabric, 16 NeoForge and 14 Quilt.
+- 138 non-English dictionaries in the 26.4 build; 12,246 missing entries filled. Six experimental dictionaries remain excluded.
+- 204,903 live language-value comparisons; all 64 tested clients passed the German GUI render probe. This is not a native-speaker review or gameplay test.
+- The two dependency-blocked NeoForge combinations are not staged. Ten additional combinations have no upstream language resources.
+- Local publication staging contains 64 exact validated JARs, 64 single-JAR Nexus ZIPs, compatibility metadata and platform copy. No mod upload or public release yet.
+- See [publication checklist](publication-1.0.0-beta.1/UPLOAD-CHECKLIST.md), [compatibility table](publication-1.0.0-beta.1/compatibility.md), and [stage report](publication-1.0.0-beta.1/stage-report.json).
+- Nexus Mods: AI-Generated Content disclosure required, plus disclosure of AI-authored page and promotional assets. All upstream credits and MIT license retained.
+
+The sections below record historical development milestones and are superseded by the current status.
+
 ## Current development target
 
 - Minecraft 26.4; upstream Reese's Sodium Options 2.2.9, Fabric and NeoForge (exact upstream file hashes in `targets.json`).
