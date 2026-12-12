@@ -1,0 +1,81 @@
+{
+  "minecraft": "26.4",
+  "scope": "Static coverage of verified default bitmap/space providers and generic Unifont; does not prove actual shaping, glyph appearance, line fitting or linguistic correctness. Vanilla character differences are informational, not errors.",
+  "client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+  "asset_index_sha1": "d6b9da100a5398e18577c55d30b83c85e9f3adbc",
+  "results": [
+    {
+      "locale": "got_de",
+      "candidate_strings": 94,
+      "unique_codepoints": 57,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": [
+        {
+          "codepoint": "U+2026",
+          "char": "…",
+          "name": "HORIZONTAL ELLIPSIS"
+        }
+      ]
+    },
+    {
+      "locale": "nah",
+      "candidate_strings": 94,
+      "unique_codepoints": 51,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": [
+        {
+          "codepoint": "U+2026",
+          "char": "…",
+          "name": "HORIZONTAL ELLIPSIS"
+        }
+      ]
+    },
+    {
+      "locale": "pls",
+      "candidate_strings": 94,
+      "unique_codepoints": 64,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": [
+        {
+          "codepoint": "U+2026",
+          "char": "…",
+          "name": "HORIZONTAL ELLIPSIS"
+        }
+      ]
+    },
+    {
+      "locale": "qya_aa",
+      "candidate_strings": 94,
+      "unique_codepoints": 58,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": [
+        {
+          "codepoint": "U+2026",
+          "char": "…",
+          "name": "HORIZONTAL ELLIPSIS"
+        }
+      ]
+    },
+    {
+      "locale": "tzo_mx",
+      "candidate_strings": 94,
+      "unique_codepoints": 51,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": [
+        {
+          "codepoint": "U+2026",
+          "char": "…",
+          "name": "HORIZONTAL ELLIPSIS"
+        }
+      ]
+    },
+    {
+      "locale": "vp_vl",
+      "candidate_strings": 94,
+      "unique_codepoints": 50,
+      "missing_font_codepoints": [],
+      "not_in_vanilla_locale": []
+    }
+  ],
+  "total_missing_codepoints": 0
+}
