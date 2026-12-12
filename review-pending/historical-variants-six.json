@@ -1,0 +1,39 @@
+{
+  "status": "unreviewed_draft",
+  "note": "18 provisional historical adaptations based on existing experimental terminology. No independent linguistic approval; Gothic and Quenya reconstructed terms, Ngigua and Viossa especially uncertain. Keep out of public release.",
+  "variants": {
+    "rso.options.controller_guides.tooltip": {
+      "english": "Shows controller button hints in the footer when using a controller.",
+      "translations": {
+        "got_de": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌺𐌽𐌰𐍀𐍀𐌰𐌽𐌴 𐌷𐌹𐌻𐍀𐌰𐍅𐌰𐌿𐍂𐌳𐌰 𐌳𐌰𐌻𐌰𐌸 𐌰𐌽𐌰 𐍃𐌺𐌰𐌹𐍂𐌼𐌰 𐌸𐌰𐌽 𐌻𐌴𐌹𐌺𐍃𐍄𐌹𐌿𐍂𐌹 𐌱𐍂𐌿𐌺𐌹𐍃.",
+        "nah": "Kinēxtia boton ītēpalēwilis īpan echkapan īpantayah kēmmān tiktekiwiya māwiltilistlatekpānalistli.",
+        "pls": "Tjaagu juakolta boton nùnthè ngaìn pantaaya áre sinchegunda ni kontoroole juatsuntaun.",
+        "qya_aa": "Apanta tolmaron sanwi nu i fanwa yá yuhtal tyalmatarmë.",
+        "tzo_mx": "Chak' ta ilel li kolta k'op yu'un votonetik ta olon li pantallae k'alal chatunes chapanvanel ta tajimol.",
+        "vp_vl": "Mahse apukotoba fu presmi una na ekran li du bruk speltastakikai."
+      }
+    },
+    "rso.options.reset_button_overlay.name": {
+      "english": "Sodium Reset Button Overlay",
+      "translations": {
+        "got_de": "Sodium — 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰 𐌿𐍆𐌰𐍂 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹",
+        "nah": "Sodium: mokwapatiloni boton īkpak tlatlapehpenilistli",
+        "pls": "Sodium: boton thexiꞌín juadithe ngataꞌá juadinchieꞌe",
+        "qya_aa": "Entulca tolma Sodiumo or i cilmë",
+        "tzo_mx": "Voton yu'un Sodium sventa cha'likesel ta sba t'ujebal",
+        "vp_vl": "Sodium fu pogjen-presmi oba tsatain"
+      }
+    },
+    "rso.options.reset_button_overlay.tooltip": {
+      "english": "Shows Sodium's Shift-hover reset-to-default button on changed options.",
+      "translations": {
+        "got_de": "𐌰𐍄𐌰𐌿𐌲𐌹𐌸 𐌰𐍆𐍄𐍂𐌰𐍃𐌰𐍄𐌴𐌹𐌽𐌰𐌹𐍃 𐌺𐌽𐌰𐍀𐍀𐌰𐌽 Sodium 𐌹𐌽 𐌹𐌽𐌼𐌰𐌹𐌳𐌹𐌳𐌰𐌹𐌼 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌹𐌼, 𐌾𐌰𐌱𐌰𐌹 𐌱𐌰𐌹𐍂𐌹𐍃 Shift 𐌾𐌰𐌷 𐍄𐌰𐌹𐌺𐌽𐍃 𐌹𐍃𐍄 𐌿𐍆𐌰𐍂 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐌰𐌹.",
+        "nah": "Kinēxtia Sodium īboton inik mokwapatīs achtopan patiyōtl īpan tlatlapehpenilistli tlen tikpatlak, kēmmān tiktikwīntok Shift wan nēskāyōtl onka īpan tlatlapehpenilistli.",
+        "pls": "Tjaagu boton thexiꞌín juadithe ndásé Sodium ngaìn juadinchieꞌe kè bakjamanga, nchentheedu Shift kù kursoo jíi ngataꞌá juadinchieꞌe.",
+        "qya_aa": "Apanta i entulca tolma Sodiumo i vistaina cilmessen yá mahtë Shift ar i tanar ná or i cilmë.",
+        "tzo_mx": "Chak' ta ilel li voton yu'un Sodium sventa cha'likesel ta bats'i tojolil ta t'ujebal jelbil, mi mak'linbil Shift xchi'uk li puntero ta sba li t'ujebale.",
+        "vp_vl": "Mahse Sodium fu pogjen-presmi na kawarijena tsatain li du pitkatasta Shift au myshpil jam oba tsatain."
+      }
+    }
+  }
+}
