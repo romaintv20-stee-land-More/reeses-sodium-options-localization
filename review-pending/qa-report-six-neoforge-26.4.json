@@ -1,0 +1,35 @@
+{
+  "loader": "neoforge",
+  "mc": "26.4",
+  "upstream_sha512": "d360ff64dd869fc142bd58b2aecb7e3390d8c088f3863b6deff26ed817ecd9852bda5669f0d9c7dc9ab486ff275df4316df7aaf63b7400d3903f86ce1d71efcc",
+  "sodium": {
+    "version": "0.9.4+mc26.4",
+    "sha512": "0d77bfdbecdfbc5317f72216dce50d5cc6d774f4650a172707556191b0e37f0c10a818bf240010b002f41cea246ba32bec158d6fafd1c418eace34949d7072ba",
+    "file": "sodium-neoforge-0.9.4+mc26.4.jar"
+  },
+  "expected_keys": 91,
+  "locale": "de_de",
+  "original_addon_sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
+  "experimental_sha256": "5e08e25d59c8535176c3a034793e6fd55c9cd945c178d11cf31c6ac7b78a63d3",
+  "review_codes": [
+    "got_de",
+    "nah",
+    "pls",
+    "qya_aa",
+    "tzo_mx",
+    "vp_vl"
+  ],
+  "linguistic_approval": false,
+  "status": "translation_and_gui_pass",
+  "markers": {
+    "language": true,
+    "translations": true,
+    "screen_open": true,
+    "rendered": true,
+    "sweep": true,
+    "error": false
+  },
+  "elapsed_seconds": 36.7,
+  "exit_code": 1,
+  "scope": "91 German values checked in active client; 13104 values across 144 dictionaries checked using ClientLanguage.loadFrom and live resource manager; actual RSO screen rendered; no native linguistic review"
+}
