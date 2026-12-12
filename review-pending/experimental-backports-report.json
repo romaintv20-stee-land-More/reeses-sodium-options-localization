@@ -1,0 +1,1637 @@
+{
+  "status": "local experimental archives only; not publication candidates",
+  "totals": {
+    "combinations": 66,
+    "applicable_locale_combinations": 366,
+    "exact_source_draft_values": 8946,
+    "upstream_values_preserved": 0,
+    "missing_or_changed_source_values": 36,
+    "combinations_with_gaps": 5,
+    "experimental_archives_validated": 66,
+    "original_hash_failures": 0
+  },
+  "rows": [
+    {
+      "mc": "26.4",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.4-fabric.jar",
+      "experimental_sha256": "206668d7e8d337a830f7aea18db4dde891ffb224c29128dc6d9f7e4a474aa426",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.4",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "04f03f94cc708b46faf87902ccb1cd3a389f3c65106f62a5e63c0bb144390c3f",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.4-neoforge.jar",
+      "experimental_sha256": "d64eddafd68bcd9489b9db414a403581d6b1def74940e4f4c5824e5b7fe4cc5d",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.3",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "4531f569edecff549613c4c1ef46af0283637c21ccd509b01e86e7b378154e11",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.3-fabric.jar",
+      "experimental_sha256": "5ecc066e9d40a2ff92c182d6feb9068d871024a5fbe71d22a97685debf9829a0",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.3",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "6dc3a5a840e9b308b5416d9ac72d5fc100b0c3fc68db64e2bd858b817270df39",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.3-neoforge.jar",
+      "experimental_sha256": "b1c82a6bb8f5083cae7e0a0789d1f39c9b4a88c8bb3fb1536d5466e1c0ca5bcb",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "770e6cfef716f52c63a0ede26e13b67fa2cd367fb77af9e2a33e8da829f64e3c",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.2-fabric.jar",
+      "experimental_sha256": "593f91beb8e7fe792468af5a568c390953100ad94e9a03cdd2374e2a2392ceac",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.2",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "f306d14e9072c069e9034689877da30f5967ed705be18c9d6a465fb995697557",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.2-neoforge.jar",
+      "experimental_sha256": "4012fd8d326293293fd4a04479f076f3953bc6878e72dd360ccfdcf7e1b66da7",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "6bcfcaae3ee1ce5ca18890582e28e6d352bf47fa46d2fcbee25ed72968f7bdcf",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1.2-fabric.jar",
+      "experimental_sha256": "3524f5f2662fc3487ce9644f81132b81c1c7ca4d22e961eb6796271b29402136",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "fff4f4b3d515cc7fbc3705a7bf8ebe078e28f6409ba4c7de112cd4180a9eb856",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1.2-neoforge.jar",
+      "experimental_sha256": "1da55cee68977487813224fe475315d4532a8f5b54327bb517fac6498301ff43",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 540,
+      "missing_or_changed_source_values": 6,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "fe4f6e5f4bde2060f09adb8365353d741e1666f86c6b3be69beb38ba0c6c3478",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-fabric.jar",
+      "experimental_sha256": "7b1b191f510a6f455b5b0792d3c3000faa9c6793b0f2ad88923910127bab9c93",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 540,
+      "missing_or_changed_source_values": 6,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "7ce54d9352e89e8a9ff4fea4ee41bf53cc0188a1817386a492cb5ef03915ae58",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-neoforge.jar",
+      "experimental_sha256": "48693558c227e548cc29f62966cabeaf3630135c67239a34adbff73f6ebec7ee",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 540,
+      "missing_or_changed_source_values": 6,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "e1db800c73a092d60ae1a38965442c4779f884ef42ca95f9f64afaacabe020ed",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-fabric.jar",
+      "experimental_sha256": "f5fa2f1fa408c7884f4182baf7c9fcef3c381f999de1fca47954bd07c9f60881",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 540,
+      "missing_or_changed_source_values": 6,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "1942f7b177349d8f0625a0b6920bea7ed5cc95c0fa787a1bcebffa0eba99c048",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-neoforge.jar",
+      "experimental_sha256": "92da59213319399a8acc2016fbdcc73ebefd345c527bd0b9570c7978a277ca8e",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 306,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "dde619facd7f92c614da0e74ec3279929ca2da0063aa9706a60c683bae97735e",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1-fabric.jar",
+      "experimental_sha256": "701d16edb91c61615349aa10639f7d65c70da287271de0cf8a56d8c9acc83b98",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 306,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "9492632e693671f3823a72950e431204734e5012e50ab0f3b87f194f622d8e79",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1.1-fabric.jar",
+      "experimental_sha256": "72e29f3f6690081ec96b404417a5f12aef03978cad227e44c0dbc1e24024ca78",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 306,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "d8b25a04a81178bd5df98e9e1e16619e26f7dd094332327671e336615b7f0255",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1.1-neoforge.jar",
+      "experimental_sha256": "d23d92115ad671810221d27f5ca1635020e80ff111d09885ddb5b1b3d89debcc",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.1",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 210,
+      "missing_or_changed_source_values": 12,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "52436b9f64a4abea1a261adab0c1594c0d5b7ce16599f7ea1af4db35e4103a86",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.1-neoforge.jar",
+      "experimental_sha256": "36c11fdd47f512d1bc8e393b6741898cfec23d130a2e992cc4b04e6db0259788",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c04b6b767b763bdc0653009bcd48b4caf3b9e776e4718a8dc5d3594580257206",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.11-quilt.jar",
+      "experimental_sha256": "e5de8e695cf0d8dc573125aa1f8b64e26012b20f1c03316d24cc07b6522d18ba",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.10-fabric.jar",
+      "experimental_sha256": "a7a4a2391f4d69a2f88ffd0b829f1a45687e4775ae0e0830522f94e45d30db36",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "05cd7350de4608fd827f2199b3ab8935c410f560ecba543b7beab2c796663987",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.10-quilt.jar",
+      "experimental_sha256": "a7a4a2391f4d69a2f88ffd0b829f1a45687e4775ae0e0830522f94e45d30db36",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.9-fabric.jar",
+      "experimental_sha256": "1b3ad93b7347265273c5bf7b7fd252c20916512668c643b8775b771d671190ef",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "7d7951c1d85239ffd73842477eee50fe99fac752653156b118b34dce4193053b",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.9-quilt.jar",
+      "experimental_sha256": "1b3ad93b7347265273c5bf7b7fd252c20916512668c643b8775b771d671190ef",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.10",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "a6483c91b3f557872033e91895b9834f6a9e5b7c84e010243a562672e0732e8d",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.10-neoforge.jar",
+      "experimental_sha256": "6668c412bb0c78a5f0730fdb4b824a273cf6cf13e17f738ab81b14b9bd44c39d",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.9",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "6974a357825cc55f9076e3720984db899d564cb9cb26805c633cf50d5bc3e1c4",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.9-neoforge.jar",
+      "experimental_sha256": "26f050b193320e8dac9ea4f8e95832aee7df06594d2adb7dbc1e3bec86d4a3b1",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c35bfca7feb442623e712093a48d348d47d83a10d43b8c9940a776b564811034",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.6-neoforge.jar",
+      "experimental_sha256": "2a27399657fd3fce9dbd731a1c8f8d188c4e1dda955a379f803d9c4a17b1c728",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "9d610d1f9c0cf903d96e718dac426b02e0315288421d0c71d5eb1becad50730e",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.7-neoforge.jar",
+      "experimental_sha256": "c461cfa5d5e4a37de2ab909e5193da2932f23b797235aad9f1fb851c9e8ff732",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "3d6a52e6a63e5e395ecb176b7bb8502042cdc229dfcf9e95b0382ca140fde6fb",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.8-neoforge.jar",
+      "experimental_sha256": "96aafca7c5221ed9f48759715f8e59b0648fd2f2ce9da32acbfbb2f2bdaa6cc6",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.6-fabric.jar",
+      "experimental_sha256": "5830d99a2ccd80b4c78a65ac1b6b39673f4d2c06fd51f37acf116cb47d5dfdd6",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.6",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "1c57e51be9b16c5be69877021c3dbed5bcd2368af04466925b1e70f38303002b",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.6-quilt.jar",
+      "experimental_sha256": "5830d99a2ccd80b4c78a65ac1b6b39673f4d2c06fd51f37acf116cb47d5dfdd6",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.7-fabric.jar",
+      "experimental_sha256": "8beac2f8147b89d851abfd68341e705d1ec706bf1433a0d7d0c4eb27b7f0dd45",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.7",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c74a192cf099f80b866338cd06bc189de8cabb7ffabe1d5f5dac5d6d6098cba4",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.7-quilt.jar",
+      "experimental_sha256": "8beac2f8147b89d851abfd68341e705d1ec706bf1433a0d7d0c4eb27b7f0dd45",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.8-fabric.jar",
+      "experimental_sha256": "79cc91826786995c5ba0abb40f81cb2d9a13cab030d945c0bdcee41d74a955aa",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "bd9f09b13463505bafe3169aa25325ea3e706145902be7cd46ad7d8ef8a7a2e9",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.8-quilt.jar",
+      "experimental_sha256": "79cc91826786995c5ba0abb40f81cb2d9a13cab030d945c0bdcee41d74a955aa",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "de4f3837fcf6bf6feecb8d436d589d485b1bce66414496c346e30262e488ed52",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21-neoforge.jar",
+      "experimental_sha256": "41e4a2ac988582c7821b964659cc8ebacf21e009995d38bb7c7939fbdbf576de",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "1115842a97099ee1a3b08cc1a594af6b81ed75fc8d1202d3a575c327e8d59413",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.2-neoforge.jar",
+      "experimental_sha256": "246c9d06c99176fc0a66ada1566f01bbe8cf4534fa986b801ce5d7c070cd8f61",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "eab97f67c6a69dc0e1d4b3cc7ab8a27536765f3bce32fa616b517a0ad91801d8",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.3-neoforge.jar",
+      "experimental_sha256": "783b7bfdf4a057282e0169c686180c87216f13705e2be5f1f52523e30ecbf0ed",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "17eb97e7c07e2e7566d8c51101d95e21bffdcfaf01ac46788d1a786523c91bfa",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.4-neoforge.jar",
+      "experimental_sha256": "3898d9a6db0413b1172c0748c5184a2767a153fd59707b0aa6282f513457a527",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "neoforge",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c50673c19d0ad8592d3f7bf4a67df74ff67e51b354842ad064fa434a778b00ae",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.5-neoforge.jar",
+      "experimental_sha256": "9bb73e1fa4bbc5bec1c0aafa460acac631b72143bfe6bd44b66a1f181101b3c4",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21-fabric.jar",
+      "experimental_sha256": "5f97448a6255531b3254f20a501e33b0d934a38836539f11bf10d05157dbbb80",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "c0a90c1c27a6baec180489e5a974aca187fe0c6fc926d648ae92796812cdaae8",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21-quilt.jar",
+      "experimental_sha256": "5f97448a6255531b3254f20a501e33b0d934a38836539f11bf10d05157dbbb80",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "bfa500a72146006b099fc4b9c23a1a40c947d2e1d620e2e4596aa7ab005d09b6",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.1-quilt.jar",
+      "experimental_sha256": "d6a16064700e25f81105af86bc49022951c7a450bbd4a4821148c18e73097322",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.2-fabric.jar",
+      "experimental_sha256": "a9209da662a162175abcf5e014888ad1beb7afd4fc84c6858fd0b0b66b726949",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.2",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "5551c87615a4f3c38f4662f13f82f9f355f3c82a05c9f40cc3d04330ea5e5086",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.2-quilt.jar",
+      "experimental_sha256": "a9209da662a162175abcf5e014888ad1beb7afd4fc84c6858fd0b0b66b726949",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.3-fabric.jar",
+      "experimental_sha256": "29b5d6f21658f935394beadc692049411f8bff9956649f7f85dc58ad1ac0da63",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "012d76d997d76c06dc77d3f435f8c152096ee4e96784169bf6b35e77ea377345",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.3-quilt.jar",
+      "experimental_sha256": "29b5d6f21658f935394beadc692049411f8bff9956649f7f85dc58ad1ac0da63",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.4-fabric.jar",
+      "experimental_sha256": "d8593b7396a4f28414be6a4740f749a4397c9175d29658ab7d47a475a47f767c",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "e71b0ace6c3a8439d7acbb8da152649d4016ecb0367208796eb0bd6081554f29",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.4-quilt.jar",
+      "experimental_sha256": "d8593b7396a4f28414be6a4740f749a4397c9175d29658ab7d47a475a47f767c",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.5-fabric.jar",
+      "experimental_sha256": "149c2af51d5c60b27d15b64a7c7e9731bc48d5ec8132ea12f5f477eabc297886",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "bf590c3c865154f3d6a1be32946498cb15049feba0be8c2f7df3ccc672449efb",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.21.5-quilt.jar",
+      "experimental_sha256": "149c2af51d5c60b27d15b64a7c7e9731bc48d5ec8132ea12f5f477eabc297886",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "665b252868ce5f12dc5d07678fb6940f847e639b584dce284a757ae8214c4920",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.5-fabric.jar",
+      "experimental_sha256": "85ed0a2ae81c32fabbfdfd363d27f0e83c4ecf89b6ceac37eced8410c7f1aef6",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "dcc8c3d87d2f7e468319301503bbd82d3ec00cc0a37f7f7bd17f39944eded0be",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.6-fabric.jar",
+      "experimental_sha256": "90cf49936b3f93e1ed7d1f9ba57ff5ae8af7057dc8e41fbc30ee9ac313484617",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.5",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "54e9c7a2b05668f4716b495d2dc1d6c90c632774673928658da15f71748681e6",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.5-quilt.jar",
+      "experimental_sha256": "8d742072228da87b93d93f1f1a629aa5196debfbdf2ee908ae0689fc3e38c070",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.6",
+      "loader": "quilt",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "7c9da07e787e388be6009f1844b978831ca373c5e28b87ea3f1643e454b73299",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.6-quilt.jar",
+      "experimental_sha256": "770c96c2f766eeeeed5b2e960ae6828dc40020896a7b34f3f2a92ec55c4027e0",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.3",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "e50e589824fcfeb25edaa1e4668aecd38fc2c866ed8f46aff84d827ea590f6b0",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.3-fabric.jar",
+      "experimental_sha256": "84a1c43969caff24d6ec422b4e9016815e4a0f6f003548cba32052e5b8da8b8b",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.4",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "f19202c2d68532734aeeca35b343dcb15008106009967e16acd80fc00181695c",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.4-fabric.jar",
+      "experimental_sha256": "475e1c969ddfd260755becfd3eb12bb0e7dad360e0dc14b65373b6d9186cca7f",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "ac6f48c33554142efa41dd29c4a33ce6b2b7216356ac107b45bf99caaa1016aa",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.1-fabric.jar",
+      "experimental_sha256": "b9482999bd460c24ad07164f26e78a6cc82351a7cb0d7f1dfdf5d99b79686639",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 18,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "de59571007e446d8b0f5b73e5d31e25224e02c279c2055c8f48a46e56104a15a",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20.2-fabric.jar",
+      "experimental_sha256": "c443112023d69e1c4a567bfc4f5007c5a1f8aa5daabff55e80ff8cd4c77ca97d",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.19",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "4b04042400c9c8b20555cba71362ae9c1b816e872a823474860154d0750952ec",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.19-fabric.jar",
+      "experimental_sha256": "3ac4e8873b6202299f78541ef3658746de16c0294ae3efbaa37aa3ca9278592b",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.19.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "acb10be8a6dfdb9a48a7e72eee71c1d952f386a946da45f412a75877e142d8ba",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.19.1-fabric.jar",
+      "experimental_sha256": "b9ca4946e3f6bfaf6a97b16a24b0bd848710d2f44865b1649dd1650a5f1b9227",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.19.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "f5d5e25a7c5482a39633e41973a1cdb0ca62fccf7e6e84d29a8ac8f20099e0b3",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.19.2-fabric.jar",
+      "experimental_sha256": "240eb47ba1ca66248777950f474bf31c72122ee7ff3b0e49f9ccdc335ef4fea9",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.19.3",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 6,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "8dc6c093bccd5485e3d874c8b15db612e292a8eddd7bdeaa803dec733c06d751",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.19.3-fabric.jar",
+      "experimental_sha256": "67ed3d962a089e3630ae05942450ef3b6ba7d235c3233d1eeffb1f8cf4da6e29",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.20",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 6,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "1b98ea667d00e7b0f25d368bfb18618f267867fc6221f4c2451d33809f2e4342",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.20-fabric.jar",
+      "experimental_sha256": "32f5dc6f6a1f1b2955f6f5a5a4cb0fead10853620d7e8476434c6d6ec845b8f9",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.19.4",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 6,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "68dc4d74cb810de0ce92c355a65b3923912b85aa846b0cdace2e6dc8d7bd04c7",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.19.4-fabric.jar",
+      "experimental_sha256": "80b5d20050e28422fc5718fb4e368607cf146a947a8b029fa5375815ebe99d64",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.18.2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "e4549921ae5172b34fd4f353f385fb272b424d00546b064845cc30366613b9fc",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.18.2-fabric.jar",
+      "experimental_sha256": "1a299386de57a58a02c7f4e22e989c27ec67df369ea2b11a6710fd03854a2a91",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.17.1",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "0bf5fc521d06824b7ef9718d0ae96ec6f0b7d4913fc267c0cee0d19e4ad94101",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.17.1-fabric.jar",
+      "experimental_sha256": "91a02323d28593e9ae37e3410fd0b1df4afc5022233a10914558f697a79d3849",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "1.16.5",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "qya_aa"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 1,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 1,
+      "original_sha256": "dc5d8f01b1c9ab02636db456fe15d280e683a31c09712aeff00ec9197c04c55a",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc1.16.5-fabric.jar",
+      "experimental_sha256": "18aa69a2a1ba159aea6d550ca90e4b657162ed31c69cfb50b488b3a7199786b3",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    },
+    {
+      "mc": "26.4-rc-2",
+      "loader": "fabric",
+      "supported_review_locales": [
+        "got_de",
+        "nah",
+        "pls",
+        "qya_aa",
+        "tzo_mx",
+        "vp_vl"
+      ],
+      "upstream_values_preserved": 0,
+      "exact_source_draft_values": 546,
+      "missing_or_changed_source_values": 0,
+      "draft_dictionaries_to_add": 6,
+      "original_sha256": "81842a7b9d62f0ff57964e774a1cec986de12db9e6dabe644f0a2beaf633cb90",
+      "experimental_file": "reeses-sodium-options-localization-1.0.0-beta.1-reviewqa-mc26.4-rc-2-fabric.jar",
+      "experimental_sha256": "945861c669d207b93421622cc5a71981a317ac4c1d4a4a3653c5c1f3d16ae2d5",
+      "archive_check": "pass",
+      "runtime_status": "not_tested_with_experimental_archive",
+      "linguistic_approval": false
+    }
+  ],
+  "source_variants": [
+    {
+      "key": "rso.options.controller_guides.tooltip",
+      "english": "Shows controller button hints in the footer when using a controller.",
+      "affected": [
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "got_de"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "nah"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "pls"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "fabric",
+          "locale": "vp_vl"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "got_de"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "nah"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "pls"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "1.21.11",
+          "loader": "neoforge",
+          "locale": "vp_vl"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "got_de"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "nah"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "pls"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "fabric",
+          "locale": "vp_vl"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "got_de"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "nah"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "pls"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "1.21.1",
+          "loader": "neoforge",
+          "locale": "vp_vl"
+        }
+      ]
+    },
+    {
+      "key": "rso.options.reset_button_overlay.name",
+      "english": "Sodium Reset Button Overlay",
+      "affected": [
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "got_de"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "nah"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "pls"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "vp_vl"
+        }
+      ]
+    },
+    {
+      "key": "rso.options.reset_button_overlay.tooltip",
+      "english": "Shows Sodium's Shift-hover reset-to-default button on changed options.",
+      "affected": [
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "got_de"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "nah"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "pls"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "qya_aa"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "tzo_mx"
+        },
+        {
+          "mc": "26.1",
+          "loader": "neoforge",
+          "locale": "vp_vl"
+        }
+      ]
+    }
+  ]
+}
