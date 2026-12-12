@@ -1,0 +1,78 @@
+{
+  "status": "experimental_runtime_only",
+  "linguistic_approval": false,
+  "results": [
+    {
+      "mc": "1.21.1",
+      "loader": "neoforge",
+      "addon_sha256": "08427214d3d019feba462d290035c73addd1602f99d4b23b0129c8f57ddb3713",
+      "upstream_sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4",
+      "sodium": {
+        "version": "0.8.15+mc1.21.1",
+        "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
+        "file": "sodium-neoforge-0.8.15+mc1.21.1.jar"
+      },
+      "expected_keys": 91,
+      "expected_locales": 144,
+      "expected_comparisons": 13104,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 38.7,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 91 mismatches=0",
+        "RSOQA_SWEEP locales=144 keys=13104 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 144 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success."
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "neoforge",
+      "addon_sha256": "1d808a2c37b27ff238cf286079eaca161e32bf3405ed6b590a08fba280736128",
+      "upstream_sha512": "6eaa09a3fb92fff1bc217ecd0410b04c6c4cea3d88e8bde0e0defde0ddd54d1bf6cda88664a91e994704977cdbc34e7ab6212d6707b4dadc997a2c356012dccc",
+      "sodium": {
+        "version": "0.8.15+mc1.21.11",
+        "sha512": "1181d559f35b3004b6df92874ed9b4966e37002377686848cfe78dc839554e458898dc2a3e035f9e34581273c9dc70c26263a72a91074f172bce024efaabab53",
+        "file": "sodium-neoforge-0.8.15+mc1.21.11.jar"
+      },
+      "expected_keys": 91,
+      "expected_locales": 144,
+      "expected_comparisons": 13104,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 38.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 91 mismatches=0",
+        "RSOQA_SWEEP locales=144 keys=13104 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 144 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success."
+    }
+  ]
+}
