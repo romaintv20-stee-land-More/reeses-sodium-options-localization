@@ -1,0 +1,47 @@
+{
+  "loader": "fabric",
+  "mc": "26.4",
+  "upstream_sha512": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df",
+  "sodium": {
+    "version": "0.9.4+mc26.4",
+    "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+    "file": "sodium-fabric-0.9.4+mc26.4.jar"
+  },
+  "expected_keys": 91,
+  "locale": "de_de",
+  "original_addon_sha256": "de464be2fe523b76f4af110f80d64cace6a5e1aea0e2472a751e39374ea3d3b9",
+  "experimental_sha256": "8eb7ec7d79eb5bf202a12ab05250be9d5a0425cb6a6e50be1b25e38dc4dc676a",
+  "review_codes": [
+    "got_de",
+    "nah",
+    "pls",
+    "qya_aa",
+    "tzo_mx",
+    "vp_vl"
+  ],
+  "linguistic_approval": false,
+  "status": "translation_and_gui_pass",
+  "markers": {
+    "language": true,
+    "translations": true,
+    "screen_open": true,
+    "rendered": true,
+    "sweep": true,
+    "error": false
+  },
+  "elapsed_seconds": 26.7,
+  "exit_code": 1,
+  "scope": "91 German values checked in active client; 13104 values across 144 dictionaries checked using ClientLanguage.loadFrom and live resource manager; actual RSO screen rendered; no native linguistic review",
+  "structural_checks": {
+    "dictionaries": 6,
+    "keys": 546,
+    "missing_keys": 0,
+    "duplicate_keys": 0,
+    "blank_candidates": 0,
+    "format_mismatches": 0,
+    "protected_reference_missing": 0
+  },
+  "release_status": "Excluded from release candidates pending linguistic review; experimental jar remains local.",
+  "active_gui_locale": "de_de",
+  "review_locale_values_loaded": 546
+}
