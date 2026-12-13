@@ -1,0 +1,1048 @@
+{
+  "status": "hypothetical impact of proposed short-label alignment; no files altered",
+  "proposals": 17,
+  "archives_affected": 16,
+  "archive_values_affected": 236,
+  "rows": [
+    {
+      "mc": "26.4",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.4",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.3",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.3",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.2",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.2",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.1.2",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "1.21.11",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    },
+    {
+      "mc": "26.1",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        }
+      ]
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        }
+      ]
+    },
+    {
+      "mc": "26.1.1",
+      "loader": "neoforge",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        }
+      ]
+    },
+    {
+      "mc": "26.4-rc-2",
+      "loader": "fabric",
+      "changes": [
+        {
+          "locale": "got_de",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "got_de",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.controller.guide.reset"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "nah",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "pls",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "qya_aa",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.group.general"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.always"
+        },
+        {
+          "locale": "tzo_mx",
+          "key": "rso.options.focus_border_mode.value.never"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.shown"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.disabled_option_visibility.value.hidden"
+        },
+        {
+          "locale": "vp_vl",
+          "key": "rso.options.focus_border_mode.value.never"
+        }
+      ]
+    }
+  ]
+}
