@@ -1,0 +1,346 @@
+{
+  "status": "local terminology review proposals only; not applied; not linguistic certification",
+  "source": "Verified official Minecraft 26.4 locale assets; exact English label match with manually selected analogous UI context. Short conventional labels only. Alternatives may be equally valid.",
+  "notes": "Undo and Support excluded because the matching vanilla key has a different context. Unit formatting intentionally retained. No public assets or experimental test archives modified.",
+  "totals": {
+    "consistent": 36,
+    "proposed_alignment": 17,
+    "no_localized_reference": 1
+  },
+  "results": [
+    {
+      "locale": "got_de",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "proposed_alignment",
+          "current": "𐌰𐌻𐌻𐌰𐌹 𐌲𐌰𐍅𐌰𐌻𐌴𐌹𐌽𐍉𐍃",
+          "suggested": "𐌲𐌰𐌼𐌰𐌹𐌽"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "proposed_alignment",
+          "current": "𐌰𐍆𐍆𐌿𐌻𐌷𐌰𐌽 𐌹𐍃𐍄",
+          "suggested": "𐌰𐍆𐍆𐌿𐌻𐌷𐌰𐌽𐍃"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "proposed_alignment",
+          "current": "𐍃𐌹𐌽 𐍄𐌴𐌹𐌽𐍉",
+          "suggested": "𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍉"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "consistent"
+        }
+      ]
+    },
+    {
+      "locale": "nah",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "proposed_alignment",
+          "current": "Xikmokwapa īka achtopan patiyōtl",
+          "suggested": "Xiksanpayano"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "proposed_alignment",
+          "current": "Nochin tlamantli",
+          "suggested": "Nochisan"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "proposed_alignment",
+          "current": "Ayik",
+          "suggested": "Axkēmman"
+        }
+      ]
+    },
+    {
+      "locale": "pls",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "proposed_alignment",
+          "current": "Kaín juadinchieꞌe",
+          "suggested": "Ndásé"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "proposed_alignment",
+          "current": "Kaín tieempo",
+          "suggested": "Jnguruín"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "consistent"
+        }
+      ]
+    },
+    {
+      "locale": "qya_aa",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "proposed_alignment",
+          "current": "Ilyë cilmi",
+          "suggested": "Ilquárië"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "proposed_alignment",
+          "current": "Apantaina",
+          "suggested": "Cénima"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "proposed_alignment",
+          "current": "Lá illumë",
+          "suggested": "Allumë"
+        }
+      ]
+    },
+    {
+      "locale": "tzo_mx",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "proposed_alignment",
+          "current": "Skotol t'ujebal",
+          "suggested": "Komon"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "proposed_alignment",
+          "current": "Sbejel k'ak'al",
+          "suggested": "Skotol ora"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "proposed_alignment",
+          "current": "Mu'yuk jun velta",
+          "suggested": "Mu'yuk-o"
+        }
+      ]
+    },
+    {
+      "locale": "vp_vl",
+      "entries": [
+        {
+          "key": "rso.controller.guide.toggle",
+          "vanilla_key": "options.key.toggle",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.done",
+          "vanilla_key": "gui.done",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.edit",
+          "vanilla_key": "selectWorld.edit",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.controller.guide.reset",
+          "vanilla_key": "controls.reset",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.group.general",
+          "vanilla_key": "options.worldOptions.general.title",
+          "status": "no_localized_reference"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.shown",
+          "vanilla_key": "options.visible",
+          "status": "proposed_alignment",
+          "current": "Sejena",
+          "suggested": "Mahsena"
+        },
+        {
+          "key": "rso.options.disabled_option_visibility.value.hidden",
+          "vanilla_key": "options.hidden",
+          "status": "proposed_alignment",
+          "current": "Furiena",
+          "suggested": "Furijena"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.always",
+          "vanilla_key": "debug.entry.always",
+          "status": "consistent"
+        },
+        {
+          "key": "rso.options.focus_border_mode.value.never",
+          "vanilla_key": "options.musicToast.never",
+          "status": "proposed_alignment",
+          "current": "Nil tidd",
+          "suggested": "Niltid"
+        }
+      ]
+    }
+  ]
+}
