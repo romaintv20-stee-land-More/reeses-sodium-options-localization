@@ -3,6 +3,80 @@
   "linguistic_approval": false,
   "results": [
     {
+      "mc": "1.21",
+      "loader": "fabric",
+      "addon_sha256": "5f97448a6255531b3254f20a501e33b0d934a38836539f11bf10d05157dbbb80",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "sodium": {
+        "version": "0.6.13+mc1.21.1",
+        "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91",
+        "file": "sodium-fabric-0.6.13+mc1.21.1.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated fabric",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 28.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21-fabric/result.json"
+    },
+    {
+      "mc": "1.21",
+      "loader": "quilt",
+      "addon_sha256": "5f97448a6255531b3254f20a501e33b0d934a38836539f11bf10d05157dbbb80",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "sodium": {
+        "version": "0.6.13+mc1.21.1",
+        "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91",
+        "file": "sodium-fabric-0.6.13+mc1.21.1.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated quilt",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 36.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21-quilt/result.json"
+    },
+    {
       "mc": "1.21.1",
       "loader": "fabric",
       "addon_sha256": "99dfe9e9be46c0e88b86e3fc0c60f3ea633a250079aa6fb66edb3f845ac8c067",
@@ -75,6 +149,43 @@
       ],
       "scope": "Live resource manager, 144 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
       "result_path": "qa-review-six/runtime-121/1.21.1-neoforge/result.json"
+    },
+    {
+      "mc": "1.21.1",
+      "loader": "quilt",
+      "addon_sha256": "d6a16064700e25f81105af86bc49022951c7a450bbd4a4821148c18e73097322",
+      "upstream_sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba",
+      "sodium": {
+        "version": "0.6.13+mc1.21.1",
+        "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91",
+        "file": "sodium-fabric-0.6.13+mc1.21.1.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated quilt",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 32.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.1-quilt/result.json"
     },
     {
       "mc": "1.21.10",
@@ -299,6 +410,154 @@
       "result_path": "qa-review-six/runtime-121/1.21.11-quilt/result.json"
     },
     {
+      "mc": "1.21.2",
+      "loader": "neoforge",
+      "addon_sha256": "246c9d06c99176fc0a66ada1566f01bbe8cf4534fa986b801ce5d7c070cd8f61",
+      "upstream_sha512": "82e28e2be0c80b9636c20c876bb7b07f4899cf1d10bb2915d3fa59233551bbe0c542a30fd656439f4ff93a7f1f0307290b259afcbbefc812c245465efe01ca7b",
+      "sodium": {
+        "version": "0.6.0-beta.5+mc1.21.3",
+        "sha512": "f55caafa0e5d71041f410637b6e3e786f85a4c6a1926dc301d200885297e73575f50ce81bf0fffc08861b7017195fc94160506a44cc1237e1558ac520bb24814",
+        "file": "sodium-neoforge-0.6.0-beta.5+mc1.21.3.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 133,
+      "expected_comparisons": 399,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 56.7,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=133 keys=399 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 133 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.2-neoforge/result.json"
+    },
+    {
+      "mc": "1.21.3",
+      "loader": "neoforge",
+      "addon_sha256": "783b7bfdf4a057282e0169c686180c87216f13705e2be5f1f52523e30ecbf0ed",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "sodium": {
+        "version": "0.6.13+mc1.21.3",
+        "sha512": "81451b41ab30fb85672ada7011fe0d6598b5bacea078a5467d24466e6805d0395b9164eece9b468398b3969e07a8f6e251c7646c73be2c45e9254fa8ae40538f",
+        "file": "sodium-neoforge-0.6.13+mc1.21.3.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 36.5,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.3-neoforge/result.json"
+    },
+    {
+      "mc": "1.21.4",
+      "loader": "neoforge",
+      "addon_sha256": "3898d9a6db0413b1172c0748c5184a2767a153fd59707b0aa6282f513457a527",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "sodium": {
+        "version": "0.6.13+mc1.21.4",
+        "sha512": "759bf19e9aa6d5d604c7a6a00f4840ed180bb4b8541b80d3a09c0efef7cc3a057d678953ab98fd7bb94e71174fabd22e8c13cd9411ecc16ab96c32750b021314",
+        "file": "sodium-neoforge-0.6.13+mc1.21.4.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 36.5,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.4-neoforge/result.json"
+    },
+    {
+      "mc": "1.21.5",
+      "loader": "neoforge",
+      "addon_sha256": "9bb73e1fa4bbc5bec1c0aafa460acac631b72143bfe6bd44b66a1f181101b3c4",
+      "upstream_sha512": "d66b5d30e1bb8316cb75d52ba8485c6c1cfb0d03624288f39c1826b92de9da9c3d79351be9d7303ca3226176255921f35063139da118c755cf9a709186129744",
+      "sodium": {
+        "version": "0.6.13+mc1.21.5",
+        "sha512": "3b14c6680946f03c5a865b416dbdb2f440da2cefb69ddd3dc17a99e2f589675665be5e42c123c24c3e878caa3847d9ff12c5b5ebae32b4969aa5d4e9953673cb",
+        "file": "sodium-neoforge-0.6.13+mc1.21.5.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated neoforge",
+      "qa_configuration_note": "NeoForge warning UI disabled only in isolated test profile",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 50.5,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.5-neoforge/result.json"
+    },
+    {
       "mc": "1.21.6",
       "loader": "fabric",
       "addon_sha256": "5830d99a2ccd80b4c78a65ac1b6b39673f4d2c06fd51f37acf116cb47d5dfdd6",
@@ -484,6 +743,80 @@
       "result_path": "qa-review-six/runtime-121/1.21.7-neoforge/result.json"
     },
     {
+      "mc": "1.21.7",
+      "loader": "quilt",
+      "addon_sha256": "8beac2f8147b89d851abfd68341e705d1ec706bf1433a0d7d0c4eb27b7f0dd45",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "sodium": {
+        "version": "0.6.13+mc1.21.6",
+        "sha512": "ee97e3df07a6f734bc8a0f77c1f1de7f47bed09cf682f048ceb12675c51b70ba727b11fcacbb7b10cc9f79b283dd71a39751312b5c70568aa3ac9471407174db",
+        "file": "sodium-fabric-0.6.13+mc1.21.6.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated quilt",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 46.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.7-quilt/result.json"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "fabric",
+      "addon_sha256": "79cc91826786995c5ba0abb40f81cb2d9a13cab030d945c0bdcee41d74a955aa",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "sodium": {
+        "version": "0.7.3+mc1.21.8",
+        "sha512": "2c7fe998cd7d20c6decdc944df733db870ab364a64cfdbd4c504c1f4f11d3e41dc1b29555e73fbafc051b4c4fbfbd7b5262d13b9d874f4b1b8860de8aefeac53",
+        "file": "sodium-fabric-0.7.3+mc1.21.8.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated fabric",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 30.6,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.8-fabric/result.json"
+    },
+    {
       "mc": "1.21.8",
       "loader": "neoforge",
       "addon_sha256": "96aafca7c5221ed9f48759715f8e59b0648fd2f2ce9da32acbfbb2f2bdaa6cc6",
@@ -519,6 +852,43 @@
       ],
       "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
       "result_path": "qa-review-six/runtime-121/1.21.8-neoforge/result.json"
+    },
+    {
+      "mc": "1.21.8",
+      "loader": "quilt",
+      "addon_sha256": "79cc91826786995c5ba0abb40f81cb2d9a13cab030d945c0bdcee41d74a955aa",
+      "upstream_sha512": "f5f4e27eeabab055eab3bcdacc2746e626cd7118b469d1edacd0bb69633e2422e93ffe51d632de1ed96640452affda1e53b0d39c790e9d8acc87490f8ea4705a",
+      "sodium": {
+        "version": "0.7.3+mc1.21.8",
+        "sha512": "2c7fe998cd7d20c6decdc944df733db870ab364a64cfdbd4c504c1f4f11d3e41dc1b29555e73fbafc051b4c4fbfbd7b5262d13b9d874f4b1b8860de8aefeac53",
+        "file": "sodium-fabric-0.7.3+mc1.21.8.jar"
+      },
+      "expected_keys": 3,
+      "expected_locales": 131,
+      "expected_comparisons": 393,
+      "locale": "de_de",
+      "runtime_profile": "isolated quilt",
+      "qa_configuration_note": "Official client with intermediary-mapped test probe",
+      "status": "translation_and_gui_pass",
+      "markers": {
+        "language": true,
+        "translations": true,
+        "screen_open": true,
+        "rendered": true,
+        "sweep": true,
+        "error": false
+      },
+      "elapsed_seconds": 50.7,
+      "exit_code": 1,
+      "evidence": [
+        "RSOQA_LANGUAGE de_de",
+        "RSOQA_TRANSLATIONS 3 mismatches=0",
+        "RSOQA_SWEEP locales=131 keys=393 mismatches=0",
+        "RSOQA_SCREEN_OPEN me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen",
+        "RSOQA_SCREEN_RENDERED frames=60 selected=me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen"
+      ],
+      "scope": "Live resource manager, 131 locale dictionaries, GUI in German; no linguistic review. Test process intentionally closed on success.",
+      "result_path": "qa-review-six/runtime-121/1.21.8-quilt/result.json"
     },
     {
       "mc": "1.21.9",
