@@ -1,0 +1,21 @@
+{
+  "scope": "OpenGL diagnostics separate from translation resource checks; matching historical baseline warnings are informational and not a causal diagnosis.",
+  "rows": [
+    {
+      "mc": "1.21.4",
+      "loader": "neoforge",
+      "sha256": "3898d9a6db0413b1172c0748c5184a2767a153fd59707b0aa6282f513457a527",
+      "gl_invalid_operation_count": 208,
+      "baseline_logs": [
+        {
+          "path": "qa-121/1.21.4-neoforge/console.log",
+          "gl_invalid_operation_count": 320,
+          "gui_rendered": true
+        }
+      ],
+      "gui_rendered": true,
+      "translation_comparisons_passed": 393,
+      "note": "OpenGL debug messages are not proof of an addon regression; a clean graphics run is not certified."
+    }
+  ]
+}
